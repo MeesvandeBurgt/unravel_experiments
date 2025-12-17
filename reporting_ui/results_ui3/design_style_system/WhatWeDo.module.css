@@ -1,0 +1,128 @@
+.sectionWrapper {
+    width: 100%;
+    background-color: var(--bg-secondary);
+    border-top: 1px solid rgba(30, 43, 48, 0.05);
+    border-bottom: 1px solid rgba(30, 43, 48, 0.05);
+}
+
+.section {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: var(--space-16) var(--space-4);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-10);
+}
+
+.headerContent {
+    max-width: 800px;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.heading {
+    font-size: 2.5rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text-main);
+    letter-spacing: -0.02em;
+}
+
+.intro {
+    font-size: 1.25rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    max-width: 640px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-4);
+}
+
+.card {
+    background: var(--white);
+    padding: var(--space-5);
+    border-radius: 8px;
+    border: 1px solid rgba(30, 43, 48, 0.08);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.03);
+}
+
+.iconWrapper {
+    width: 40px;
+    height: 40px;
+    background: var(--bg-secondary);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-primary);
+    margin-bottom: var(--space-2);
+}
+
+.cardTitle {
+    font-size: 1.125rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.cardText {
+    font-size: 0.9375rem;
+    line-height: 1.5;
+    color: var(--text-secondary);
+}
+
+.quoteWrapper {
+    display: flex;
+    justify-content: center;
+    padding-top: var(--space-4);
+}
+
+.quote {
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: center;
+    color: var(--text-main);
+    max-width: 800px;
+    line-height: 1.4;
+}
+
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .heading {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 640px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .heading {
+        font-size: 1.75rem;
+    }
+
+    .intro {
+        font-size: 1.125rem;
+    }
+
+    .quote {
+        font-size: 1.25rem;
+    }
+}

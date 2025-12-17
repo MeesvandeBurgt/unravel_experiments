@@ -1,0 +1,45 @@
+:root {
+  /* Colors */
+  --accent-primary: #EF4A20;
+  --text-main: #1E2B30;
+  --text-secondary: #6B7A80;
+  --bg-secondary: #EBEDEF;
+  --white: #FFFFFF;
+  
+  /* Layout */
+  --max-width: 1200px;
+  --header-height: 64px;
+  
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+}
+
+#root {
+  min-height: 100vh;
+}
+

@@ -1,0 +1,16 @@
+.App {
+  text-align: center;
+  padding: 2rem;
+}
+
+.App-header {
+  background-color: #282c34;
+  padding: 2rem;
+  color: white;
+  border-radius: 8px;
+}
+
+.App-header h1 {
+  margin-bottom: 0.5rem;
+}
+

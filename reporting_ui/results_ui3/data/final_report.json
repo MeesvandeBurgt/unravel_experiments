@@ -1,0 +1,1128 @@
+{
+  "research_context": {
+    "project_name": "Synergy Week Student Research",
+    "objectives": [
+      "Understand what Industrial Design Engineering master students want from Synergy Week",
+      "Identify gaps in the current curriculum that Synergy Week could address",
+      "Discover students' aspirations for professional growth and self-improvement",
+      "Uncover specific skills, experiences, and activities students genuinely desire",
+      "Inform the design of a meaningful Synergy Week program"
+    ],
+    "briefing": "This research interviews master students of Industrial Design Engineering (tracks: Integrated Product Design, Strategic Product Design, and Interaction Design) about their needs and wishes for Synergy Week - a dedicated week within their curriculum. Previous editions were not successful, so the goal is to understand what students would genuinely value. The week must contribute professionally (skills, competencies, career preparation), educationally (practical and design-related learning), and support self-improvement as design professionals. The research explores students' authentic interests, unmet needs, and aspirations so the program (organized by Gert Hans and Jelle) can be designed around their input."
+  },
+  "questions": [
+    {
+      "question_id": "q1",
+      "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?",
+      "executive_summary": "Students interpret \"personal compass\" in multiple, practical ways: as values and ethics that guide career choices, as clarity about what kinds of work environments and tasks suit them, and as concrete knowledge about how to translate strengths into actionable next steps. This is reflected across the sample: 100% of participants contributed views that did not fit a single pattern (cluster c7), while substantial subsets asked for structured guidance (58.3%), clearer value-to-career mapping (50.0%), dialogic learning from practitioners (41.7%), opportunities to experiment (33.3%), soft‑skills and confidence-building (33.3%), and short hands‑on projects (25.0%).\n\nActionable conclusions: design Synergy Week as a multi‑track, mixed‑format week that privileges translation and practice over abstract reflection. Offer (a) short, hands‑on workshops that produce tangible outcomes and let students try skills (crafts, quick tool tutorials, mini pressure‑cooker projects); (b) structured, small‑group career workshops that end with micro‑action plans (what to do in 10 minutes / a day / a week) and map values to realistic job types; and (c) open conversational formats with alumni, practitioners and professors to surface lived trade‑offs (ethics vs. ambition) and real job tasks. Reserve optional unstructured time for students who primarily value the break itself. These elements respond to both majority needs for actionable focus (58.3%) and important minority signals (ethics, recharge, multicultural boundary work) that, if ignored, will make the week feel superficial.",
+      "clusters": [
+        {
+          "cluster_id": "c7",
+          "theme": "Other responses (diverse, non‑fitting answers)",
+          "participant_count": 12,
+          "percentage": 100.0,
+          "rank": 1,
+          "description": "This catch‑all cluster contains the full breadth of student meanings for 'personal compass' — from ethical orientation and career fit to hobbies, scheduling constraints and uncertainty about formats. Underneath the diversity is a shared pragmatic impulse: students are less interested in generic introspection and more in how self‑knowledge produces usable outcomes (job fit, competitive advantage, daily habits, tangible skills). Emotionally, responses range from curiosity and ambition (wanting to leverage values as strengths) to practical frustration (not knowing what activities would actually help) and a desire for both exploration and consolation (reassurance about big life choices). The cluster shows that 'personal compass' is not a single pedagogical target but a bundle of needs that require differentiated programming.",
+          "significance": "Because every participant touched on at least one idea here (100%), Synergy Week must be designed as modular and optional rather than one‑size‑fits‑all. Stakeholders should understand that offering only reflective exercises will leave most students unsatisfied; they want translation (values → opportunities), practical experiments, exemplars (alumni/practitioners), and sometimes simply time away from courses. Ignoring this diversity risks recreating prior unsuccessful editions that felt vague or irrelevant.",
+          "key_quotes": [
+            {
+              "quote": "Yeah, I guess many more reflections on what my values are, I guess would not be that helpful because I feel like for the, yeah, there are just some aspects about myself that I know. ... So I guess it's more like what does it imply? ... And also, by the way, where these, you know, who else has these and what has that given them? What has that brought them? I'm really curious whether there's something that I can, you know, that is basically either competitive advantage or that is something like a wind in the back that I should leverage.",
+              "context_before": "[user @ 226s]: I guess... I guess I still don't know what these value sets mean in terms of opportunities and the fit I have for them, you know, with them. And so I guess I would really like to know what would be the natural fit and to see whether the things that I like to pursue are in line with what my value sets and my compas are. But next to that, I also think, well, could you repeat this question one more time because I want to answer it.",
+              "context_after": "[agent @ 352s]: Okay,...",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Actually, I don't know.",
+              "context_before": "[user @ 300s]: Um...\n[agent @ 302s]: No worries, take all the time you need.",
+              "context_after": "[agent @ 317s]: That's perfectly okay. Sometimes it's hard to pinpoint exactly what kind of activity would be most beneficial.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Ik denk dat ik een sociale omgeving op de werkvloer belangrijk vind. Door te praten met anderen heb ik dat geleerd over mezelf.",
+              "context_before": "[agent @ 77s]: Dat is interessant, je noemt direct je toekomst en het werkveld. Waarom is het voor jou belangrijk om al in deze fase van je studie, tijdens de Synergy Week, na te denken over wat voor werk je leuk zou vinden en wat bij jouw visie past?",
+              "context_after": "[agent @ 148s]: Dat is een waardevol inzicht. Je hebt dus ontdekt dat een sociale werkomgeving voor jou belangrijk is. Als je nu denkt aan de Synergy Week, wat voor soort activiteit rondom dit thema – jezelf beter leren kennen en je persoonlijke kompas vinden – zou jou dan echt aanspreken? Wat zou je eruit willen halen?",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c6",
+          "theme": "Need for structured guidance, focus and actionable outcomes",
+          "participant_count": 7,
+          "percentage": 58.3,
+          "rank": 2,
+          "description": "Students in this cluster define learning about themselves as a process that requires scaffolding: they have many options and opinions available but need help narrowing down, sequencing and translating reflection into concrete steps. Motivations include anxiety about big decisions, time pressure (final year students), and the desire for measurable progress. Emotionally this cluster mixes relief at the idea of clear guidance with impatience for formats that actually produce tangible results rather than vague insight.",
+          "significance": "This finding directly answers the objective to design a Synergy Week that contributes professionally and educationally: students asked for workshop formats that end in micro‑actions, stepwise career exploration, and skill modules that build on existing competence. Program design should include concrete deliverables (e.g., action sheets, 10‑minute / day / week tasks, step plans) and curated learning paths so students can convert personal insight into career preparation.",
+          "key_quotes": [
+            {
+              "quote": "Het was een soort van workshop met waar wil je heen? Wat is momenteel je ultieme doel? Als in waar zie je jezelf al werken? ... En ja, voor de rest, het eindigt met een stappenplan maken.",
+              "context_before": "[user @ 60s]: Het eerste waar ik aan denk is wat ik op zich al heel veel over mezelf heb geleerd tijdens mijn tijd op de universiteit. ...",
+              "context_after": "[agent @ 245s]: En wat heeft je dat tot nu toe opgeleverd of geleerd?",
+              "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj"
+            },
+            {
+              "quote": "En aan het einde van de workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap te zetten?",
+              "context_before": "[user @ 757s]: Dat is een goeie. Ik denk dat ik me op zich wel, ik vind het gewoon heel moeilijk voor te stellen wat voor functies, stel je hebt straks ergens je eerste baantje, wat dat gaat inhouden, wat er verwacht van je wordt, hoe je dagelijks taken eruit zien. ...",
+              "context_after": "[agent @ 980s]: Oké, dus een activiteit die helpt bij het vinden van een stageplek of afstudeerproject, met concrete stappen en handvatten, is heel belangrijk.",
+              "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj"
+            },
+            {
+              "quote": "So my personal development based upon the skill which I want to grow. So those are the things which come first when I hear this. So again, learning is a more important thing. So it will be great if I know what to learn, how to learn, what I'm good at with some workshops, etc.",
+              "context_before": "[agent @ 0s]: Hey, good to see you! How's your day been so far?",
+              "context_after": "[agent @ 73s]: Why do you think that’s important to you, connecting your personal development and skills to your compass?",
+              "conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c4",
+          "theme": "Values, ethics and alignment with career directions",
+          "participant_count": 6,
+          "percentage": 50.0,
+          "rank": 3,
+          "description": "Students see the personal compass primarily as a values and ethics statement that must be honored in career decisions. This includes long‑term preferences (e.g., academic freedom vs. corporate aesthetics), moral trade‑offs in design, and the wish to align daily work environments with personal values (social workplace, autonomy). Underlying emotions include moral concern, desire for integrity, and anxiety about compromising values for professional success.",
+          "significance": "Synergy Week should explicitly address ethical positioning and value‑to‑career mapping: students want examples of how values show up in real roles and want help translating abstract ethics into practical job choices and negotiation strategies. Including ethics case discussions, practitioner panels on trade‑offs, and alumni stories showing value‑aligned careers will make the week feel meaningful rather than performative.",
+          "key_quotes": [
+            {
+              "quote": "Ehm... Ethiek?",
+              "context_before": "[agent @ 0s]: Hé, fijn dat je er bent! Hoe is je dag tot nu toe?",
+              "context_after": "[agent @ 58s]: Ethiek, interessant. Waarom is dat het eerste waar je aan denkt bij 'je kompas'?",
+              "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg"
+            },
+            {
+              "quote": "Yeah, I guess I'm quite, I know quite well of myself what I do and what I do not want to do in certain aspects. And that is mostly concerned, concerning types of work environments, type of jobs, I guess.",
+              "context_before": "[user @ 103s]: By asking questions about, like specifically within the courses, about what kind of the value sets are of yourself by asking yourself questions like why, why, why is that of interest to you? ...",
+              "context_after": "[agent @ 200s]: That's great...",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "I want to have a PhD because, yeah, in my mind, I feel like if I become a designer in the market, it will not come in a creative way but become the visual or aesthetic labor of some company.",
+              "context_before": "[agent @ 378s]: It sounds like you've tried reading books, but instead of gaining clarity, you found yourself feeling more confused by the variety of opinions and approaches.",
+              "context_after": "[agent @ 409s]: That's a great question. When we talk about a \"personal compass,\" we're thinking about your inner sense of direction.",
+              "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c3",
+          "theme": "Dialogues, peer/professional interactions and alumni/practitioner contact",
+          "participant_count": 5,
+          "percentage": 41.7,
+          "rank": 4,
+          "description": "This cluster emphasizes two‑way, social learning: conversations with peers, professors, alumni and practitioners are prioritized as the most effective route to self‑knowledge. Students value relatable narratives, informal Q&A and the chance to see how others with similar backgrounds navigated careers. Emotionally, students feel inspired and reassured by real stories and sharpen preferences through social comparison and feedback.",
+          "significance": "Designers of Synergy Week should prioritize low‑threshold conversational formats (fireside chats, small‑group alumni roundtables, mentoring circles) and mix senior professionals with recently graduated alumni so students can identify realistic trajectories. These formats address both career clarity and ethical trade‑offs, and they are perceived as higher‑value than solitary reading or one‑way lectures.",
+          "key_quotes": [
+            {
+              "quote": "Ik denk dat ik een sociale omgeving op de werkvloer belangrijk vind. Door te praten met anderen heb ik dat geleerd over mezelf.",
+              "context_before": "[agent @ 77s]: Dat is interessant, je noemt direct je toekomst en het werkveld.",
+              "context_after": "[agent @ 148s]: Dat is een waardevol inzicht. Je hebt dus ontdekt dat een sociale werkomgeving voor jou belangrijk is.",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            },
+            {
+              "quote": "Inspirerende mensen, waar je mee kan kletsen en nieuwe dingen van kan leren. Een beetje het vrije gesprek. Het gesprek aangaan met anderen over carrière, ontwerpen. Gewoon conversatie tussen professionals, tussen professoren en studenten. Ik denk dat dat het belangrijkste is.",
+              "context_before": "[user @ 870s]: Ik heb niet echt specifieke skills. Ik wil heel graag aanleren. Misschien originele manieren.",
+              "context_after": "[agent @ 981s]: Dat was ontzettend nuttig. Als ik het goed samenvat, dan hoor je dat voor jou het aangaan van vrije gesprekken met inspirerende mensen, zoals docenten en professionals, heel belangrijk is.",
+              "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg"
+            },
+            {
+              "quote": "Ik hoop heel erg dat ik mezelf zou kunnen herkennen in de verhalen die zij vertellen, omdat ze toch hetzelfde pad hebben belopen als ik ...",
+              "context_before": "[user @ 299s]: Ik zou er heel erg willen uithalen dat ik geholpen word.",
+              "context_after": "[agent @ 404s]: Dat is een mooi verlangen, om je te kunnen herkennen in de verhalen van oud-studenten en zo inzicht te krijgen in de mogelijkheden na je studie.",
+              "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c2",
+          "theme": "Experimentation, hobbies and unstructured time for self‑exploration",
+          "participant_count": 4,
+          "percentage": 33.3,
+          "rank": 5,
+          "description": "Students describe self‑discovery as a longer, trial‑and‑error journey and value opportunities to experiment with hobbies, spiritual practices or simply unstructured time. They view the week as a low‑risk space to try new activities (pottery, jewelry, languages, Pilates), discover affinities, and recharge. Motivations include curiosity, stress relief, and the need to test preferences through doing rather than theorizing.",
+          "significance": "Synergy Week should include short, exploratory sessions and optional free time so students can experiment without long commitments. Offering one‑off taster workshops and easily replicable take‑home activities increases engagement and helps students discover aptitudes quickly—critical for those who learn by doing rather than reading or reflection.",
+          "key_quotes": [
+            {
+              "quote": "I think it's a journey that takes a bit more time than the week of Synergy Week. But maybe you can get to try different stuff so figure out what you want to do or maybe uh... um, read some books that might help you for your career or attend some activities or just get to enjoy the time, enjoy the hobbies.",
+              "context_before": "[agent @ 6s]: Great, thanks for asking. As you know, we’re currently working on setting up Synergy Week.",
+              "context_after": "[agent @ 110s]: That's an interesting point. You feel it's a longer journey, but Synergy Week could offer a starting point or a way to explore different facets of yourself.",
+              "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx"
+            },
+            {
+              "quote": "Omdat ik denk dat het een beetje een proces is van trial and error. Ja, je kan van tevoren wel heel veel nagaan denken over hoe jij als persoon in elkaar zit. Maar als je pas echt dingen gaat doen, dan weet je zeker of dat iets is voor jou of niet en welke richting je bijvoorbeeld ook op wil.",
+              "context_before": "[user @ 70s]: Dat vind ik lastig om te zeggen, omdat ik eigenlijk die andere twee onderwerpen die je benoemde ...",
+              "context_after": "[agent @ 180s]: Dat is een heel heldere uitleg. Het idee van 'trial and error' en het ontdekken van je pad door te doen, is heel herkenbaar.",
+              "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9"
+            },
+            {
+              "quote": "Yeah. Yeah, yeah, yeah, definitely. Because for me Synergy Week was more like recharging and having my own time. I didn't really participate much about the school activities so maybe I don't have that much useful stuff that I can give to you but I think it's really valuable that students get some just time to not going to the university or to courses.",
+              "context_before": "[user @ 1007s]: Uh...",
+              "context_after": "[agent @ 1099s]: Thank you for sharing that. You feel you weren't fully stimulated to reflect deeply. Could you tell me why you think that was the case?",
+              "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c5",
+          "theme": "Soft skills, confidence, boundaries and handling uncertainty",
+          "participant_count": 4,
+          "percentage": 33.3,
+          "rank": 6,
+          "description": "Students want concrete help with the interpersonal and intrapersonal competencies that make design practice possible: presentation confidence, managing client conversations, absorbing feedback without losing direction, setting boundaries in teams, and navigating multicultural team dynamics. Beneath this is often anxiety about the unpredictable nature of soft skills and how to measure progress.",
+          "significance": "Synergy Week should include practiceable soft‑skills modules (presentation clinics, uncertainty management workshops, role plays for client conversations, exercises in giving/receiving feedback) and sessions on multicultural collaboration and boundary setting. These will strengthen students' ability to convert technical competence into professional success and reduce decision anxiety.",
+          "key_quotes": [
+            {
+              "quote": "Ik zou zeggen, vooral het doorhebben van hoe je stevig in je schoenen kan staan als een designer. Omdat een hoop designers best wel een hoop stress hebben over hun ontwerpen, of ze nou goed zijn. En omdat ze best wel onzeker zijn, omdat ze nou niet echt harde skills, maar een hoop soft skills aanleren. Ik denk dat het heel belangrijk is.",
+              "context_before": "[agent @ 0s]: Hé, fijn dat je er bent! Hoe is je dag tot nu toe?",
+              "context_after": "[agent @ 82s]: Dat is een interessant punt. Waarom denk je dat het belangrijk is om als designer stevig in je schoenen te staan, zeker gezien het aspect van soft skills?",
+              "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger"
+            },
+            {
+              "quote": "Een workshop om te gaan met onzekerheid als een ontwerper. Of...",
+              "context_before": "[agent @ 152s]: Oké, dat snap ik. Als je dan nu denkt aan de Synergy Week, wat voor soort activiteit rondom dit thema ... zou jou dan echt aanspreken?",
+              "context_after": "[agent @ 177s]: Dat klinkt als een concrete wens. Kun je iets...",
+              "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger"
+            },
+            {
+              "quote": "That is multicultural management. Because in this university there are many different kinds of cultures. We act differently, we have different values on different stuff and opinions. We have different time schedules, we have different opinions on the work value.",
+              "context_before": "[user @ 553s]: Yeah, actually, I feel like this university have a lot of opportunities that I can do because I have already found a lot of opportunity ...",
+              "context_after": "[agent @ 753s]: It sounds like you're looking for support in managing your time effectively, maintaining stability when working on multiple projects with different people, and developing multitasking skills to navigate these demands efficiently.",
+              "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c1",
+          "theme": "Practical, hands‑on skill workshops and short projects",
+          "participant_count": 3,
+          "percentage": 25.0,
+          "rank": 7,
+          "description": "Students in this cluster prioritize short, concrete skill experiences they can finish in a few hours or a week: craft workshops (jewelry, pottery), short technical tool clinics (Blender rendering), and mini‑projects that produce tangible artifacts. The underlying motivation is twofold: (1) discovery through doing, and (2) the desire for visible, take‑home evidence of learning (a piece, a skill, a mini‑project result).",
+          "significance": "Including replicable, time‑bounded workshops that produce a tangible outcome will increase participation and satisfaction. These offerings also serve the dual purpose of relaxation and skills diversification, making Synergy Week attractive to students seeking both recharge and professional growth.",
+          "key_quotes": [
+            {
+              "quote": "I would like to do skills that I usually don't do, such as, that are not part of my curriculum. For example, I guess drawing lessons or like, I don't know, making jewelry. I don't know, something that is more skill-based.",
+              "context_before": "[agent @ 0s]: Hey, good to see you! How's your day been so far?",
+              "context_after": "[agent @ 75s]: It’s interesting that you mention skills like drawing or jewelry making.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "I would love a jewelry-making workshop because it would be something very fun that I haven't tried out so far. I think it's also not that hard to complete within a couple of hours, and it is, yeah, it's outside of my usual routine.",
+              "context_before": "[user @ 258s]: I learned that right now it's a little bit tight in my schedule to be thinking two weeks in advance, like pottery requires.",
+              "context_after": "[agent @ 320s]: That’s a great suggestion! A jewelry-making workshop sounds like a fun and engaging activity.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "Ik denk dan een praktijkgerichte opdracht. Misschien is het ook wel leuk om juist andere faculteiten erbij te betrekken en dan een soort mini-project te doen binnen de Synergy Week en misschien is dat wel langer dan één sessie, dat je gewoon een week lang als een soort pressure cooker sessie aan een project werkt.",
+              "context_before": "[user @ 463s]: Ja, ik denk dat op zich leren samenwerken met andere disciplines... ook wel heel waardevol kan zijn.",
+              "context_after": "[agent @ 573s]: Dat klinkt als een heel concrete en uitdagende invulling!",
+              "conversation_id": "conv_6901k7vn2m6wff78qdcc9m1w18eq"
+            }
+          ]
+        }
+      ],
+      "gems": [
+        {
+          "insight": "Students explicitly reject generic value‑identification exercises and instead want the program to translate values into concrete competitive advantages, market fit and examples of people who leveraged similar values.",
+          "source_quote": "Yeah, I guess many more reflections on what my values are, I guess would not be that helpful because I feel like for the, yeah, there are just some aspects about myself that I know. ... So I guess it's more like what does it imply? ... And also, by the way, where these, you know, who else has these and what has that given them? What has that brought them? I'm really curious whether there's something that I can, you know, that is basically either competitive advantage or that is something like a wind in the back that I should leverage.",
+          "source_conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+          "why_it_matters": "Designing sessions that map student values directly to market signals (roles, companies, portfolio choices) will make Synergy Week uniquely useful. This is a strategic pivot from reflection toward value‑to‑career translation that could materially increase perceived ROI and uptake."
+        },
+        {
+          "insight": "A meaningful minority experience: many students value the week simply as unstructured time to recharge and explore outside the curriculum — not all want organized programming.",
+          "source_quote": "Yeah. Yeah, yeah, yeah, definitely. Because for me Synergy Week was more like recharging and having my own time. I didn't really participate much about the school activities so maybe I don't have that much useful stuff that I can give to you but I think it's really valuable that students get some just time to not going to the university or to courses.",
+          "source_conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+          "why_it_matters": "Offering optional unstructured slots or a 'quiet cohort' preserves goodwill among students who need downtime; forcing full programming risks disengaging this group and recreating past dissatisfaction."
+        },
+        {
+          "insight": "Micro‑action outputs are disproportionately valued: students want concrete 'what to do next' checklists broken down into 10‑minute, daily and weekly actions.",
+          "source_quote": "En aan het einde van de workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap te zetten?",
+          "source_conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+          "why_it_matters": "Including micro‑action outputs turns reflection into momentum. It is an inexpensive design choice (templates, worksheets) that directly increases perceived utility and helps students make measurable progress toward career decisions."
+        }
+      ]
+    },
+    {
+      "question_id": "q2",
+      "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?",
+      "executive_summary": "Students primarily frame their \"professional future\" in practical, action-oriented terms: 83.3% (10/12) describe concrete preparations such as internships, part-time work, portfolios, networking, language learning and participation in dream teams or volunteer roles. These activities are seen both as experiential learning and as positioning tools (portfolio, LinkedIn, company fairs). A large share (66.7%) simultaneously report mixed emotions — excitement plus uncertainty — about the transition from student to professional life, worrying about loss of time for personal projects, unclear career identities, and difficulty imagining concrete roles.\n\nFor Synergy Week this points to two priorities: create short, high-impact, hands-on sessions that produce tangible outputs (portfolio coaching, templates, mock interviews, budgeting frameworks) and reduce affective barriers (clarify expectations for extracurriculars; provide accessible industry exposure). Minority but strategically important viewpoints (entrepreneurship/startups, project/design management, and academic/PhD ambitions — present in ~25% and 16.7% of participants) show demand for bespoke tracks (e.g., entrepreneurship clinic, project-management templates, academic career mentoring). Actionable design implications: prioritize portfolio clinics with coaching and follow-up steps, industry-facing formats (company fair, shadowing, alumni stories), and one-on-one career conversations (practical + psychosocial) that leave students with clear next steps.",
+      "clusters": [
+        {
+          "cluster_id": "c1",
+          "theme": "Practical preparation activities and tangible steps students are taking",
+          "participant_count": 10,
+          "percentage": 83.3,
+          "rank": 1,
+          "description": "This cluster groups students who conceive their professional future as something to be built through concrete actions. Their mental model links career readiness with demonstrable experience: internships, part-time jobs, dream teams, portfolios and websites, volunteering, language study, and selecting thesis topics aligned with career goals. Motivations are instrumental (signal competence to employers), developmental (learn how to operate at professional scale) and identity-forming (becoming the kind of designer they want to be). Many respondents also propose pragmatic Synergy Week formats that produce reusable artifacts — templates, portfolio pages, budgeting rules-of-thumb — rather than abstract career talks.",
+          "significance": "For Synergy Week design this is the dominant user demand: students want tangible outputs and concrete guidance that reduce effort post-event. Investments in short coached sessions (portfolio ‘pimping’, mock interviews, simple finance templates, LinkedIn clinics) will be perceived as high value and are likely to increase participation and perceived usefulness. Failing to deliver practical artifacts risks repeating past low-impact editions.",
+          "key_quotes": [
+            {
+              "quote": "van een portfolio... Ik doe nu een dream team, emergence. Dus dat sluit die functie die ik daar nu vervul, die sluit heel erg aan op wat ik later wil gaan doen. Dus dat is best wel een tijd van wat meer professioneel niveau qua schaal en partners en impact en product.",
+              "context_before": "Nou, je moet op een gegeven moment een balans vinden tussen de morele en professionele ambitie en aan de andere kant wil je ook gewoon geld verdienen en er zullen ook andere dingen een rol spelen, dus waar een woonplek een woonplek vinden en hoe ga ik wonen, een huisje vinden, partner en dat soort persoonlijke dingen allemaal combineren met de ambitie van werk. wil naast je werk wil je ook nog tijd funeren aan hobby's of ga je meteen 100% in je werk en hoe gaat mijn leven als fulltime designer eruit zien als een burger als het ware dat vind ik wel spannend maar het is ook wel leuk om fulltime en op grote schaal en op een heel serieuze manier met ontwerpen bezig te zijn",
+              "context_after": "van een portfolio... Ik doe nu een dream team, emergence. Dus dat sluit die functie die ik daar nu vervul, die sluit heel erg aan op wat ik later wil gaan doen. Dus dat is best wel een tijd van wat meer professioneel niveau qua schaal en partners en impact en product. Dus dat is interessant. Dat doe ik met mensen samenwerken hoe ik functioneer op zo'n plek. Ja, netwerk een beetje. Zorg dat ik de mensen die ik interessant vind, dat ik die een beetje in de gaten hou. Zodat ik daar later op terug kan komen. Ik denk een beetje over waar ik wil werken. Eigenlijk ben ik voornamelijk bezig met gewoon dit ontwerpen worden en de persoon worden die ik ook in het professioneel leven wil zijn. En hoe dat dan aan een baan en een ding gekoppeld wordt, dat is een beetje secundair",
+              "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg"
+            },
+            {
+              "quote": "So I'm networking whenever and wherever I can when I see interesting opportunities arising. And I'm also working two jobs at the moment that are offering me some sort of input that I could use later on in my work. And I have taken some volunteer positions that are good to learn skills and also showcase what I'm good at.",
+              "context_before": "It's frustrating because I don't know where to start, and I think it's also very hard to select the right projects because ideally I would want to have a portfolio with all of my projects, and then when I apply for a job, choose the ones that are interesting and then just delete the other slides. But it is very time consuming, and yeah, it needs to be very thought through.",
+              "context_after": "So I'm networking whenever and wherever I can when I see interesting opportunities arising. And I'm also working two jobs at the moment that are offering me some sort of input that I could use later on in my work. And I have taken some volunteer positions that are good to learn skills and also showcase what I'm good at.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "a new innovation or development, we don't know the budget or investment which is need for it. So if there are any kind of activity, we can develop some framework or a kind of recreation for it. And like a rough idea how we can calculate the budget or investment for a new innovation takes while we are designing or developing a product.",
+              "context_before": "Yes, kind of financial area. And those are the things which I didn't learn a lot during my education. If there is some kind of area where we can focus on finance and how to manage finance during an innovation or a product development cycle, it will be more helpful.",
+              "context_after": "a new innovation or development, we don't know the budget or investment which is need for it. So if there are any kind of activity, we can develop some framework or a kind of recreation for it. And like a rough idea how we can calculate the budget or investment for a new innovation takes while we are designing or developing a product.",
+              "conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c6",
+          "theme": "Uncertainty, mixed emotions and transition-related concerns",
+          "participant_count": 8,
+          "percentage": 66.7,
+          "rank": 2,
+          "description": "Students in this cluster experience the professional future as a psychological and practical transition: excitement about new opportunities is entwined with anxiety, vagueness and fear of making the wrong choice. The uncertainty is both existential (identity, choosing between entrepreneurship vs employed roles) and pragmatic (how to keep learning while working full-time, what a 'real' job will look like). Many are focussed on finishing studies and find it hard to deeply research career options now, which defers commitment and increases stress.",
+          "significance": "This affects uptake and the kind of support students need: Synergy Week must do more than deliver information — it must reduce affective barriers. Programs that simulate the 'feel' of work (mock interviews, day-in-the-life shadowing), and sessions about sustaining a learning rhythm post-graduation will lower anxiety and make guidance actionable. Ignoring emotional transition costs engagement and leaves students without the confidence to act on practical advice.",
+          "key_quotes": [
+            {
+              "quote": "Definitely uncertainty in the sense that I'm simply not certain and also high risk and also something very creative. So I get all these aspects and there are all these ideas I have about what the work is probably going to be like. I'm just not sure whether I would like either of the options that I'm kind of debating.",
+              "context_before": "I think I'm quite clear on regarding my value set. And when I'm giving a value, I quite quickly can tell whether it fits me or whether it doesn't align with me. So I guess it's more like what does it imply? That is what I'm interested in. And also, by the way, where these, you know, who else has these and what has that given them? What has that brought them? I'm really curious whether there's something that I can, you know, that is basically either competitive advantage or that is something like a wind in the back that I should leverage. And so it's not just about what you're doing. It's about what you're doing and what you're doing. I'm really curious what's hidden in me.",
+              "context_after": "Definitely uncertainty in the sense that I'm simply not certain and also high risk and also something very creative. So I get all these aspects and there are all these ideas I have about what the work is probably going to be like. I'm just not sure whether I would like either of the options that I'm kind of debating. And that is namely whether to go into entrepreneurship, which is like super high risk. And then the other option is getting a job as like a design or yeah, basically a designer or innovator.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Ook weer een beetje onzekerheid, denk ik.",
+              "context_before": "Je gaf aan dat een workshop over het omgaan met onzekerheid als ontwerper je zou aanspreken. Kun je daar iets meer over vertellen? Wat zou je specifiek uit zo'n workshop willen halen, of hoe zou die eruit moeten zien om voor jou waardevol te zijn?",
+              "context_after": "Nou, het is vooral gewoon dat ik niet zo goed weet wat ik nou hierna wil doen, na mijn opleiding. Ik heb al best wel wat, ik heb er nog wel een workshop voor gedaan en ik ben bij best wel een hoop evenementen geweest, maar ik heb gewoon nog niet echt dat ene gevonden wat me echt heel erg aanspreekt. Ik vind het allemaal, vind ik het wel interessant, maar of ik het interessant genoeg vind om daadwerkelijk ook in die sector te gaan werken, dat vind ik lastig.",
+              "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger"
+            },
+            {
+              "quote": "Je moet je toch gaan voorbereiden op een soort nieuwe fase in je leven. En studeren is dan tot dan toe het grootste deel van je leven geweest. En je staat op de basisschool, middelbare school, universiteit. Nou, dan ben je twintig jaar verder. En dan moet je gaan werken. En dat is, denk ik voor veel mensen, een nieuw...",
+              "context_before": "Kijk, dit is het laatste studiejaar voor mij, dus hierna moet ik gaan werken. Dat doe ik nu ook al part-time naast mijn studie. Ja, voor mij is het... Ja, hoe zeg je dat?",
+              "context_after": "Je moet je toch gaan voorbereiden op een soort nieuwe fase in je leven. En studeren is dan tot dan toe het grootste deel van je leven geweest. En je staat op de basisschool, middelbare school, universiteit. Nou, dan ben je twintig jaar verder. En dan moet je gaan werken. En dat is, denk ik voor veel mensen, een nieuw...",
+              "conversation_id": "conv_6901k7vn2m6wff78qdcc9m1w18eq"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c8",
+          "theme": "Other responses",
+          "participant_count": 8,
+          "percentage": 66.7,
+          "rank": 3,
+          "description": "This cluster captures varied, single-item responses that don't fit the main themes but add texture: some students simply equate 'professional future' with the concrete work they will do; others emphasize inspiration from admired companies and people; some describe interest in understanding how consultancies work or emphasize the value of meeting companies informally. These replies indicate heterogeneous yet actionable preferences for Synergy Week activities.",
+          "significance": "While not dominant, these perspectives point to low-effort, high-value program additions: brief 'role-explainers', alumni stories, and informal company interactions. They validate including lightweight, curiosity-driven formats (short panels, inspirational talks) alongside the practical workshops.",
+          "key_quotes": [
+            {
+              "quote": "Ja, dan toch weer een beetje betrekking tot het werk in de toekomst dat ik ga doen.",
+              "context_before": "Dat is een mooi inzicht dat je hebt gekregen. Je hebt ontdekt dat de sociale sfeer op de werkvloer voor jou doorslaggevend is in je werkplezier.",
+              "context_after": "Ja, ik kijk er naar uit. Maar op dit moment is het een beetje... heb ik geen idee wat er mij te wachten staat.",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            },
+            {
+              "quote": "Ik had het over dat ik denk aan bedrijven die ik interessant vind en die me inspireren en aan mensen die me inspireren en het werk dat ze doen dat me inspireert.",
+              "context_before": "Spannend, zin in. Ik heb al een aantal, ik heb dan denk ik aan bedrijven die ik interessant vind, of mensen, professionals die me inspireren. Dus ontwerpers, filosofen, mensen die ergens in een bepaald vak heel mooi werk doen.",
+              "context_after": "Dat is helder. Je noemde eerder dat je professionele toekomst zowel spannend als iets is waar je zin in hebt. Zou je daar iets meer over kunnen vertellen? Wat maakt het spannend en wat geeft je er zin in?",
+              "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg"
+            },
+            {
+              "quote": "Ik vind de beurs die elk jaar op IOO plaatsvindt... met de vele bedrijven, met wie je kan kletsen, echt superleuk.",
+              "context_before": "Ik ben nu bezig met een portfolio. En ik wil ook nog een website gaan maken. Ik ben ook sinds kort begonnen met LinkedIn. Wat ik eigenlijk best vreselijk vind. Maar het moet wel helaas komen. Ik heb ook wat stages gelopen. En ga in de toekomst zeker wat stages lopen. En ik wil ook nog naar het buitenland toe gaan.",
+              "context_after": "Dat klinkt alsof je al concrete stappen aan het zetten bent. Stel je voor: je kunt één activiteit kiezen tijdens de Synergy Week die jou perfect helpt met die toekomst. Hoe zou die activiteit eruitzien?",
+              "conversation_id": "conv_8201k80ds1f6ed0sdsnw2q2t8t87"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c3",
+          "theme": "Networking, industry exposure and mentoring (learning from others and companies)",
+          "participant_count": 5,
+          "percentage": 41.7,
+          "rank": 4,
+          "description": "Students in this cluster want direct contact with industry and people who have made career decisions: alumni panels, company fairs, day-long shadowing, tours of startup spaces, and concrete explanations of how firms operate. Motivation stems from wanting real-world signals (what do roles look like? what problems do startups face?), reducing the 'sandbox' effect of university, and gaining access to networks and investor pathways. They value hearing decision narratives and seeing realistic day-to-day practice.",
+          "significance": "Industry exposure is a lever for both information and confidence. For Synergy Week, formats like an enlarged IOO-style fair, facilitated alumni storytelling, short shadowing opportunities, and company-led case afternoons would satisfy curiosity, lower barriers to extracurricular uptake, and provide real follow-on contacts. These formats can also be used to clarify what extracurricular commitments look like, increasing future participation.",
+          "key_quotes": [
+            {
+              "quote": "I guess that I would want to hear more about the experiences of others in their journeys and how they made decisions. Really also to think about the stuff at hand and that's in front of me.",
+              "context_before": "that is intertwined with it. But, you know, that is kind of what I'm trying to also do through networking.",
+              "context_after": "I guess that I would want to hear more about the experiences of others in their journeys and how they made decisions. Really also to think about the stuff at hand and that's in front of me.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Ik vind de beurs die elk jaar op IOO plaatsvindt... met de vele bedrijven, met wie je kan kletsen, echt superleuk.",
+              "context_before": "Ik ben nu bezig met een portfolio. En ik wil ook nog een website gaan maken. Ik ben ook sinds kort begonnen met LinkedIn. Wat ik eigenlijk best vreselijk vind. Maar het moet wel helaas komen. Ik heb ook wat stages gelopen. En ga in de toekomst zeker wat stages lopen. En ik wil ook nog naar het buitenland toe gaan.",
+              "context_after": "Dat klinkt alsof je al concrete stappen aan het zetten bent. Stel je voor: je kunt één activiteit kiezen tijdens de Synergy Week die jou perfect helpt met die toekomst. Hoe zou die activiteit eruitzien?",
+              "conversation_id": "conv_8201k80ds1f6ed0sdsnw2q2t8t87"
+            },
+            {
+              "quote": "Ik zou het heel erg leuk vinden om als industrieel ontwerpen student een dagje mee te kunnen lopen met dat soort mensen. Dus bijvoorbeeld dat er een tour om de Dreamhal wordt gegeven of dat je bij een bepaalde, bijvoorbeeld Cojack of Unipartners of et cetera, dat je een dagje kan meelopen om te kijken hoe dat is.",
+              "context_before": "Oké, dat is een heel duidelijke toelichting. Het belang van buitenschoolse activiteiten, zoals deelname aan besturen of dreamteams, voor zowel persoonlijke ontwikkeling als je professionele toekomst als ontwerper is dus een belangrijk punt voor jou.",
+              "context_after": "Of mensen die bezig zijn met het oprichten van een start-up, dat je kan meekijken met, oh, tegen welke problemen lopen deze mensen aan, et cetera. Of een case middag organiseren vanuit dit soort externe partijen die dus dan komen en aangeven wat zij precies allemaal doen en wat de mogelijkheden zijn.",
+              "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c2",
+          "theme": "Portfolio work: challenges, dislike, and desire for coaching/workshops",
+          "participant_count": 4,
+          "percentage": 33.3,
+          "rank": 5,
+          "description": "Students express frustration with portfolio creation: they find it daunting, time-consuming and conceptually unclear (what to include, how to tailor projects to roles). There is strong demand for structured, coached portfolio sessions that provide templates, curation advice, role-specific tailoring and inspiration for different portfolio styles. Some have already attended workshops and found them helpful but want more hands-on, coached formats with concrete outputs.",
+          "significance": "Portfolio-building is a primary pain point that stands between students and successful job applications. Delivering coached portfolio clinics during Synergy Week (small group coaching, follow-up templates, role-mapping of projects) will directly address the highest-impact need many students voiced and produce visible outcomes they can use immediately.",
+          "key_quotes": [
+            {
+              "quote": "I hate creating portfolios.",
+              "context_before": "The second theme is your ‘professional future’. What kind of images or thoughts does that bring up for you?",
+              "context_after": "It's frustrating because I don't know where to start, and I think it's also very hard to select the right projects because ideally I would want to have a portfolio with all of my projects, and then when I apply for a job, choose the ones that are interesting and then just delete the other slides.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "I would want to get coaching, so somebody helping me, first of all, pimp up my projects and explain them in a way that is interesting, where I can make the most out of what I have done. Then I would also want somebody to coach me on which projects are interesting for what kind of job. And I would also want somebody to inspire me with different choices of portfolios and how you can create a meaningful portfolio that makes a difference in your application.",
+              "context_before": "So I'm networking whenever and wherever I can when I see interesting opportunities arising. And I'm also working two jobs at the moment that are offering me some sort of input that I could use later on in my work. And I have taken some volunteer positions that are good to learn skills and also showcase what I'm good at.",
+              "context_after": "I would want to get coaching, so somebody helping me, first of all, pimp up my projects and explain them in a way that is interesting, where I can make the most out of what I have done. Then I would also want somebody to coach me on which projects are interesting for what kind of job. And I would also want somebody to inspire me with different choices of portfolios and how you can create a meaningful portfolio that makes a difference in your application.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c4",
+          "theme": "Career guidance, counseling and desire for structured, actionable support",
+          "participant_count": 4,
+          "percentage": 33.3,
+          "rank": 6,
+          "description": "These students explicitly ask for structured guidance: career counseling that is country-specific (job trends, application requirements), follow-up steps, and even one-on-one support to talk through uncertainty (they liken it to psychotherapy). They want sessions that produce clear next steps and long-term sustainment tools (how to continue learning after graduation), not one-off inspirational talks.",
+          "significance": "Synergy Week should include mechanisms for personalized, actionable advising: short counseling slots, country/sector briefs, and workshops that end with a concrete action plan. Offering follow-up channels (templates, mentorship sign-ups) will convert one-off advice into sustained career development.",
+          "key_quotes": [
+            {
+              "quote": "Career counseling?",
+              "context_before": "It sounds like you're in a phase of active exploration, with your thesis topic undecided and your internship providing practical experience. It's clear you have a direction in mind, focusing on design or strategy, and a geographical preference for European countries.",
+              "context_after": "Career counseling? Career counseling, that's an interesting idea. Why do you think that would be so valuable to you in preparing for your professional future?",
+              "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx"
+            },
+            {
+              "quote": "Weet ik niet. Iets wat een beetje begeleidend is en wat je kan helpen sturen in de juiste richting. En vooral ook iets wat duidelijke vervolgstappen oplevert. Duidelijke handvatten waar ik mee verder kan gaan, zelfstandig, buiten de workshop om, om me erin door te ontwikkelen.",
+              "context_before": "Ik ben begonnen aan een portfolio, maar ik weet eigenlijk niet zo goed hoe ik dat moet aanpakken. En voor de rest, ja, weet ik gewoon niet zo goed wat het verstandigste is om te doen.",
+              "context_after": "Weet ik niet. Iets wat een beetje begeleidend is en wat je kan helpen sturen in de juiste richting. En vooral ook iets wat duidelijke vervolgstappen oplevert. Duidelijke handvatten waar ik mee verder kan gaan, zelfstandig, buiten de workshop om, om me erin door te ontwikkelen.",
+              "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger"
+            },
+            {
+              "quote": "Or even just like... How do you call it? Psychotherapy? Something like that. Just to have someone that you can talk about it.",
+              "context_before": "Career counseling, that's an interesting idea. Why do you think that would be so valuable to you in preparing for your professional future?",
+              "context_after": "It sounds like you're looking for a space where you can openly discuss your aspirations and uncertainties, and receive tailored guidance.",
+              "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c5",
+          "theme": "Specific career trajectories and role preferences",
+          "participant_count": 3,
+          "percentage": 25.0,
+          "rank": 7,
+          "description": "A subset of students have clearer directional preferences: entrepreneurship/startups, project or design management, or an academic/PhD path. These responses are characterized by active exploration (running startups, aligning coursework to project management) or long-term planning (identifying mentors for PhD entry). Their motivations differ: entrepreneurship for autonomy and market learning; project management for enabling innovation pathways; PhD for intellectual freedom and the ability to shape student and industry collaborations.",
+          "significance": "Although a minority, these trajectories require differentiated programming: an entrepreneurship clinic (market validation, sales basics), project-management templates and finance-for-design sessions, and academic-career advising. Offering parallel micro-tracks during Synergy Week signals inclusivity for different professional aims and increases perceived relevance across student segments.",
+          "key_quotes": [
+            {
+              "quote": "Yeah, so definitely I'm currently trying both entrepreneurship by doing actually a startup. And I guess that is teaching me kind of how it is to seek for market demand and to see how difficult it is to actually do all the steps of making a product, getting it out there, getting feedback, seeing whether people want such a thing and then doing sales, like the whole thing.",
+              "context_before": "Yeah, definitely. You know, I am currently not rich by any means, and it feels very scary to actually pursue the path of entrepreneurship and also to, you know, currently I wouldn't want to drop out because there's just no indicator of likely success. Although I really love that kind of work. And yeah, yeah, I guess really the kind of work and the reasons for doing such a job, namely autonomy and, you know, personal interest, ambition.",
+              "context_after": "Yeah, so definitely I'm currently trying both entrepreneurship by doing actually a startup. And I guess that is teaching me kind of how it is to seek for market demand and to see how difficult it is to actually do all the steps of making a product, getting it out there, getting feedback, seeing whether people want such a thing and then doing sales, like the whole thing. And also to kind of give you a little bit of an idea of what the program is about.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "OK my future job or professional area which I am planning to look into a project management or design management area.",
+              "context_before": "Okay, clear. The second theme is your ‘professional future’. What kind of images or thoughts does that bring up for you?",
+              "context_after": "This is what I'm looking forward to, not something daunting.",
+              "conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn"
+            },
+            {
+              "quote": "My professional future, actually, I want to get my PhD.",
+              "context_before": "Yeah, actually become an academic professor. Wait a minute, I still want to add something to the first point.",
+              "context_after": "My professional future, actually, I want to get my PhD. And I think I'm running out of time of this interview. But can I still talk with you?",
+              "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c7",
+          "theme": "Professional identity and values",
+          "participant_count": 2,
+          "percentage": 16.7,
+          "rank": 8,
+          "description": "A smaller group foregrounds identity and values: they see career choice as an extension of personal identity and refuse roles driven solely by economic value. For some, professional meaning and ethical alignment (and the ability to help others) are primary selection criteria. This cluster also highlights the importance of recognizing extracurriculars and personal projects as legitimate pathways to professional identity.",
+          "significance": "These responses signal that Synergy Week should not be purely transactional. Including sessions that discuss values-alignment, meaningful work, and how to articulate non-economic impact in applications will resonate with value-driven students and support authentic career choices.",
+          "key_quotes": [
+            {
+              "quote": "Ja, dan moet ik eerlijk zeggen dat ik eigenlijk wel weer een beetje terugval op het vorige thema. Omdat ik dus, ik zie jezelf als persoon en je professionele kant heel erg als één en die heel erg met elkaar verbonden is.",
+              "context_before": "Ja, dat zou me heel fijn lijken. En ik denk ook dat het leuk is om een soort interactieve workshop met die mensen te doen.",
+              "context_after": "Dus wat betreft de professionele kant zou ik heel erg ook naast dat ik dus zou aanraden om dus met oud-studenten en hoe zij het bijvoorbeeld hebben gedaan en waar zij terecht zijn gekomen, zou ik het ook heel fijn vinden om wat betreft je professionele toekomst, dat er advies wordt gegeven in hoe je bijvoorbeeld een goed cv kan opbouwen.",
+              "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9"
+            },
+            {
+              "quote": "I don't want to dive deeper into the business area because that's a bit like crap. Like I need to do something only for economic value, but whenever you're talking about the business, it's not just about the money.",
+              "context_before": "That's wonderful that you've already identified a mentor! Having that guidance can make a big difference.",
+              "context_after": "Yeah, I think so. Because becoming a PhD I can develop a lot of design ideas and cooperate with companies and ask for cooperation. Students also want to get jobs from the company and we can also foster the students what they want to achieve.",
+              "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05"
+            }
+          ]
+        }
+      ],
+      "gems": [
+        {
+          "insight": "Some students explicitly want career counselling that functions like psychotherapy — a safe space to talk through uncertainties, not just a checklist of jobs.",
+          "source_quote": "Or even just like... How do you call it? Psychotherapy? Something like that. Just to have someone that you can talk about it.",
+          "source_conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+          "why_it_matters": "Offering empathic, one-on-one career conversations (short counseling slots or 'career chats') could unlock engagement among anxious students who avoid generic workshops. This format is low-cost, high-impact: it addresses emotional barriers to action and can be paired with concrete next steps."
+        },
+        {
+          "insight": "Students ask for practical financial heuristics for product development (budget/investment rough calculations) — a gap in the curriculum that students notice and want to fill.",
+          "source_quote": "a new innovation or development, we don't know the budget or investment which is need for it. So if there are any kind of activity, we can develop some framework or a kind of recreation for it. And like a rough idea how we can calculate the budget or investment for a new innovation takes while we are designing or developing a product.",
+          "source_conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn",
+          "why_it_matters": "Teaching simple budgeting frameworks (order-of-magnitude cost templates, prototyping cost calculators) would deliver immediate professional value and differentiate Synergy Week from standard portfolio workshops. It prepares students for roles that require commercial understanding (consultancy, product management)."
+        },
+        {
+          "insight": "Unclear expectations about extracurriculars deter students from participating — first-hand shadowing or clear case-days reduce that barrier.",
+          "source_quote": "Ik vond het in eerste instantie altijd heel erg moeilijk om een keuze te maken of dat ik zo'n buitenschoolse activiteit zou willen doen. ... omdat ik van tevoren gewoon niet wat ik daarvan kon verwachten.",
+          "source_conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+          "why_it_matters": "Providing short taster experiences (tour, one-day shadowing, 'case afternoon') or clear pre-event descriptions will increase uptake of extracurricular paths like dream teams. This is an inexpensive behavioral nudge that can expand students' practical exposure and reduce later regret about choices."
+        }
+      ]
+    },
+    {
+      "question_id": "q3",
+      "question_text": "What specific skills related to their professional future would students like to learn?",
+      "executive_summary": "Students want practical, career-ready skills delivered in applied formats. The largest grouping (cluster c9 — 83.3% of participants) contains diverse, concrete asks: business/entrepreneurship (sales, networking, product marketing), portfolio and presentation skills, CAD/3D tooling, basic visualisation and communication ‘101s’, and maker/prototyping machine experience. In addition to that broad patchwork of needs, distinct high-frequency themes emerge: business & go‑to‑market skills (c1, 66.7%), teamwork/leadership and intercultural collaboration (c2, 58.3%), hands-on learning formats and longitudinal coaching preferences (c3, 41.7%), and technical tool training including SolidWorks, rendering and PEMD/PNB machine use (c4, 33.3%).\n\nActionable conclusions: design Synergy Week as a mixed portfolio of short, accessible “101” workshops (visualisation, communication), focused career modules (portfolio coaching, interviewing, product marketing, basic budgeting), and hands‑on prototyping tracks (CAD, 3D printing, CNC, sewing). Prioritise small-group or one‑on‑one coaching and follow‑up sessions rather than one-off lectures; recruit practitioners who are both technically credible and inspirational to increase engagement. Include orientation sessions that map university resources (mentors, labs, collaborations) for students who are unsure what to prioritise, and offer a lightweight track on entrepreneurship (sales, networking, financial planning) since students perceive a gap there.",
+      "clusters": [
+        {
+          "cluster_id": "c9",
+          "theme": "Other responses (diverse, specific skill asks)",
+          "participant_count": 10,
+          "percentage": 83.3,
+          "rank": 1,
+          "description": "This cluster captures a broad mix of concrete, idiosyncratic skill requests that did not fit neatly into other themes. Participants name discrete, often practical needs — from SolidWorks and KeyShot/Blender rendering to sales techniques, portfolio polish, interview practice and quick '101' visualization or communication tricks. Underlying motivations vary: some students seek confidence and employability (portfolio, interview skills), others want tooling competence for professional practice (CAD, rendering, maker machines), while a subgroup is simply exploring options and wants low-threshold exposure to many skills. Emotionally this cluster ranges from anxiety about being underprepared (seeking clear next steps) to excitement about discovering new craft practices or entrepreneurial paths.",
+          "significance": "Because it accounts for 83.3% of participants, this cluster signals that Synergy Week must be multi-dimensional and flexible: a one-size-fits-all program will fail. Stakeholders should note the coexistence of exploratory needs (discovering 'what to learn') with urgent technical gaps (CAD, prototyping) and business needs. Practical implication: program design must offer modular tracks (career, maker, craft, business) and low-barrier tasters so students can self-select. Prioritising portfolio and portfolio-related presentation activities will address concerns across many of these varied asks.",
+          "key_quotes": [
+            {
+              "quote": "Yes, I guess so. So, one was doing sales as an entrepreneur, a design entrepreneur, because we had a lecture by Marco van der Werff and he was really, he's just a really talented sales guy.",
+              "context_before": "Well, because I want to know if all the options and all the paths that people have taken, if most of them sound like they're something for me as well, and if most of them sound like they're nothing for me, then I probably have my answer in terms of what I want to pursue. And yeah, I guess that getting into that net worth would be so valuable because then you actually have the opportunities to make it serious and to get, for example, into the world of investors, which would in the end be greatly beneficial if you want to take things seriously. And currently I feel like I'm kind of behind the safe sandbox walls of university and my personal little network. And that's limiting me.",
+              "context_after": "Yes, I guess so. So, one was doing sales as an entrepreneur, a design entrepreneur, because we had a lecture by Marco van der Werff and he was really, he's just a really talented sales guy. And in general, I think the processes of doing networking and all the implicit functions that are accompanied by being an entrepreneur, I think will be really valuable. So in terms of skills, I feel like I have many. So pitching, for example, would not be one that I would want to pursue further. Actually, maybe product marketing. That is always for me a point of problematic experience. What more? What more? What more? What more?",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Solidworks, bijvoorbeeld.",
+              "context_before": "Dat klinkt alsof je al een goede basis hebt gelegd met je portfolio en de samenwerking voor je scriptie. Stel je voor: je kunt één activiteit kiezen tijdens de Synergy Week die jou perfect helpt met die toekomst. Hoe zou die activiteit eruitzien? En waarom zou juist dát zo waardevol voor je zijn?",
+              "context_after": "Solidworks, oké. Kun je een voorbeeld geven van een situatie waarin je Solidworks zou willen gebruiken, en waarom denk je dat het leren van die specifieke skill je sterker zou maken in je toekomstige loopbaan?",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            },
+            {
+              "quote": "Ik heb niet echt specifieke skills. Ik wil heel graag aanleren. Misschien originele manieren. Van die behoeftes die iedereen wil invullen. Dus op een originele manier. Visualisatie aanleren. Of op een. Originele manier. Communicatie doen. Laagdrempelig. Snelzakkelijkheidigheidigheidigheidigheidigeheidsgevoel. Vooral snelzakkelijkheidigheidigheidigeheidsgevoel. Ik wil het gewoon snel leren. Ik hoef niet te denken dat ik het goed kan doen, maar ik denk dat ik het wel goed kan doen en dat is ook wel leuk om te zien hoe je er in moet zitten. Gewoon de basics. De 101's.",
+              "context_before": "Dat is een heel helder antwoord. Je zoekt naar inzichten die je zelf nog niet hebt, naar het aanwijzen van blinde vlekken en het verbreden van je perspectief door de ervaringen en visies van anderen te horen.",
+              "context_after": "Dus je zoekt niet zozeer naar specifieke vaardigheden die je nu mist, maar meer naar originele manieren om de 'basics' te leren, zoals visualisatie of communicatie. Je wilt het liefst snel de kern oppikken en het ook meteen kunnen toepassen, zonder de druk om het meteen perfect te doen. Klopt dat?",
+              "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg"
+            },
+            {
+              "quote": "Nou, ik denk dat er nog wel een hoop te winnen valt op het gebied van 3D modelleren. Dat we daar niet heel erg veel over krijgen tijdens de opleiding en dat het toch wel belangrijk is als je dat goed kan als een ontwerper.",
+              "context_before": "Je gaf aan dat je begonnen bent met een portfolio, maar niet precies weet hoe je dat moet aanpakken, en dat je verder ook niet zo goed weet wat het verstandigste is om te doen ter voorbereiding op je professionele toekomst.",
+              "context_after": "Dat is nuttige feedback. Je noemt specifiek 3D-modelleren en programmeerskills, met de wens om ook andere talen dan Python te leren.",
+              "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c1",
+          "theme": "Career presentation, business & go‑to‑market skills",
+          "participant_count": 8,
+          "percentage": 66.7,
+          "rank": 2,
+          "description": "Students want practical business-facing competence to bridge design work and real markets. Requests include portfolio construction and presentation, product marketing and go‑to‑market planning, sales and networking for entrepreneurs, interview preparation, and basic financial budgeting for projects. Motivation is pragmatic: students see design skill as necessary but insufficient — they want to be able to bring work to employers or customers, estimate budgets, and present a case for their projects. Emotionally this is driven by both career anxiety (how to be taken seriously outside university) and by ambition (turning student projects into ventures).",
+          "significance": "This cluster directly maps to Synergy Week’s objective of contributing professionally and preparing students for careers. Stakeholders should prioritise career-facing modules (portfolio clinics, mock interviews, product-marketing sprints, basic financial templates) because they increase employability and reduce the 'sandbox' effect students described. Delivering these as applied workshops with actionable takeaways will increase perceived value.",
+          "key_quotes": [
+            {
+              "quote": "Misschien het leren hoe je een mooi portfolio kan maken.",
+              "context_before": "Ja, ik kijk er naar uit. Maar op dit moment is het een beetje... heb ik geen idee wat er mij te wachten staat.",
+              "context_after": "Dus een workshop over portfolio-ontwikkeling zou je waardevol vinden. Wat zou je daar dan concreet uit willen halen, of wat zou je willen leren om je portfolio nog beter te maken?",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            },
+            {
+              "quote": "What about thinking about getting those things to market and how it is to actually set up such a plan, right? In these days, how do you actually compete and how do you manage competition?",
+              "context_before": "So I would want to use those in my own project because of course I've always thought about doing need finding and then product design and then, oh, there's the thing. But in the end, we've never really been thought about, oh, hey, that's just not going to cut it.",
+              "context_after": "That's a great point. It seems like you understand the product development side well, but bringing it to market and navigating the competitive landscape is where you see a need for skill development.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Yes, kind of financial area. And those are the things which I didn't learn a lot during my education. If there is some kind of area where we can focus on finance and how to manage finance during an innovation or a product development cycle, it will be more helpful.",
+              "context_before": "It's great that you're engaging with tools and templates relevant to project and design management. Imagine you could choose one activity during Synergy Week that would perfectly help you with that future. What would that activity look like?",
+              "context_after": "Can you give an example of such a financial skill, and in what kind of situation you would want to use it?",
+              "conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn"
+            },
+            {
+              "quote": "Yeah, actually, I think I would love personal. That's the most valuable. I would love personal feedback on the projects that I'm doing because I'm doing two currently.",
+              "context_before": "Yeah, definitely. So I would want to use those in my own project because of course I've always thought about doing need finding and then product design and then, oh, there's the thing.",
+              "context_after": "So, personalized feedback on your current projects, like the AI interviews and custom furniture, would be most valuable for learning skills like product marketing. It sounds like you're looking for guidance that's directly applicable to what you're already working on.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c2",
+          "theme": "Soft skills, teamwork, leadership & intercultural collaboration",
+          "participant_count": 7,
+          "percentage": 58.3,
+          "rank": 3,
+          "description": "This group emphasises relational and organizational competencies: leadership methods, tools to manage team dynamics, networking and conversational skills, decision‑making confidence, multicultural collaboration and facilitation. Students want safe spaces to practise team facilitation, experience engineered conflict, and learn mindsets that reduce insecurity. Some students seek informal peer learning for these skills; others request structured workshops to rehearse leadership in small groups.",
+          "significance": "Soft skills are critical for early-career designers who will operate in multidisciplinary teams and international contexts. Including experiential leadership/teamwork modules and networking practice will increase students' readiness for workplace realities. These skills are also lower-cost to run but high-impact in shaping students’ confidence and employability — a strategic win for Synergy Week.",
+          "key_quotes": [
+            {
+              "quote": "Maybe a workshop on leadership methods would be interesting or methods for teamwork where you get to try out a lot of methods like that.",
+              "context_before": "I think it would be nice to learn how to...",
+              "context_after": "That's an interesting area. Can you give an example of a leadership or teamwork method you'd be curious to learn, and in what kind of situation at work you might want to use it?",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "Maybe networking or conversational skills. I think it's really important when you go out to society and keep in touch and expand your network.",
+              "context_before": "You've already mentioned learning languages, which is a great skill to have, especially with your interest in working in Europe.",
+              "context_after": "Networking and conversational skills are indeed crucial for building connections and navigating professional environments.",
+              "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx"
+            },
+            {
+              "quote": "Misschien technieken of zo die je kunnen helpen om steviger in je schoenen te staan. Technieken die je kunnen helpen om... Ja, hoe leg ik dat uit? Ja, gewoon zeg maar manieren van denken die je kunnen helpen als je onzeker bent over iets waar je aan werkt.",
+              "context_before": "Je gaf aan dat een workshop over het omgaan met onzekerheid als ontwerper je zou aanspreken. Kun je daar iets meer over vertellen?",
+              "context_after": "Dat is heel duidelijk. Dus je zoekt naar concrete handvatten, zoals denkwijzen of methoden, die je kunnen ondersteunen wanneer je twijfelt aan je eigen werk als ontwerper.",
+              "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger"
+            },
+            {
+              "quote": "Yeah, I would definitely see multicultural management. That's the first thing. Like for people from different cultures they need to gain these skills especially in this international university.",
+              "context_before": "Okay, great. Now, let's move to the third and final theme: skills.",
+              "context_after": "You mentioned multicultural management as a key skill. What other skills do you think would be beneficial for you to develop?",
+              "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c3",
+          "theme": "Learning formats, coaching preferences & longitudinal practice",
+          "participant_count": 5,
+          "percentage": 41.7,
+          "rank": 4,
+          "description": "This cluster describes how students want to learn: hands-on workshops, inspiring facilitators, one‑on‑one or small‑group coaching, and recurring sessions rather than one-offs. Students emphasise the motivating role of 'cool' practitioners and value personalised, project-focused feedback. There is also appetite for informal peer learning and longitudinal practice (multi-week follow-ups) to actually internalise maker or craft skills.",
+          "significance": "Format matters as much as content. If Synergy Week offers superficial, one-off talks, uptake and learning retention will be low. Investing in small-group coaching, practitioner-led workshops, and follow-up sessions will deliver higher competencies and sustained behaviour change. Practically, this implies allocating budget to skilled facilitators, limiting class sizes, and offering post‑week resources or follow‑up meetups.",
+          "key_quotes": [
+            {
+              "quote": "Workshop van een gaaf iemand. Gewoon zet gaaf mensen er neer, dan ben ik al blij.",
+              "context_before": "En hoe zou je die 'basics' op een originele manier het liefst willen leren? Denk bijvoorbeeld aan een workshop, een lezing, of misschien iets heel anders?",
+              "context_after": "Dat is een duidelijk signaal! Een workshop met inspirerende mensen is dus waar je naar zoekt.",
+              "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg"
+            },
+            {
+              "quote": "Yeah, actually, I think I would love personal. That's the most valuable. I would love personal feedback on the projects that I'm doing because I'm doing two currently.",
+              "context_before": "Could you tell me a bit more about a situation where you'd want to use a skill like product marketing?",
+              "context_after": "So, personalized feedback on your current projects, like the AI interviews and custom furniture, would be most valuable for learning skills like product marketing.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan ... Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+              "context_before": "Ja, wat ik als industrieel ontwerpstudent heel erg heb gemist is het leren omgaan met de machines binnen de PEMD.",
+              "context_after": "Dat is een heel heldere voorkeur. Gerichte begeleiding in kleine groepen, met de mogelijkheid tot vervolgsessies, klinkt inderdaad als een effectieve manier om die praktische en artistieke vaardigheden goed onder de knie te krijgen.",
+              "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9"
+            },
+            {
+              "quote": "I don't think I will get like a course or workshop, but I think I will learn it from my friends who already have good skills.",
+              "context_before": "How would you prefer to learn or improve these conversational and networking skills? For example, would a workshop, a lecture, or perhaps one-on-one coaching be most beneficial for you?",
+              "context_after": "So, you see learning these skills as more of an informal, peer-to-peer process, perhaps by observing and interacting with friends who excel in networking and conversation.",
+              "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c4",
+          "theme": "Technical CAD, 3D modelling, rendering & maker/prototyping machines",
+          "participant_count": 4,
+          "percentage": 33.3,
+          "rank": 5,
+          "description": "Students report concrete gaps in tool-based competencies: SolidWorks, Blender rendering, KeyShot, and hands-on machine operation in PEMD/PNB (3D printers, saws, CNC, mills, sewing machines). Motivations include professional relevance (these tools are used in industry), desire for confidence in prototyping, and frustration that current curriculum leaves machine use to self‑teaching. Many ask for guided, practical workshops with follow-up practice.",
+          "significance": "Tool competency is directly tied to employability for industrial designers. Offering structured, small-group machine-training and software bootcamps will close a clear skills gap. Given equipment and safety constraints, plan low student-to-instructor ratios, booking systems to avoid previous capacity issues, and follow-up practice slots to consolidate learning.",
+          "key_quotes": [
+            {
+              "quote": "Solidworks, bijvoorbeeld.",
+              "context_before": "Dat klinkt alsof je al een goede basis hebt gelegd met je portfolio en de samenwerking voor je scriptie. Stel je voor: je kunt één activiteit kiezen tijdens de Synergy Week die jou perfect helpt met die toekomst. Hoe zou die activiteit eruitzien? En waarom zou juist dát zo waardevol voor je zijn?",
+              "context_after": "Solidworks, oké. Kun je een voorbeeld geven van een situatie waarin je Solidworks zou willen gebruiken, en waarom denk je dat het leren van die specifieke skill je sterker zou maken in je toekomstige loopbaan?",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            },
+            {
+              "quote": "Omdat ik denk dat dat aansluit bij de vaardigheden die ik nu al heb maar dat het daar dus op verder bouwt. En het is best wel een groot onderwerp dat lastig is om aan te pakken als je er voor de rest geen ervaring mee hebt. Dus juist enige sturing daarin kan wel helpen.",
+              "context_before": "Oké, dus je denkt aan een workshop over renderen in Blender, omdat je daar nu geen ervaring mee hebt, maar wel de potentie ziet om dat te gebruiken. Waarom zou het voor jou waardevol zijn om juist die skill te leren?",
+              "context_after": "Helder. Dus het is waardevol omdat het voortbouwt op wat je al kunt, en omdat het je de nodige sturing kan geven bij een complex onderwerp.",
+              "conversation_id": "conv_6901k7vn2m6wff78qdcc9m1w18eq"
+            },
+            {
+              "quote": "Ja, wat ik als industrieel ontwerpstudent heel erg heb gemist is het leren omgaan met de machines binnen de PEMD. ... daarnaast vind ik het ook leuk om bijvoorbeeld die zaagmachines of de CNC-machines of frezen of naaimachines ... om daar echt meer vakken over te hebben en meer te stimuleren rondom prototyping.",
+              "context_before": "Ik vond het in eerste instantie altijd heel erg moeilijk om een keuze te maken of dat ik zo'n buitenschoolse activiteit zou willen doen.",
+              "context_after": "Dat is een heel duidelijk beeld. Je geeft aan dat je meer praktische vaardigheden rondom machines in de PEMD en PNB mist, zoals 3D-printen, zagen, frezen en naaien, en dat je dit graag meer gestimuleerd zou zien rondom prototyping.",
+              "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c5",
+          "theme": "Hands-on artistic, craft & sketching skills",
+          "participant_count": 3,
+          "percentage": 25.0,
+          "rank": 6,
+          "description": "A subgroup wants manual, craft and artistic experiences (drawing, painting, pottery, jewelry-making, sketching). Their motivation is partly restorative — these activities provide a break from academic routine — and partly developmental, expanding creative repertoires and tactile knowledge important for ideation and prototyping.",
+          "significance": "Including short craft and art modules provides pedagogical variety, boosts engagement and wellbeing, and can re-energise students for their core design work. These low-stakes, high-satisfaction sessions can also serve as entry points for less confident students to join the week.",
+          "key_quotes": [
+            {
+              "quote": "I would like to do skills that I usually don't do, such as, that are not part of my curriculum. For example, I guess drawing lessons or like, I don't know, making jewelry.",
+              "context_before": "As you know, we’re currently working on setting up Synergy Week. ... There are absolutely no right or wrong answers, it’s purely about your perspective.",
+              "context_after": "It’s interesting that you mention skills like drawing or jewelry making. When you say you’d like to do things outside your curriculum, are you thinking about skills that are completely unrelated to design, or skills that are perhaps adjacent to design but not covered in your studies?",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "So I have been learning how to do pottery and it has taught me a new process.",
+              "context_before": "Have you ever done anything outside of your studies, perhaps in your own time, to learn more about yourself or your personal compass?",
+              "context_after": "That sounds like a wonderful experience. So, pottery has not only taught you a new hands-on skill but also provided a way to disconnect from your usual routine, which is fulfilling on a personal level.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "I didn't have any specific information about it, but I have a skill of sketching art. So I try to develop it by emphasizing or using that as a hobby to relax myself.",
+              "context_before": "Can you tell me more about what you mean by \"knowing where to focus more\"?",
+              "context_after": "And what has that given you so far, focusing on your sketching hobby?",
+              "conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c6",
+          "theme": "Time management, productivity & multitasking",
+          "participant_count": 3,
+          "percentage": 25.0,
+          "rank": 7,
+          "description": "Students ask for concrete techniques to organise time, juggle multiple projects, and keep productive habits. Motivations include preventing overwhelm, sustaining side-projects post‑graduation, and aligning daily practice with longer-term goals (PhD, entrepreneurship, or industry). This need spans both practical scheduling and higher-level habit formation.",
+          "significance": "Time management and multitasking are cross-cutting enablers: improving them increases capacity to learn new skills and maintain creative practice in work contexts. Low-cost interventions (planning templates, micro-habit exercises, peer accountability groups) can be implemented during Synergy Week and have outsized impact.",
+          "key_quotes": [
+            {
+              "quote": "Which helped me relax much, use my time efficiently, and instead of watching reels or going through Instagram, that helped me to relax myself, apart from what I'm doing as a regular work or studies.",
+              "context_before": "I didn't have any specific information about it, but I have a skill of sketching art. So I try to develop it by emphasizing or using that as a hobby to relax myself.",
+              "context_after": "That's wonderful that you've found a hobby that helps you relax and be productive. When you think about Synergy Week, what kind of activity around this theme of self-discovery and your compass would really appeal to you?",
+              "conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn"
+            },
+            {
+              "quote": "Ik zou eruit willen kunnen halen hoe ik mijn studietijd prettiger en leuker kan maken.",
+              "context_before": "Als je nu denkt aan de Synergy Week, wat voor soort activiteit rondom dit thema zou jou dan echt aanspreken? Wat zou je eruit willen halen?",
+              "context_after": "Dat is...",
+              "conversation_id": "conv_8201k80ds1f6ed0sdsnw2q2t8t87"
+            },
+            {
+              "quote": "All the skills for multitasking. How should I arrange something properly? Like time management is another stuff. How do we arrange time? But the skill for multitasking, it's like how can we shift from a task to another quickly?",
+              "context_before": "I think I have already got prepared in this area so I don't really need this. Maybe yeah, if there is anybody from the company they can give the introduction of how their company works like a design company or a consultancy company, that would be great",
+              "context_after": "I think this, like three of these skills would be the most practical and feasible way for me to achieve what I want.",
+              "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c7",
+          "theme": "Programming, AI integration & digital tool exposure",
+          "participant_count": 2,
+          "percentage": 16.7,
+          "rank": 8,
+          "description": "A smaller group seeks coding and AI-related skills: programming languages beyond Python and practical integration of AI into design workflows. Motivations include automating tasks, expanding technical breadth for industry roles, and using AI as a creative or productivity tool. These students ask for workshops that are hands-on and connected to real projects.",
+          "significance": "While not the dominant theme, digital skills and AI literacy are increasingly important in design practice. Offering an introductory AI-for-design session and a beginner coding bootcamp would meet this growing need without diverting the week’s main focus — and could be positioned as optional tracks for technically curious students.",
+          "key_quotes": [
+            {
+              "quote": "En verder, ja, programmeerskills zou ik ook wel heel fijn vinden om wat meer op te kunnen focussen en wat meer gangbare talen buiten Python om te kunnen gebruiken.",
+              "context_before": "Je gaf aan dat je begonnen bent met een portfolio, maar niet precies weet hoe je dat moet aanpakken, en dat je verder ook niet zo goed weet wat het verstandigste is om te doen ter voorbereiding op je professionele toekomst.",
+              "context_after": "Dat is nuttige feedback. Je noemt specifiek 3D-modelleren en programmeerskills, met de wens om ook andere talen dan Python te leren.",
+              "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger"
+            },
+            {
+              "quote": "Specifically, I'm interested because different people have their different interests and perspectives. ... learning a lot about the things that I know, what I want to know like AI into my work, X, Y and Z.",
+              "context_before": "Which helped me relax much, use my time efficiently, and instead of watching reels or going through Instagram, that helped me to relax myself, apart from what I'm doing as a regular work or studies.",
+              "context_after": "So, if I understand correctly, you're looking for activities within Synergy Week that are productive, align with your interests like sketching and art, and perhaps involve learning about new areas like AI.",
+              "conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c8",
+          "theme": "Uncertainty about which professional skills to prioritise / existing baseline skills",
+          "participant_count": 1,
+          "percentage": 8.3,
+          "rank": 9,
+          "description": "This small cluster contains students who cannot name specific skill gaps because they are uncertain about future roles or feel they already have broad baseline skills. Their answers reveal ambiguity about career expectations and difficulty translating general study experience into targeted skill planning.",
+          "significance": "A non-trivial minority struggles to prioritise learning because of unclear career imaginaries. Synergy Week should therefore include orientation elements (career-mapping sessions, role simulations, and concrete 'what-to-learn' decision tools) to help these students choose appropriate tracks and reduce paralysis by choice.",
+          "key_quotes": [
+            {
+              "quote": "Ik vind het gewoon heel moeilijk voor te stellen wat voor functies, stel je hebt straks ergens je eerste baantje, wat dat gaat inhouden, wat er verwacht van je wordt, hoe je dagelijks taken eruit zien. En daardoor vind ik het ook lastig te zeggen van, maar wat mis ik dan nog ter skillvoorbereiding daarvoor?",
+              "context_before": "Ja, ik denk toch dat... Ik weet dat er echt heel veel mogelijkheden voor zijn... ook gewoon buiten Synergy Week. Ik heb wel eens van Ser een portfolio-workshop gehad... of een cv-workshop.",
+              "context_after": "Dat is een goeie. Ik denk dat ik me op zich wel, ik vind het gewoon heel moeilijk voor te stellen wat voor functies, stel je hebt straks ergens je eerste baantje, wat dat gaat inhouden, wat er verwacht van je wordt, hoe je dagelijks taken eruit zien.",
+              "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj"
+            }
+          ]
+        }
+      ],
+      "gems": [
+        {
+          "insight": "Strong, cross‑cutting demand for small‑group or one‑on‑one longitudinal coaching rather than one‑off workshops.",
+          "source_quote": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan ... Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+          "source_conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+          "why_it_matters": "If Synergy Week invests in short-series coaching or commit-to-follow-up slots, skill acquisition and retention will increase substantially; one-off formats are demotivating and perceived as superficial. This design change is high-impact and relatively feasible (limit cohort sizes, reuse facilitators across weeks)."
+        },
+        {
+          "insight": "Students treat sales, product-marketing and basic financial budgeting as core design-professional skills — not optional 'business extras'.",
+          "source_quote": "So in terms of skills, I feel like I have many. So pitching, for example, would not be one that I would want to pursue further. Actually, maybe product marketing. That is always for me a point of problematic experience.",
+          "source_conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+          "why_it_matters": "Design curricula often focus on ideation and prototyping; students explicitly ask to learn how to bring products to market and manage budgets. Offering practical market-readiness modules (sales, GTM, rough budgeting) would distinguish Synergy Week and directly support students who wish to commercialise projects or enter industry roles."
+        },
+        {
+          "insight": "A meaningful gap exists in 'navigational' support: students want an organised orientation to university resources (mentors, labs, collaborations), not just skills training.",
+          "source_quote": "you need to find your mentor by yourself. You need to find your design lab by yourself. You need to find the cooperation with another place by yourself. Is there anybody that can arrange this and present to everybody? Then everybody knows what they want to do to explore by themselves,",
+          "source_conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+          "why_it_matters": "Students who are uncertain about next steps need curated signposting. A short, centralised 'resource orientation' during Synergy Week would reduce friction, improve utilisation of existing campus assets, and help students choose skills tracks more effectively — amplifying the impact of all other sessions."
+        }
+      ]
+    },
+    {
+      "question_id": "q4",
+      "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?",
+      "executive_summary": "Students overwhelmingly prefer active, social and practical formats during Synergy Week rather than long lectures. The largest, most diverse cluster (Other responses, 75% / 9 of 12) captures a range of desires — from storytelling by alumni and practitioners to reflective conversations and moments of rest — indicating that the week should be both professionally useful and personally restorative. High‑frequency, concrete preferences include hands‑on, short workshops for technical and craft skills (58.3%); structured industry exposure like fairs, field visits and company Q&As (58.3%); and personalised coaching (50%) with portfolio and project feedback. Peer collaboration (50%) and optional creative/unstructured time (50%) are also strongly desired, showing students want both intense, skill‑building moments and lighter, social or restorative offerings.",
+      "clusters": [
+        {
+          "cluster_id": "c9",
+          "theme": "Other responses (varied but strategic)",
+          "participant_count": 9,
+          "percentage": 75.0,
+          "rank": 1,
+          "description": "This residual cluster groups varied but meaningful answers that did not fit narrow categories. It includes requests for practitioner storytelling, reflective debates about design's role, informal free‑conversation formats with professors and industry, and simple needs like 'a bit of rest'. The variety signals that students see Synergy Week as an opportunity to explore identity, career narratives and values (not only skills). Emotionally this cluster mixes curiosity (wanting to learn from journeys), anxiety (uncertainty about next steps), and a need for psychological space (rest, reflection).",
+          "significance": "Because it captures 75% of participants, this cluster shows that a successful Synergy Week must be pluralistic: it should balance narratives and reflection with practical offerings. Stakeholders should understand that one‑size programming (only workshops or only fun activities) will disappoint many students — the week should include formats that surface lived career stories, deep debates and quieter spaces for processing. This cluster flags high‑value, low‑cost interventions (alumni panels, moderated debates, reflective sessions) that build students' sense of direction and professional identity.",
+          "key_quotes": [
+            {
+              "quote": "I guess that I would want to hear more about the experiences of others in their journeys and how they made decisions.",
+              "context_before": "[user @ 623s]: that is intertwined with it. But, you know, that is kind of what I'm trying to also do through networking.\n[agent @ 671s]: It sounds like you're actively exploring entrepreneurship by running a startup, which is giving you hands-on experience with the entire process from product development to sales. You're also engaging in networking.\n[user @ 693s]: Well,",
+              "context_after": "[user @ 725s]: I guess that I would want to hear more about the experiences of others in their journeys and how they made decisions. Really also to think about the stuff at hand and that's in front of me.\n[agent @ 751s]: So, you'd be interested in hearing more about the experiences and decision-making processes of others who have navigated their professional journeys, especially concerning the choices you're currently facing.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "I would love to meet great people that have great discussions. Actually, I would also love to really reason about design within entrepreneurship. So I would actually want to be more confident in what we are doing by having great in-depth discussions and maybe even a bit philosophical.",
+              "context_before": "[user @ 1041s]: Yeah, actually, I think I would love personal. That's the most valuable. I would love personal feedback on the projects that I'm doing because I'm doing two currently. One is AI interviews. Hey, that's funny because you are basically my startup. And then two is furniture and we have, yeah, so we're making custom furniture currently, but then marketing and getting those operations going, that is still lacking.\n[agent @ 1080s]: So, personalized feedback on your current projects, like the AI interviews and custom furniture, would be most valuable for learning skills like product marketing. It sounds like you're looking for guidance that's directly applicable to what you're already working on.",
+              "context_after": "[user @ 1123s]: I would love to meet great people that have great discussions. Actually, I would also love to really reason about design within entrepreneurship. So I would actually want to be more confident in what we are doing by having great in-depth discussions and maybe even a bit philosophical. So why design in the economy, what is the purpose, and I would actually love to dive really deep into that with you. But I think it's a very interesting question because it's a very interesting topic. And I think we're going to have to make connections with economy, entrepreneurship, maybe politics and design. And it would be really great to have actually maybe debates and discussions about deep topics that relate to design. That would be really, really cool. And maybe that's there. There would not be a lot of support for it, but I would be there.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c1",
+          "theme": "Hands-on practical workshops and skill sessions",
+          "participant_count": 7,
+          "percentage": 58.3,
+          "rank": 2,
+          "description": "Students repeatedly asked for short, instructor‑led, hands‑on sessions where they can practice concrete techniques (e.g., SolidWorks, 3D modelling, CNC/PEMD machines, rendering, craft skills like jewelry or pottery). Motivations include wanting tangible outcomes, gaining immediate confidence, and breaking the 'trial‑and‑error' barrier of learning complex tools. Emotionally these workshops reduce anxiety (by giving guided practice), create pride (completed artifacts), and increase perceived employability.",
+          "significance": "This is a clear programmatic priority: 58.3% of participants named hands‑on formats. For Synergy Week to be seen as professionally useful it must include practical workshops with expert facilitators, small group sizes or drop‑in repeatable sessions, and follow‑up materials or exercises so skills persist beyond the week. Investing in equipment access + skilled tutors will deliver measurable student satisfaction and skill gains.",
+          "key_quotes": [
+            {
+              "quote": "In een workshop is het wel leuk.",
+              "context_before": "[agent @ 394s]: Dat is duidelijk. Je wilt dus graag praktische tips en tricks om je portfolio te laten opvallen.\n[user @ 415s]: Solidworks, bijvoorbeeld.\n[agent @ 419s]: Solidworks, oké. Kun je een voorbeeld geven van een situatie waarin je Solidworks zou willen gebruiken, en waarom denk je dat het leren van die specifieke skill je sterker zou maken in je toekomstige loopbaan?",
+              "context_after": "[user @ 469s]: In een workshop is het wel leuk.\n[agent @ 472s]: Oké, een workshop dus. Dat klinkt als een praktische manier om die vaardigheid te oefenen.\n[user @ 491s]: Een beetje rust.",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            },
+            {
+              "quote": "I would love a jewelry-making workshop because it would be something very fun that I haven't tried out so far. I think it's also not that hard to complete within a couple of hours, and it is, yeah, it's outside of my usual routine.",
+              "context_before": "[user @ 208s]: So I have been learning how to do pottery and it has taught me a new process. So it's really nice because I get to learn how to work with my hands in a different way that I hadn't tried out so far. And it is fulfilling on a personal level because I am capable of switching off from my regular routine.\n[agent @ 238s]: That sounds like a wonderful experience. So, pottery has not only taught you a new hands-on skill but also provided a way to disconnect from your usual routine, which is fulfilling on a personal level.",
+              "context_after": "[user @ 298s]: I would love a jewelry-making workshop because it would be something very fun that I haven't tried out so far. I think it's also not that hard to complete within a couple of hours, and it is, yeah, it's outside of my usual routine.\n[agent @ 320s]: That’s a great suggestion! A jewelry-making workshop sounds like a fun and engaging activity. You mentioned it’s something you haven’t tried, it’s outside your usual routine, and can be completed in a few hours.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c3",
+          "theme": "Industry connections, company exposure and field visits",
+          "participant_count": 7,
+          "percentage": 58.3,
+          "rank": 3,
+          "description": "Students ask for structured exposure to companies, alumni and industry practitioners — career fairs, company Q&As, day shadowing, case afternoons and field visits. Motivations are practical (finding internships, demystifying job roles), network expansion (access to investors and employers) and orientation (confirming or disconfirming career fit). There is curiosity mixed with frustration at the limits of current campus networks.",
+          "significance": "Because 58.3% asked for industry access, Synergy Week is a prime moment to close the gap between university and workplace. Organising accessible employer events, curated alumni stories across career stages, and short company immersions will materially increase students' ability to choose thesis partners, internships and first jobs. Stakeholders should prioritise diversity of partner organisations (not only default sponsors) and low‑pressure formats to lower social friction.",
+          "key_quotes": [
+            {
+              "quote": "And yeah, I guess that getting into that net worth would be so valuable because then you actually have the opportunities to make it serious and to get, for example, into the world of investors, which would in the end be greatly beneficial if you want to take things seriously.",
+              "context_before": "[user @ 711s]: I guess that the...\n[agent @ 717s]: I'm sorry, could you repeat that?\n[user @ 725s]: I guess that I would want to hear more about the experiences of others in their journeys and how they made decisions. Really also to think about the stuff at hand and that's in front of me.",
+              "context_after": "[user @ 774s]: Well, because I want to know if all the options and all the paths that people have taken, if most of them sound like they're something for me as well, and if most of them sound like they're nothing for me, then I probably have my answer in terms of what I want to pursue. And yeah, I guess that getting into that net worth would be so valuable because then you actually have the opportunities to make it serious and to get, for example, into the world of investors, which would in the end be greatly beneficial if you want to take things seriously. And currently I feel like I'm kind of behind the safe sandbox walls of university and my personal little network. And that's limiting me.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Ik vind de beurs die elk jaar op IOO plaatsvindt... met de vele bedrijven, met wie je kan kletsen, echt superleuk.",
+              "context_before": "[user @ 330s]: Het voelt zeker ook spannend, omdat de wissel van studentenleven en het echte werkende leven een heel groot verschil is. En ik niet per se een 9-to-5 baan wil hebben, maar ik weet nog niet hoe ik het anders zou kunnen doen. Dus dat ben ik nogal het uitvulgen, maar gelukkig heb ik nog tijd nodig\n[agent @ 356s]: Dat is een herkenbaar gevoel. Wat doe je op dit moment al om je voor te bereiden op die professionele toekomst? Denk bijvoorbeeld aan stages, netwerkgesprekken, of het opbouwen van een portfolio.",
+              "context_after": "[user @ 404s]: Ik vind de beurs die elk jaar op IOO plaatsvindt... met de vele bedrijven, met wie je kan kletsen, echt superleuk.\n[agent @ 414s]: Dat is een goed...",
+              "conversation_id": "conv_8201k80ds1f6ed0sdsnw2q2t8t87"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c2",
+          "theme": "Personalized coaching, mentoring and portfolio support",
+          "participant_count": 6,
+          "percentage": 50.0,
+          "rank": 4,
+          "description": "A clear group wants one‑to‑few or one‑to‑one coaching: portfolio clinics, personalised project feedback, curated choices for job applications and follow‑up sessions. Motivations include the need to translate academic projects into job‑market narratives and to receive actionable next steps. Emotional drivers are anxiety about presentation and desire for confidence and tailored guidance.",
+          "significance": "Personalised formats directly address the objective to prepare students professionally. Given 50% interest, invest in coached portfolio sessions and small‑group clinics (4–5 students) with scheduled follow‑ups. This format has outsized ROI: small amounts of targeted coaching noticeably improve application outcomes and student confidence.",
+          "key_quotes": [
+            {
+              "quote": "I would want a Create Your Portfolio activity.",
+              "context_before": "[agent @ 498s]: Okay, I understand that feeling. It's completely normal for aspects of career preparation to feel daunting.\n[user @ 516s]: So I'm networking whenever and wherever I can when I see interesting opportunities arising. And I'm also working two jobs at the moment that are offering me some sort of input that I could use later on in my work. And I have taken some volunteer positions that are good to learn skills and also showcase what I'm good at.",
+              "context_after": "[user @ 569s]: I would want a Create Your Portfolio activity.\n[agent @ 573s]: You'd want an activity focused on creating your portfolio. Can you tell me more about why that would be so valuable to you? What would you hope to get out of such an activity?",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "Yeah, actually, I think I would love personal. That's the most valuable. I would love personal feedback on the projects that I'm doing because I'm doing two currently.",
+              "context_before": "[user @ 976s]: Yeah, definitely. So I would want to use those in my own project because of course I've always thought about doing need finding and then product design and then, oh, there's the thing. But in the end, we've never really been thought about, oh, hey, that's just not going to cut it. What about thinking about getting those things to market and how it is to actually set up such a plan, right? In these days, how do you actually compete and how do you manage competition?\n[agent @ 1023s]: That's a great point. It seems like you understand the product development side well, but bringing it to market and navigating the competitive landscape is where you see a need for skill development.",
+              "context_after": "[user @ 1041s]: Yeah, actually, I think I would love personal. That's the most valuable. I would love personal feedback on the projects that I'm doing because I'm doing two currently. One is AI interviews. Hey, that's funny because you are basically my startup. And then two is furniture and we have, yeah, so we're making custom furniture currently, but then marketing and getting those operations going, that is still lacking.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c5",
+          "theme": "Peer collaboration, small-group challenges and interdisciplinary projects",
+          "participant_count": 6,
+          "percentage": 50.0,
+          "rank": 5,
+          "description": "Students enjoy small‑team, collaborative, applied formats: method‑trial workshops, engineered disagreement exercises, interdisciplinary 'pressure cooker' projects, and template co‑design sessions. Underlying motivations include practicing real teamwork, experiencing conflict resolution, and learning leadership methods. These formats also create social capital and simulate workplace dynamics.",
+          "significance": "Half of respondents want structured team experiences. For Synergy Week, the week‑long or multi‑session project formats and small experimental team workshops will increase transferable teamwork skills and help students test leadership styles. Interdisciplinary mixes (other faculties, industry partners) magnify learning and help students make clearer career choices.",
+          "key_quotes": [
+            {
+              "quote": "I would want a group workshop where, um, maybe like five people have to try out different, um, methods and, um, yeah. So each of the people might have their own goals. So then, um, that we get a presentation on which methods could be interesting for us to try out. And then each person, um, can choose whichever one they think might be the most interesting and then mix the teams based on this so that you can, um, try out things and try to push people towards disagreement and those kinds of things during the workshop so that, um, you have to actually create something in the workshop, but, um, then challenges might arise and then through the different methods you need to tackle those challenges.",
+              "context_before": "[user @ 661s]: I think it would be nice to learn how to...\n[agent @ 670s]: I think it would be nice to learn how to...\n[user @ 689s]: Maybe a workshop on leadership methods would be interesting or methods for teamwork where you get to try out a lot of methods like that.",
+              "context_after": "[user @ 727s]: I would want a group workshop where, um, maybe like five people have to try out different, um, methods and, um, yeah. So each of the people might have their own goals. So then, um, that we get a presentation on which methods could be interesting for us to try out. And then each person, um, can choose whichever one they think might be the most interesting and then mix the teams based on this so that you can, um, try out things and try to push people towards disagreement and those kinds of things during the workshop so that, um, you have to actually create something in the workshop, but, um, then challenges might arise and then through the different methods you need to tackle those challenges.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "Ik denk dan een praktijkgerichte opdracht. Misschien is het ook wel leuk om juist andere faculteiten erbij te betrekken en dan een soort mini-project te doen binnen de Synergy Week en misschien is dat wel langer dan één sessie, dat je gewoon een week lang als een soort pressure cooker sessie aan een project werkt.",
+              "context_before": "[user @ 463s]: Ja, ik denk dat op zich leren samenwerken met andere disciplines... ook wel heel waardevol kan zijn. Tijdens je studie ben je vooral natuurlijk bezig met andere mensen... die hetzelfde studeren als jij of die in dezelfde fase zitten als jij. En straks als je in het werken leven aan de slag gaat... ga je natuurlijk samenwerken met allemaal andere disciplines... en mensen die al veel langer in de industrie zitten. En dat soort dingen leer je niet echt tijdens je studie.",
+              "context_after": "[user @ 546s]: Ik denk dan een praktijkgerichte opdracht. Misschien is het ook wel leuk om juist andere faculteiten erbij te betrekken en dan een soort mini-project te doen binnen de Synergy Week en misschien is dat wel langer dan één sessie, dat je gewoon een week lang als een soort pressure cooker sessie aan een project werkt.\n[agent @ 573s]: Dat klinkt als een heel concrete en uitdagende invulling! Een praktijkgerichte opdracht, mogelijk met studenten van andere faculteiten, waarbij je een week lang intensief samenwerkt aan een project. Dat zou inderdaad een goede manier kunnen zijn om die interdisciplinaire samenwerkingsvaardigheden te oefenen.",
+              "conversation_id": "conv_6901k7vn2m6wff78qdcc9m1w18eq"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c6",
+          "theme": "Optional creative activities, fun and unstructured time for recharging",
+          "participant_count": 6,
+          "percentage": 50.0,
+          "rank": 6,
+          "description": "Students want explicitly optional, low‑pressure creative or restorative activities (art, pottery, creative crafts) and simply 'time off' from regular courses to recharge or explore personal interests. This reflects fatigue from intense coursework and a desire for balance: activities that are pleasurable but can still yield social connection or a small tangible outcome.",
+          "significance": "Half of students value downtime and creative escape as part of Synergy Week — this is not frivolous: rest supports learning consolidation, creativity and well‑being. Program designers should include optional creative sessions and protected unstructured slots; make attendance optional to respect autonomy while offering social opportunities for those who want them.",
+          "key_quotes": [
+            {
+              "quote": "Een beetje rust.",
+              "context_before": "[agent @ 419s]: Solidworks, oké. Kun je een voorbeeld geven van een situatie waarin je Solidworks zou willen gebruiken, en waarom denk je dat het leren van die specifieke skill je sterker zou maken in je toekomstige loopbaan?\n[user @ 432s]: Solidworks is een app of een soort programma wat heel veel wordt gebruikt. En ik ben er niet zo heel goed in, dus ik zou het wel willen bijsterven bij scherpen.\n[agent @ 446s]: Dat is een heldere reden. Je wilt je vaardigheid in Solidworks verbeteren omdat het een veelgebruikt programma is in het werkveld, en je wilt daar zekerder in worden.\n[user @ 469s]: In een workshop is het wel leuk.",
+              "context_after": "[user @ 491s]: Een beetje rust.\n[agent @ 494s]: Rust, dat is een interessant antwoord. Kun je daar iets meer over vertellen? Wat bedoel je precies met 'rust' in de context van de Synergy Week, en waarom is dat voor jou het allerbelangrijkste?",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            },
+            {
+              "quote": "That's right, but I mean synergy week activities are important, but just having the time where we have no courses for students, it's nice that they can explore what they like out of university as well.",
+              "context_before": "[user @ 838s]: I think yes, because when you have some time to interact with people, for example, professors, you will give feedback about the courses and they can give you feedback about their... They can support you in terms of your future career as well. So It's a good interaction to all people.\n[agent @ 872s]: That's a great point. It seems you see a lot of value in the interactions that Synergy Week could facilitate, not just for networking and career guidance, but also for providing feedback on courses and fostering a supportive environment among students and faculty.",
+              "context_after": "[user @ 908s]: That's right, but I mean synergy week activities are important, but just having the time where we have no courses for students, it's nice that they can explore what they like out of university as well.\n[agent @ 925s]: I understand. So, while the structured activities within Synergy Week are important, you also value the broader context of having a week free from regular courses, which allows for personal exploration outside the university as well.",
+              "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c8",
+          "theme": "Program design, accessibility, reproducibility and structured follow-up",
+          "participant_count": 5,
+          "percentage": 41.7,
+          "rank": 7,
+          "description": "Students emphasise that good content is necessary but insufficient; programme logistics, capacity, reproducible take‑aways and follow‑up matter. They want enough spots for popular sessions, downloadable resources (slides, handbooks), starter kits for craft workshops, daily practice routines and clear next steps post‑session.",
+          "significance": "Operational design choices will determine whether Synergy Week succeeds. Limited capacity previously demotivated students; reproducible materials extend impact beyond the week. Stakeholders should prioritise equitable access (repeat sessions, recordings), clear program navigation (handbook), and built‑in follow‑up (homework, starter packs) to maximise uptake and long‑term benefit.",
+          "key_quotes": [
+            {
+              "quote": "And then I think I would also want to learn this skill so that I can duplicate it at home if possible with easy materials and a quick starter pack.",
+              "context_before": "[user @ 298s]: I would love a jewelry-making workshop because it would be something very fun that I haven't tried out so far. I think it's also not that hard to complete within a couple of hours, and it is, yeah, it's outside of my usual routine.\n[agent @ 320s]: That’s a great suggestion! A jewelry-making workshop sounds like a fun and engaging activity. You mentioned it’s something you haven’t tried, it’s outside your usual routine, and can be completed in a few hours.",
+              "context_after": "[user @ 365s]: I would want to get out, obviously, a piece of jewelry that I can take home. And then also a fun experience where I get to chat to other people who are also interested in a small craft like that. And yeah, like the social part of it, I think would be very fun. And then I think I would also want to learn this skill so that I can duplicate it at home if possible with easy materials and a quick starter pack.",
+              "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb"
+            },
+            {
+              "quote": "Ik vind het lastig om te zeggen, maar ik denk dat er een heel groot aanbod moet zijn en dat niet elke workshop een bepaald limiet heeft aan aantal deelnemers, omdat dat heeft mij na de eerste Insenergy Week heel erg gedemotiveerd om me weer in te schrijven voor bepaalde workshops, omdat ik in de eerste week heel enthousiast was over bepaalde soorten workshops en ik daar vanwege capaciteitsmogelijkheden mezelf niet kon inschrijven.",
+              "context_before": "[user @ 956s]: Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden.",
+              "context_after": "[user @ 1035s]: Ik vind het lastig om te zeggen, maar ik denk dat er een heel groot aanbod moet zijn en dat niet elke workshop een bepaald limiet heeft aan aantal deelnemers, omdat dat heeft mij na de eerste Insenergy Week heel erg gedemotiveerd om me weer in te schrijven voor bepaalde workshops, omdat ik in de eerste week heel enthousiast was over bepaalde soorten workshops en ik daar vanwege capaciteitsmogelijkheden mezelf niet kon inschrijven. En daardoor was ik eigenlijk een beetje, na de tweede Insenergy Week, dat ik me helemaal niet meer wilde inschrijven voor workshops, omdat ik dacht, ja, ga ik het nu weer proberen en dan niet binnenkomen, zeg maar.",
+              "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c4",
+          "theme": "Career guidance, mock interviews and internship/finding support",
+          "participant_count": 3,
+          "percentage": 25.0,
+          "rank": 8,
+          "description": "A subset of students asked for career‑focused, practical formats: mock interviews with roleplay and feedback, career‑discovery exercises that produce concrete step plans, guidance on finding internships and graduation projects, and even career counselling or therapeutic conversations to process uncertainty. The underlying motivation is reducing transition anxiety and gaining actionable next steps toward employment or PhD paths.",
+          "significance": "These formats directly support the objective to make Synergy Week professionally impactful. Although a smaller group (25%), career formats address acute, high‑stakes student needs (internships, thesis placements, job interviews). Implement mock interview slots, a 'find your career' workshop with a 10‑minute/day actionable plan, and clinic‑style guidance on when/how to seek internships to increase readiness.",
+          "key_quotes": [
+            {
+              "quote": "Misschien een beetje hoe je interviews zou kunnen doen of hoe je een soort eerste gesprek zou kunnen voeren als je aan het solliciteren bent bij bedrijven en waar bedrijven naar op zoek zijn misschien.",
+              "context_before": "[agent @ 102s]: Dat begrijp ik. Nu je richting het einde van je studie loopt, wil je inderdaad al nadenken over je volgende stappen en hoe werk daarin past. Heb je buiten je studie al eens dingen gedaan om hier meer over te leren? Denk bijvoorbeeld aan een cursus, het lezen van boeken, of gesprekken met anderen.\n[user @ 121s]: Ja, meer dan gesprekken met anderen heb ik niet gehad.",
+              "context_after": "[user @ 169s]: Misschien een beetje hoe je interviews zou kunnen doen of hoe je een soort eerste gesprek zou kunnen voeren als je aan het solliciteren bent bij bedrijven en waar bedrijven naar op zoek zijn misschien.\n[agent @ 190s]: Dat zijn interessante ideeën, die meer lijken te gaan over de praktische voorbereiding op het werkveld.",
+              "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x"
+            },
+            {
+              "quote": "Or even just like... How do you call it? Psychotherapy? Something like that. Just to have someone that you can talk about it.",
+              "context_before": "[agent @ 441s]: Career counseling, that's an interesting idea. Why do you think that would be so valuable to you in preparing for your professional future?\n[user @ 452s]: Because I'm not sure what I want to do after my studies.",
+              "context_after": "[user @ 512s]: Or even just like... How do you call it? Psychotherapy? Something like that. Just to have someone that you can talk about it.\n[agent @ 523s]: It sounds like you're looking for a space where you can openly discuss your aspirations and uncertainties, and receive tailored guidance.",
+              "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx"
+            }
+          ]
+        },
+        {
+          "cluster_id": "c7",
+          "theme": "Conversational formats, inspirational talks and reflective debates",
+          "participant_count": 3,
+          "percentage": 25.0,
+          "rank": 9,
+          "description": "Students value free, dialogic formats: alumni stories, informal Q&As, open sparring sessions and in‑depth debates about design's societal and economic role. These formats are prized for revealing blind spots, surfacing alternative trajectories and building conviction about career choices. They satisfy intellectual curiosity and social learning needs simultaneously.",
+          "significance": "While smaller (25%), these formats cultivate professional identity and higher‑order reflection that are unlikely to emerge from pure skills training. Including curated conversational sessions (alumni panels, Socratic debates, thematic salons) will enrich the week for students who seek meaning and long‑term orientation — increasing perceived programme depth and retention.",
+          "key_quotes": [
+            {
+              "quote": "I guess that I would want to hear more about the experiences of others in their journeys and how they made decisions.",
+              "context_before": "[user @ 623s]: that is intertwined with it. But, you know, that is kind of what I'm trying to also do through networking.\n[agent @ 671s]: It sounds like you're actively exploring entrepreneurship by running a startup, which is giving you hands-on experience with the entire process from product development to sales. You're also engaging in networking.",
+              "context_after": "[user @ 725s]: I guess that I would want to hear more about the experiences of others in their journeys and how they made decisions. Really also to think about the stuff at hand and that's in front of me.",
+              "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv"
+            },
+            {
+              "quote": "Inspirerende mensen, waar je mee kan kletsen en nieuwe dingen van kan leren. Een beetje het vrije gesprek. Het gesprek aangaan met anderen over carrière, ontwerpen. Gewoon conversatie tussen professionals, tussen professoren en studenten. Ik denk dat dat het belangrijkste is.",
+              "context_before": "[user @ 870s]: Ik heb niet echt specifieke skills. Ik wil heel graag aanleren. Misschien originele manieren. Van die behoeftes die iedereen wil invullen. Dus op een originele manier. Visualisatie aanleren. Of op een. Originele manier. Communicatie doen. Laagdrempelig. Snelzakkelijkheidigheidigheidigheidigheidigeheidsgevoel. Vooral snelzakkelijkheidigheidigeheidsgevoel. Ik wil het gewoon snel leren. Ik hoef niet te denken dat ik het goed kan doen, maar ik denk dat ik het wel goed kan doen en dat is ook wel leuk om te zien hoe je er in moet zitten. Gewoon de basics. De 101's.",
+              "context_after": "[user @ 958s]: Inspirerende mensen, waar je mee kan kletsen en nieuwe dingen van kan leren. Een beetje het vrije gesprek. Het gesprek aangaan met anderen over carrière, ontwerpen. Gewoon conversatie tussen professionals, tussen professoren en studenten. Ik denk dat dat het belangrijkste is.\n[agent @ 981s]: Dat was ontzettend nuttig. Als ik het goed samenvat, dan hoor je dat voor jou het aangaan van vrije gesprekken met inspirerende mensen, zoals docenten en professionals, heel belangrijk is.",
+              "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg"
+            }
+          ]
+        }
+      ],
+      "gems": [
+        {
+          "insight": "Capacity limits in popular workshops demotivate students and reduce repeat engagement.",
+          "source_quote": "Ik vind het lastig om te zeggen, maar ik denk dat er een heel groot aanbod moet zijn en dat niet elke workshop een bepaald limiet heeft aan aantal deelnemers, omdat dat heeft mij na de eerste Insenergy Week heel erg gedemotiveerd om me weer in te schrijven voor bepaalde workshops, omdat ik in de eerste week heel enthousiast was over bepaalde soorten workshops en ik daar vanwege capaciteitsmogelijkheden mezelf niet kon inschrijven.",
+          "source_conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+          "why_it_matters": "This explains past low participation and attrition: limited seats create frustration that persists beyond the week. Addressing capacity (repeat sessions, recordings, scalable formats) is a high‑impact operational fix that will increase perceived fairness and programme uptake."
+        },
+        {
+          "insight": "Some students explicitly want therapy‑style or counselling conversations as part of career preparation.",
+          "source_quote": "Or even just like... How do you call it? Psychotherapy? Something like that. Just to have someone that you can talk about it.",
+          "source_conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+          "why_it_matters": "This is an unexpected, high‑value request: students want safe spaces to process career uncertainty, not just tactical advice. Offering confidential career counselling or facilitated reflective sessions could dramatically reduce transition anxiety and improve decision quality."
+        },
+        {
+          "insight": "Students value deep, philosophical debates about the role of design in economy and society — not just practical skills.",
+          "source_quote": "I would love to meet great people that have great discussions. Actually, I would also love to really reason about design within entrepreneurship. So I would actually want to be more confident in what we are doing by having great in-depth discussions and maybe even a bit philosophical.",
+          "source_conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+          "why_it_matters": "Programming a few high‑quality salons or debates attracts students seeking intellectual depth and signals that Synergy Week supports professional identity formation. These sessions are relatively low cost but can increase the programme's perceived prestige and long‑term impact."
+        }
+      ]
+    }
+  ],
+  "all_gems": [
+    {
+      "insight": "Students explicitly reject generic value‑identification exercises and instead want the program to translate values into concrete competitive advantages, market fit and examples of people who leveraged similar values.",
+      "source_quote": "Yeah, I guess many more reflections on what my values are, I guess would not be that helpful because I feel like for the, yeah, there are just some aspects about myself that I know. ... So I guess it's more like what does it imply? ... And also, by the way, where these, you know, who else has these and what has that given them? What has that brought them? I'm really curious whether there's something that I can, you know, that is basically either competitive advantage or that is something like a wind in the back that I should leverage.",
+      "source_conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+      "why_it_matters": "Designing sessions that map student values directly to market signals (roles, companies, portfolio choices) will make Synergy Week uniquely useful. This is a strategic pivot from reflection toward value‑to‑career translation that could materially increase perceived ROI and uptake.",
+      "question_id": "q1"
+    },
+    {
+      "insight": "A meaningful minority experience: many students value the week simply as unstructured time to recharge and explore outside the curriculum — not all want organized programming.",
+      "source_quote": "Yeah. Yeah, yeah, yeah, definitely. Because for me Synergy Week was more like recharging and having my own time. I didn't really participate much about the school activities so maybe I don't have that much useful stuff that I can give to you but I think it's really valuable that students get some just time to not going to the university or to courses.",
+      "source_conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+      "why_it_matters": "Offering optional unstructured slots or a 'quiet cohort' preserves goodwill among students who need downtime; forcing full programming risks disengaging this group and recreating past dissatisfaction.",
+      "question_id": "q1"
+    },
+    {
+      "insight": "Micro‑action outputs are disproportionately valued: students want concrete 'what to do next' checklists broken down into 10‑minute, daily and weekly actions.",
+      "source_quote": "En aan het einde van de workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap te zetten?",
+      "source_conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+      "why_it_matters": "Including micro‑action outputs turns reflection into momentum. It is an inexpensive design choice (templates, worksheets) that directly increases perceived utility and helps students make measurable progress toward career decisions.",
+      "question_id": "q1"
+    },
+    {
+      "insight": "Some students explicitly want career counselling that functions like psychotherapy — a safe space to talk through uncertainties, not just a checklist of jobs.",
+      "source_quote": "Or even just like... How do you call it? Psychotherapy? Something like that. Just to have someone that you can talk about it.",
+      "source_conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+      "why_it_matters": "Offering empathic, one-on-one career conversations (short counseling slots or 'career chats') could unlock engagement among anxious students who avoid generic workshops. This format is low-cost, high-impact: it addresses emotional barriers to action and can be paired with concrete next steps.",
+      "question_id": "q2"
+    },
+    {
+      "insight": "Students ask for practical financial heuristics for product development (budget/investment rough calculations) — a gap in the curriculum that students notice and want to fill.",
+      "source_quote": "a new innovation or development, we don't know the budget or investment which is need for it. So if there are any kind of activity, we can develop some framework or a kind of recreation for it. And like a rough idea how we can calculate the budget or investment for a new innovation takes while we are designing or developing a product.",
+      "source_conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn",
+      "why_it_matters": "Teaching simple budgeting frameworks (order-of-magnitude cost templates, prototyping cost calculators) would deliver immediate professional value and differentiate Synergy Week from standard portfolio workshops. It prepares students for roles that require commercial understanding (consultancy, product management).",
+      "question_id": "q2"
+    },
+    {
+      "insight": "Unclear expectations about extracurriculars deter students from participating — first-hand shadowing or clear case-days reduce that barrier.",
+      "source_quote": "Ik vond het in eerste instantie altijd heel erg moeilijk om een keuze te maken of dat ik zo'n buitenschoolse activiteit zou willen doen. ... omdat ik van tevoren gewoon niet wat ik daarvan kon verwachten.",
+      "source_conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+      "why_it_matters": "Providing short taster experiences (tour, one-day shadowing, 'case afternoon') or clear pre-event descriptions will increase uptake of extracurricular paths like dream teams. This is an inexpensive behavioral nudge that can expand students' practical exposure and reduce later regret about choices.",
+      "question_id": "q2"
+    },
+    {
+      "insight": "Strong, cross‑cutting demand for small‑group or one‑on‑one longitudinal coaching rather than one‑off workshops.",
+      "source_quote": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan ... Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+      "source_conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+      "why_it_matters": "If Synergy Week invests in short-series coaching or commit-to-follow-up slots, skill acquisition and retention will increase substantially; one-off formats are demotivating and perceived as superficial. This design change is high-impact and relatively feasible (limit cohort sizes, reuse facilitators across weeks).",
+      "question_id": "q3"
+    },
+    {
+      "insight": "Students treat sales, product-marketing and basic financial budgeting as core design-professional skills — not optional 'business extras'.",
+      "source_quote": "So in terms of skills, I feel like I have many. So pitching, for example, would not be one that I would want to pursue further. Actually, maybe product marketing. That is always for me a point of problematic experience.",
+      "source_conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+      "why_it_matters": "Design curricula often focus on ideation and prototyping; students explicitly ask to learn how to bring products to market and manage budgets. Offering practical market-readiness modules (sales, GTM, rough budgeting) would distinguish Synergy Week and directly support students who wish to commercialise projects or enter industry roles.",
+      "question_id": "q3"
+    },
+    {
+      "insight": "A meaningful gap exists in 'navigational' support: students want an organised orientation to university resources (mentors, labs, collaborations), not just skills training.",
+      "source_quote": "you need to find your mentor by yourself. You need to find your design lab by yourself. You need to find the cooperation with another place by yourself. Is there anybody that can arrange this and present to everybody? Then everybody knows what they want to do to explore by themselves,",
+      "source_conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+      "why_it_matters": "Students who are uncertain about next steps need curated signposting. A short, centralised 'resource orientation' during Synergy Week would reduce friction, improve utilisation of existing campus assets, and help students choose skills tracks more effectively — amplifying the impact of all other sessions.",
+      "question_id": "q3"
+    },
+    {
+      "insight": "Capacity limits in popular workshops demotivate students and reduce repeat engagement.",
+      "source_quote": "Ik vind het lastig om te zeggen, maar ik denk dat er een heel groot aanbod moet zijn en dat niet elke workshop een bepaald limiet heeft aan aantal deelnemers, omdat dat heeft mij na de eerste Insenergy Week heel erg gedemotiveerd om me weer in te schrijven voor bepaalde workshops, omdat ik in de eerste week heel enthousiast was over bepaalde soorten workshops en ik daar vanwege capaciteitsmogelijkheden mezelf niet kon inschrijven.",
+      "source_conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+      "why_it_matters": "This explains past low participation and attrition: limited seats create frustration that persists beyond the week. Addressing capacity (repeat sessions, recordings, scalable formats) is a high‑impact operational fix that will increase perceived fairness and programme uptake.",
+      "question_id": "q4"
+    },
+    {
+      "insight": "Some students explicitly want therapy‑style or counselling conversations as part of career preparation.",
+      "source_quote": "Or even just like... How do you call it? Psychotherapy? Something like that. Just to have someone that you can talk about it.",
+      "source_conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+      "why_it_matters": "This is an unexpected, high‑value request: students want safe spaces to process career uncertainty, not just tactical advice. Offering confidential career counselling or facilitated reflective sessions could dramatically reduce transition anxiety and improve decision quality.",
+      "question_id": "q4"
+    },
+    {
+      "insight": "Students value deep, philosophical debates about the role of design in economy and society — not just practical skills.",
+      "source_quote": "I would love to meet great people that have great discussions. Actually, I would also love to really reason about design within entrepreneurship. So I would actually want to be more confident in what we are doing by having great in-depth discussions and maybe even a bit philosophical.",
+      "source_conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+      "why_it_matters": "Programming a few high‑quality salons or debates attracts students seeking intellectual depth and signals that Synergy Week supports professional identity formation. These sessions are relatively low cost but can increase the programme's perceived prestige and long‑term impact.",
+      "question_id": "q4"
+    }
+  ],
+  "metadata": {
+    "num_questions": 4,
+    "num_questions_with_data": 4,
+    "total_gems": 12
+  },
+  "pipeline_metadata": {
+    "num_transcripts": 12,
+    "conversation_ids": [
+      "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+      "conv_0201k84267hgemh92fpvf9h1rf1x",
+      "conv_1301k7vyhh3pfnzatx7v5dbv93pg",
+      "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+      "conv_2201k7z1bpwxe6srp0s531greger",
+      "conv_3101k7py2h9veekvh281hk1p90wb",
+      "conv_6301k7v6j7gwfwf91kpavsp4c9xn",
+      "conv_6901k7vn2m6wff78qdcc9m1w18eq",
+      "conv_8201k80ds1f6ed0sdsnw2q2t8t87",
+      "conv_8301k85q3kgpehp91ajv8xtpex05",
+      "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+      "conv_9501k7q7wqghfyvay23y59ckjhmj"
+    ]
+  }
+}
