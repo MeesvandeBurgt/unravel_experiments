@@ -1,0 +1,175 @@
+.quoteContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-bottom: var(--space-4);
+}
+
+.quoteBubble {
+  position: relative;
+  padding: var(--space-4) var(--space-5);
+  padding-top: calc(var(--space-4) + 20px);
+  border-radius: 12px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.02);
+}
+
+.interviewee .quoteBubble {
+  background: #E8E8E8;
+  margin-left: var(--space-6);
+}
+
+.unravel .quoteBubble {
+  background: var(--white);
+  border: 1px solid rgba(30, 43, 48, 0.08);
+  margin-right: var(--space-6);
+}
+
+.speakerLabel {
+  position: absolute;
+  top: -6px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  padding: 0 4px;
+  border-radius: 3px;
+  line-height: 1.3;
+}
+
+.interviewee .speakerLabel {
+  right: 10px;
+  background: #E8E8E8;
+}
+
+.unravel .speakerLabel {
+  left: 10px;
+  background: var(--white);
+  border: 1px solid rgba(30, 43, 48, 0.08);
+}
+
+.quoteText {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.expandButton {
+  margin-top: var(--space-2);
+  font-size: 0.75rem;
+  color: var(--accent-primary);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  text-decoration: underline;
+  transition: opacity 0.2s ease;
+}
+
+.expandButton:hover {
+  opacity: 0.8;
+}
+
+.contextSection {
+  margin-top: var(--space-3);
+  padding-top: var(--space-3);
+  border-top: 1px solid rgba(30, 43, 48, 0.1);
+  overflow: hidden;
+}
+
+.contextBlock {
+  margin-bottom: var(--space-3);
+}
+
+.contextBlock:last-child {
+  margin-bottom: 0;
+}
+
+.contextLabel {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: var(--space-1);
+}
+
+.contextText {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin: 0;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  margin-left: var(--space-6);
+  position: relative;
+}
+
+.playButton {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: var(--text-main);
+  color: var(--white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.playButton:hover {
+  background: #000;
+  transform: scale(1.05);
+}
+
+.playButton:active {
+  transform: scale(0.98);
+}
+
+.waveform {
+  height: 2px;
+  background: var(--accent-primary);
+  position: absolute;
+  left: 44px;
+  right: 0;
+  border-radius: 1px;
+}
+
+.duration {
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  font-variant-numeric: tabular-nums;
+}
+
+.conversationId {
+  font-size: 0.625rem;
+  color: var(--text-secondary);
+  opacity: 0.5;
+  margin-left: var(--space-6);
+  font-family: monospace;
+}
+
+@media (max-width: 768px) {
+  .interviewee .quoteBubble,
+  .unravel .quoteBubble {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .controls {
+    margin-left: 0;
+  }
+
+  .conversationId {
+    margin-left: 0;
+  }
+}
+

@@ -1,0 +1,8 @@
+.App {
+  min-height: 100vh;
+  background-color: var(--bg-secondary);
+}
+
+.main-content {
+  padding-top: var(--header-height);
+}

@@ -1,0 +1,224 @@
+.container {
+  width: 100%;
+  max-width: calc(var(--max-width) - 300px);
+  margin-left: 280px;
+  padding: var(--space-8) var(--space-6);
+  min-height: calc(100vh - var(--header-height));
+}
+
+.header {
+  margin-bottom: var(--space-8);
+}
+
+.questionHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.questionId {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--accent-primary);
+  background: rgba(239, 74, 32, 0.1);
+  padding: 4px 12px;
+  border-radius: 4px;
+  width: fit-content;
+}
+
+.questionText {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.questionDescription {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.summarySection {
+  margin-bottom: var(--space-8);
+  border: 1px solid rgba(30, 43, 48, 0.08);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.summaryToggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-4) var(--space-5);
+  background: var(--white);
+  border: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-main);
+  transition: background-color 0.2s ease;
+}
+
+.summaryToggle:hover {
+  background: rgba(30, 43, 48, 0.02);
+}
+
+.summaryToggle svg {
+  transition: transform 0.2s ease;
+}
+
+.summaryToggle .rotated {
+  transform: rotate(180deg);
+}
+
+.summaryContent {
+  padding: var(--space-5);
+  background: var(--bg-secondary);
+  border-top: 1px solid rgba(30, 43, 48, 0.08);
+  overflow: hidden;
+}
+
+.summaryText {
+  font-size: 0.9375rem;
+  line-height: 1.8;
+  color: var(--text-main);
+  margin: 0;
+  white-space: pre-line;
+}
+
+.overviewSection {
+  margin-bottom: var(--space-8);
+  padding: var(--space-6);
+  background: var(--white);
+  border: 1px solid rgba(30, 43, 48, 0.08);
+  border-radius: 12px;
+}
+
+.sectionTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 0 0 var(--space-6) 0;
+}
+
+.chartWrapper {
+  height: 300px;
+}
+
+.clustersSection {
+  margin-bottom: var(--space-8);
+}
+
+.clustersGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-6);
+}
+
+.gemsSection {
+  margin-bottom: var(--space-8);
+}
+
+.gemsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: var(--space-6);
+}
+
+.gemCard {
+  background: var(--white);
+  border: 1px solid rgba(30, 43, 48, 0.08);
+  border-radius: 12px;
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.02);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.gemCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+}
+
+.gemIcon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.gemInsight {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 0;
+  line-height: 1.4;
+}
+
+.gemQuote {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text-secondary);
+  font-style: italic;
+  margin: 0;
+  padding: var(--space-3);
+  background: var(--bg-secondary);
+  border-radius: 6px;
+  border-left: 3px solid var(--accent-primary);
+}
+
+.gemWhy {
+  padding-top: var(--space-3);
+  border-top: 1px solid rgba(30, 43, 48, 0.08);
+}
+
+.gemWhyLabel {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-primary);
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+.gemWhy p {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--text-main);
+  margin: 0;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    margin-left: 240px;
+    max-width: calc(100% - 240px);
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin-left: 0;
+    max-width: 100%;
+    padding: var(--space-6) var(--space-4);
+  }
+
+  .questionText {
+    font-size: 1.5rem;
+  }
+
+  .clustersGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .gemsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
