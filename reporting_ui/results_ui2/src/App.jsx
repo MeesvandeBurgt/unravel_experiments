@@ -156,6 +156,7 @@ function App() {
             onInsightsClick={handleInsightsClick}
             onToggleColumnWidth={handleToggleColumnWidth}
             onBackToOverview={handleBackToOverview}
+            onNavigateToInterview={handleNavigateToInterview}
           />
         );
     }

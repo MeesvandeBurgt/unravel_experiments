@@ -13,7 +13,8 @@ function ResearchOverview({
   onClusterSelect,
   onInsightsClick,
   onToggleColumnWidth,
-  onBackToOverview
+  onBackToOverview,
+  onNavigateToInterview
 }) {
   const [objectivesExpanded, setObjectivesExpanded] = useState(false);
   const [execSummaryExpanded, setExecSummaryExpanded] = useState(false);
@@ -99,7 +100,7 @@ function ResearchOverview({
                   key={index}
                   quote={quote}
                   conversationId={quote.conversation_id}
-                  onNavigateToInterview={() => {}}
+                  onNavigateToInterview={onNavigateToInterview}
                   showContext={true}
                 />
               ))}
