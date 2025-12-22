@@ -1,0 +1,816 @@
+/* Two-column layout */
+/* Sidebar is 240px fixed, mainContent already accounts for it */
+/* Available space for columns: calc(100vw - 240px) */
+/* Right column wide: 42% of available space */
+/* Right column narrow: 22% of available space */
+/* Left column: fills remaining space (58% wide, 78% narrow) */
+
+.twoColumnLayout {
+  display: flex;
+  gap: 0;
+  padding: 0;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  position: relative;
+}
+
+.leftColumn {
+  flex: 1;
+  min-width: 0;
+  padding: var(--space-4) var(--space-6);
+  overflow-y: auto;
+  box-sizing: border-box;
+  width: 100%;
+  transition: padding-right 0.3s ease;
+}
+
+/* Calculate padding-right based on right column width as percentage of available space */
+.leftColumn.withWideRight {
+  padding-right: calc((100vw - 240px) * 0.42);
+}
+
+.leftColumn.withNarrowRight {
+  padding-right: calc((100vw - 240px) * 0.22);
+}
+
+.rightColumn {
+  position: fixed;
+  right: 0;
+  top: 0;
+  width: calc((100vw - 240px) * 0.42);
+  min-width: 0;
+  transition: width 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--white);
+  border-left: 1px solid #e0e0e0;
+  padding: var(--space-4) var(--space-5);
+  height: 100vh;
+  overflow-y: auto;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.05);
+  z-index: 50;
+}
+
+.rightColumn.wide {
+  width: calc((100vw - 240px) * 0.42);
+}
+
+.rightColumn.narrow {
+  width: calc((100vw - 240px) * 0.22);
+}
+
+/* Header styles */
+.header {
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 2px solid var(--accent-primary);
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: var(--space-2);
+}
+
+.metadata {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  font-size: 13px;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+
+/* Section styles */
+.section {
+  margin-bottom: var(--space-6);
+  padding: var(--space-5);
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
+}
+
+.sectionTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--bg-secondary);
+}
+
+/* Objectives */
+.objectivesHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 2px solid var(--bg-secondary);
+}
+
+.toggleButton {
+  background: none;
+  border: none;
+  font-size: 18px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  padding: var(--space-2);
+  transition: color 0.2s ease;
+}
+
+.toggleButton:hover {
+  color: var(--accent-primary);
+}
+
+.objectivesList {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  margin-top: var(--space-6);
+}
+
+.objective {
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border-left: 4px solid var(--accent-primary);
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--text-main);
+}
+
+.briefing {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-main);
+  margin: 0;
+}
+
+/* Questions list */
+.questionsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.questionButton {
+  width: 100%;
+  padding: var(--space-4);
+  background-color: var(--bg-secondary);
+  border: 2px solid transparent;
+  border-radius: 6px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.questionButton:hover {
+  border-color: var(--accent-primary);
+  box-shadow: 0 1px 4px rgba(239, 74, 32, 0.1);
+}
+
+.questionButtonActive {
+  border-color: var(--accent-primary);
+  background-color: var(--white);
+  box-shadow: 0 2px 6px rgba(239, 74, 32, 0.15);
+}
+
+.questionButtonHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--space-2);
+}
+
+.questionId {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background-color: var(--white);
+  padding: 2px var(--space-2);
+  border-radius: 3px;
+}
+
+.questionParticipantCount {
+  font-size: 11px;
+  color: var(--text-secondary);
+}
+
+.questionText {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: var(--space-2);
+  line-height: 1.4;
+}
+
+.questionDescription {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Right column styles */
+.rightColumnHeader {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--bg-secondary);
+  position: sticky;
+  top: 0;
+  background-color: var(--white);
+  z-index: 10;
+  padding-top: var(--space-2);
+}
+
+.questionNavigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+}
+
+.questionNavigationControls {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+
+.navButton {
+  padding: var(--space-1) var(--space-2);
+  background: none;
+  border: none;
+  border-radius: 4px;
+  color: var(--text-main);
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.2s ease;
+  min-width: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.navButton:hover:not(:disabled) {
+  background-color: var(--bg-secondary);
+  color: var(--accent-primary);
+}
+
+.navButton:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.questionCounter {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 500;
+  padding: 0 var(--space-2);
+  white-space: nowrap;
+}
+
+.toggleWidthButton {
+  padding: var(--space-1) var(--space-2);
+  background: none;
+  border: none;
+  border-radius: 4px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s ease;
+  min-width: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.toggleWidthButton:hover {
+  background-color: var(--bg-secondary);
+  color: var(--accent-primary);
+}
+
+.rightColumnContent {
+  flex: 1;
+  overflow-y: auto;
+  padding-right: var(--space-2);
+}
+
+.rightColumnContent .section {
+  background: none;
+  box-shadow: none;
+  padding: 0;
+  margin-bottom: var(--space-3);
+}
+
+.rightColumnContent .sectionTitle {
+  font-size: 15px;
+  margin-bottom: var(--space-2);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--bg-secondary);
+  font-weight: 600;
+}
+
+.questionHeader {
+  margin-bottom: var(--space-3);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid var(--bg-secondary);
+}
+
+.questionHeader .questionId {
+  display: inline-block;
+  margin-bottom: var(--space-2);
+  font-size: 12px;
+}
+
+.questionHeader .questionText {
+  font-size: 16px;
+  margin: 0;
+  line-height: 1.5;
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.executiveSummary {
+  line-height: 1.7;
+  padding: var(--space-2) 0;
+}
+
+.summaryContent {
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.summaryCollapsed {
+  max-height: 120px;
+  position: relative;
+}
+
+.summaryCollapsed::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: linear-gradient(to bottom, transparent, var(--white));
+  pointer-events: none;
+}
+
+.summaryExpanded {
+  max-height: none;
+}
+
+.summaryParagraph {
+  margin-bottom: var(--space-3);
+  color: var(--text-main);
+  font-size: 13px;
+}
+
+.summaryParagraph:last-child {
+  margin-bottom: 0;
+}
+
+.readMoreButton {
+  margin-top: var(--space-2);
+  padding: var(--space-1) var(--space-3);
+  background: none;
+  border: none;
+  color: var(--accent-primary);
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  text-align: left;
+}
+
+.readMoreButton:hover {
+  color: #d43a1a;
+  text-decoration: underline;
+}
+
+/* Insights button */
+.insightsHeaderSection {
+  margin-top: var(--space-2);
+  margin-bottom: 0;
+  padding-top: var(--space-2);
+  padding-bottom: 0;
+  border-top: 1px solid var(--bg-secondary);
+}
+
+.insightsButton {
+  width: 100%;
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--bg-secondary);
+  color: var(--text-main);
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+}
+
+.insightsButton:hover {
+  background-color: var(--accent-primary);
+  color: var(--white);
+}
+
+.insightsButtonActive {
+  background-color: rgba(239, 74, 32, 0.1);
+}
+
+.insightsButtonActive:hover {
+  background-color: rgba(239, 74, 32, 0.15);
+}
+
+/* Narrow state */
+.narrowQuestionHeader {
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--bg-secondary);
+}
+
+.narrowQuestionText {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-top: var(--space-2);
+  line-height: 1.4;
+}
+
+/* Compact clusters - aligned bar charts */
+.clustersCompact {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.clusterCompact {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-1);
+  padding: var(--space-1) var(--space-2);
+  background: none;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  text-align: left;
+  width: 100%;
+  min-height: 40px;
+}
+
+.clusterCompact:hover {
+  background-color: var(--bg-secondary);
+}
+
+.clusterCompactActive {
+  background-color: rgba(239, 74, 32, 0.1);
+}
+
+.clusterCompactActive:hover {
+  background-color: rgba(239, 74, 32, 0.15);
+}
+
+.clusterCompactLabel {
+  flex: 0 0 auto;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-main);
+  margin-right: var(--space-1);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.clusterCompactBarWrapper {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  height: 32px;
+}
+
+.clusterCompactBar {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  height: 100%;
+  background-color: var(--bg-secondary);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.clusterCompactActive .clusterCompactBar {
+  background-color: var(--bg-secondary);
+}
+
+.clusterCompactBarFill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-primary), #ff6b4a);
+  border-radius: 4px;
+  transition: width 0.3s ease;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-3);
+}
+
+.clusterCompactActive .clusterCompactBarFill {
+  background: linear-gradient(90deg, var(--accent-primary), #d43a1a);
+  box-shadow: 0 2px 8px rgba(239, 74, 32, 0.4);
+}
+
+.clusterCompactValue {
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  z-index: 2;
+}
+
+/* Wide state clusters */
+.clustersList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.clusterCardButton {
+  width: 100%;
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--bg-secondary);
+  border: none;
+  border-radius: 6px;
+  text-align: left;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.clusterCardButton:hover {
+  background-color: var(--white);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.clusterCardHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-2);
+}
+
+.clusterRank {
+  flex: 0 0 50px;
+  text-align: center;
+  font-weight: 700;
+  color: var(--accent-primary);
+  font-size: 18px;
+}
+
+.clusterTheme {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.clusterCardStats {
+  display: flex;
+  gap: var(--space-4);
+  font-size: 12px;
+  color: var(--text-secondary);
+  padding-left: calc(50px + var(--space-4));
+}
+
+/* Cluster detail view */
+.clusterDetailView {
+  padding-top: var(--space-4);
+  padding-bottom: var(--space-4);
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+}
+
+.backButton {
+  padding: var(--space-2) var(--space-3);
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--bg-secondary);
+  border-radius: 6px;
+  color: var(--text-main);
+  cursor: pointer;
+  font-size: 13px;
+  margin-bottom: var(--space-3);
+  transition: all 0.2s ease;
+}
+
+.backButton:hover {
+  background-color: var(--accent-primary);
+  color: var(--white);
+  border-color: var(--accent-primary);
+}
+
+.clusterHeader {
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--accent-primary);
+}
+
+.clusterTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-main);
+  margin-bottom: var(--space-2);
+}
+
+.clusterStats {
+  display: flex;
+  gap: var(--space-2);
+  flex-wrap: wrap;
+}
+
+.statItem {
+  padding: var(--space-1) var(--space-3);
+  background-color: var(--bg-secondary);
+  border-radius: 6px;
+  font-size: 12px;
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.clusterDetailsGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.clusterDescription,
+.clusterSignificance {
+  padding: var(--space-4);
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.detailSectionTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: var(--space-2);
+  padding-bottom: var(--space-2);
+  border-bottom: 2px solid var(--bg-secondary);
+}
+
+.clusterDescription p,
+.clusterSignificance p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--text-main);
+  margin: 0;
+}
+
+.quotesSection {
+  margin-top: var(--space-8);
+}
+
+.quotesScrollable {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* Insights view */
+.insightsView {
+  padding-top: var(--space-4);
+  padding-bottom: var(--space-4);
+  padding-left: var(--space-6);
+  padding-right: var(--space-6);
+}
+
+.insightsHeader {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--accent-primary);
+}
+
+.insightsTitle {
+  font-size: 24px;
+  font-weight: 700;
+  color: var(--text-main);
+}
+
+.questionIdBadge {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-primary);
+  background-color: var(--bg-secondary);
+  padding: var(--space-2) var(--space-4);
+  border-radius: 6px;
+}
+
+.gemsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.gemCard {
+  padding: var(--space-6);
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1px solid #d0d0d0;
+  transition: all 0.2s ease;
+}
+
+.gemCard:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transform: translateY(-2px);
+}
+
+.gemInsight {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: var(--space-4);
+  line-height: 1.5;
+}
+
+.gemQuote {
+  margin: var(--space-4) 0;
+  padding: var(--space-3);
+  background-color: var(--bg-secondary);
+  border-left: 3px solid var(--accent-primary);
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.gemSignificance {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-main);
+  margin-top: var(--space-4);
+}
+
+.gemSignificance strong {
+  color: var(--accent-primary);
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+/* Empty state */
+.emptyState {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  padding: var(--space-8);
+  text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+  .twoColumnLayout {
+    flex-direction: column;
+  }
+  
+  .leftColumn,
+  .rightColumn {
+    flex: 1 1 100%;
+  }
+  
+  .rightColumn.narrow {
+    flex: 1 1 100%;
+  }
+  
+  .clusterDetailsGrid {
+    grid-template-columns: 1fr;
+  }
+}

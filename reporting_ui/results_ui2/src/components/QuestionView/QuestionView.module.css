@@ -1,0 +1,129 @@
+.questionView {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-6);
+}
+
+.header {
+  margin-bottom: var(--space-10);
+  padding-bottom: var(--space-8);
+  border-bottom: 3px solid var(--accent-primary);
+}
+
+.questionHeader {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+.questionId {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--accent-primary);
+  background-color: var(--bg-secondary);
+  padding: var(--space-2) var(--space-4);
+  border-radius: 6px;
+  flex-shrink: 0;
+  align-self: flex-start;
+}
+
+.questionText {
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin: 0;
+  line-height: 1.3;
+  flex: 1;
+}
+
+.questionDescription {
+  font-size: 16px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin: 0;
+  padding-left: calc(var(--space-4) + 60px);
+}
+
+.section {
+  margin-bottom: var(--space-10);
+  padding: var(--space-8);
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.sectionTitle {
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 2px solid var(--bg-secondary);
+}
+
+.executiveSummary {
+  line-height: 1.8;
+}
+
+.summaryParagraph {
+  font-size: 16px;
+  color: var(--text-main);
+  margin-bottom: var(--space-5);
+  line-height: 1.8;
+}
+
+.summaryParagraph:last-child {
+  margin-bottom: 0;
+}
+
+.clustersList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-6);
+}
+
+.gemsList {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-6);
+  margin-top: var(--space-6);
+}
+
+.gemCard {
+  padding: var(--space-6);
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid #d0d0d0;
+}
+
+.gemInsight {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: var(--space-4);
+  line-height: 1.5;
+}
+
+.gemQuote {
+  margin: var(--space-4) 0;
+  padding: var(--space-3);
+  background-color: var(--white);
+  border-left: 3px solid var(--accent-primary);
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.gemSignificance {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--text-main);
+  margin-top: var(--space-4);
+}
+
+.gemSignificance strong {
+  color: var(--accent-primary);
+  display: block;
+  margin-bottom: var(--space-2);
+}

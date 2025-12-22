@@ -1,0 +1,154 @@
+.barChart {
+  margin: var(--space-8) 0;
+  padding: var(--space-6);
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.chartTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-main);
+  margin-bottom: var(--space-6);
+}
+
+.chartContainer {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.barRow {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  min-height: 40px;
+}
+
+.barRowClickable {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: var(--space-2);
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+  width: 100%;
+  text-align: left;
+}
+
+.barRowClickable:hover {
+  background-color: var(--bg-secondary);
+}
+
+.barRowActive {
+  background-color: rgba(239, 74, 32, 0.1);
+}
+
+.barRowActive:hover {
+  background-color: rgba(239, 74, 32, 0.15);
+}
+
+.barLabel {
+  flex: 0 0 200px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  font-size: 14px;
+}
+
+.clusterTheme {
+  font-weight: 500;
+  color: var(--text-main);
+  flex: 1;
+}
+
+.clusterRank {
+  font-size: 12px;
+  color: var(--text-secondary);
+  background-color: var(--bg-secondary);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.barWrapper {
+  flex: 1;
+  height: 32px;
+  background-color: var(--bg-secondary);
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+.bar {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent-primary), #ff6b4a);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  padding: 0 var(--space-3);
+  min-width: 60px;
+}
+
+.barHovered {
+  background: linear-gradient(90deg, #d43a1a, var(--accent-primary));
+  box-shadow: 0 2px 8px rgba(239, 74, 32, 0.3);
+}
+
+.barActive {
+  background: linear-gradient(90deg, var(--accent-primary), #d43a1a);
+  box-shadow: 0 2px 8px rgba(239, 74, 32, 0.4);
+}
+
+.barValue {
+  color: var(--white);
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.chartFooter {
+  margin-top: var(--space-6);
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--bg-secondary);
+  text-align: right;
+}
+
+.totalParticipants {
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+.tooltip {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  margin-top: var(--space-2);
+  z-index: 10;
+  pointer-events: none;
+}
+
+.tooltipContent {
+  background-color: var(--text-main);
+  color: var(--white);
+  padding: var(--space-3) var(--space-4);
+  border-radius: 6px;
+  font-size: 13px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  min-width: 200px;
+}
+
+.tooltipContent strong {
+  display: block;
+  margin-bottom: var(--space-2);
+}
+
+.tooltipStats {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-4);
+  font-size: 12px;
+  opacity: 0.9;
+}

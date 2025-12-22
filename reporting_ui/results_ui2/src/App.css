@@ -1,16 +1,19 @@
 .App {
-  text-align: center;
-  padding: 2rem;
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--bg-secondary);
 }
 
-.App-header {
-  background-color: #282c34;
-  padding: 2rem;
-  color: white;
-  border-radius: 8px;
+.mainContent {
+  flex: 1;
+  margin-left: 240px;
+  min-height: 100vh;
+  overflow-x: hidden;
 }
 
-.App-header h1 {
-  margin-bottom: 0.5rem;
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .mainContent {
+    margin-left: 0;
+  }
 }
-
