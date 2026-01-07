@@ -1,0 +1,39 @@
+{
+  "research_context": {
+    "project_name": "Synergy Week Student Research",
+    "objectives": [
+      "Understand what Industrial Design Engineering master students want from Synergy Week",
+      "Identify gaps in the current curriculum that Synergy Week could address",
+      "Discover students' aspirations for professional growth and self-improvement",
+      "Uncover specific skills, experiences, and activities students genuinely desire",
+      "Inform the design of a meaningful Synergy Week program"
+    ],
+    "briefing": "This research interviews master students of Industrial Design Engineering (tracks: Integrated Product Design, Strategic Product Design, and Interaction Design) about their needs and wishes for Synergy Week - a dedicated week within their curriculum. Previous editions were not successful, so the goal is to understand what students would genuinely value. The week must contribute professionally (skills, competencies, career preparation), educationally (practical and design-related learning), and support self-improvement as design professionals. The research explores students' authentic interests, unmet needs, and aspirations so the program (organized by Gert Hans and Jelle) can be designed around their input."
+  },
+  "questions": [
+    {
+      "id": "q1",
+      "text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?",
+      "description": "Understanding students' interpretation of self-discovery and personal development in a professional context"
+    },
+    {
+      "id": "q2",
+      "text": "What do students associate with 'professional future' and what have they already done or learned in this area?",
+      "description": "Exploring students' mental models of career development and their current progress"
+    },
+    {
+      "id": "q3",
+      "text": "What specific skills related to their professional future would students like to learn?",
+      "description": "Identifying concrete skill gaps and learning desires (e.g., AI, graphics, programming, networking)"
+    },
+    {
+      "id": "q4",
+      "text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?",
+      "description": "Discovering preferred learning formats, workshop styles, and engagement types"
+    }
+  ],
+  "settings": {
+    "max_quote_duration_seconds": 30,
+    "context_window_seconds": 60
+  }
+}

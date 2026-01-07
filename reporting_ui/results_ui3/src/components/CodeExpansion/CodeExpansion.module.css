@@ -1,0 +1,101 @@
+.expansion {
+  border-top: 1px solid var(--bg-secondary);
+  margin-top: var(--space-4);
+  padding-top: var(--space-4);
+  max-height: 500px;
+  overflow-y: auto;
+  animation: slideDown 0.3s ease-out;
+  cursor: default;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    max-height: 0;
+  }
+  to {
+    opacity: 1;
+    max-height: 500px;
+  }
+}
+
+.definition {
+  margin-bottom: var(--space-6);
+  padding-bottom: var(--space-4);
+  border-bottom: 1px solid var(--bg-secondary);
+}
+
+.definitionTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 var(--space-2) 0;
+}
+
+.definitionText {
+  font-size: 0.9rem;
+  color: var(--text-main);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.quotesSection {
+  margin-top: var(--space-4);
+}
+
+.quotesTitle {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 var(--space-4) 0;
+}
+
+.quotesList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.quoteCard {
+  background-color: var(--bg-secondary);
+  border-radius: 6px;
+  padding: var(--space-4);
+  border-left: 3px solid var(--accent-primary);
+}
+
+.quoteText {
+  font-size: 0.95rem;
+  color: var(--text-main);
+  line-height: 1.6;
+  margin-bottom: var(--space-3);
+  font-style: italic;
+}
+
+.quoteReasoning {
+  font-size: 0.875rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+  margin-bottom: var(--space-2);
+}
+
+.quoteReasoning strong {
+  color: var(--text-main);
+  font-weight: 600;
+}
+
+.quoteMetadata {
+  display: flex;
+  gap: var(--space-4);
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+  margin-top: var(--space-2);
+}
+
+.quoteMetadata span {
+  opacity: 0.7;
+}
+

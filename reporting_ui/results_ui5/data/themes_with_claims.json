@@ -1,0 +1,1223 @@
+{
+  "summary": {
+    "total_questions": 4,
+    "successfully_processed": 4,
+    "total_themes": 13,
+    "total_claims": 30
+  },
+  "questions": [
+    {
+      "question_id": "q1",
+      "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?",
+      "question_description": "Understanding students' interpretation of self-discovery and personal development in a professional context",
+      "question_type": "descriptive",
+      "themes": [
+        {
+          "theme_id": "theme_1",
+          "theme_name": "Structure as a bridge from reflection to action",
+          "theme_description": "Students define a personal compass as clarity they can act on. When transition pressure and choice overload rise, they value structured, scaffolded formats that translate diffuse self-knowledge into concrete, time-bound steps. Sequenced coaching, small groups, and step plans reduce cognitive load and make direction feel doable.",
+          "design_implications": "Offer readiness-based tracks (orientation before tactics when needed); deliver sequenced, small-group coached sprints with follow-ups; provide step-plan templates (10-minute/day/week actions), checklists, and progress reviews; time offerings to transition moments; include opt-in unstructured/rest tracks for those not ready for tactics; provide advanced/specialized tracks for students with prior exposure.",
+          "claims": [
+            {
+              "claim_id": "claim_1",
+              "claim": "In final-year or transition-to-work contexts, participants tend to demand clear next steps, structured workshops, and targeted skill-building because the imminence of the role change heightens uncertainty and reveals concrete gaps (imminence trigger plus cognitive-load→structure-seeking), except when they already have substantial industry exposure or secured roles that reduce uncertainty, or when they postpone tactics to seek orientation first.",
+              "boundary": "This claim weakens when students have prior internships/mentors or secured employment, which lowers anxiety and shifts interest to advanced/specific opportunities; it also fails when students feel too overwhelmed to engage tactically and first seek high-level orientation, or when they prefer unstructured exploration/rest over structure.",
+              "grounded_in_participants": 12,
+              "supporting_patterns": [
+                "conditional.pattern_1 (transition anxiety)",
+                "driver.driver_2 (imminence trigger)",
+                "driver.driver_4 (cognitive-load→structure-seeking)",
+                "conditional.pattern_3 (structured small-group coaching preference)",
+                "conditional.pattern_6 (portfolio/practical-skills linkage)"
+              ],
+              "reasoning": "Participants preparing to move from study to work co-report anxiety/excitement and requests for concrete plans. The imminence of transition (driver_2) and overload (driver_4) explain why structure and clarity are sought (conditional.pattern_1, .pattern_3). Portfolio tasks further expose skill gaps that motivate targeted skill-building (conditional.pattern_6). Reduced uncertainty (prior exposure/secured roles) or a need for orientation first moderates the effect.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c95",
+                  "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+                  "utterance_idx": 19,
+                  "quote_text": "Ja, wat ik zei dus... Ik zou echt die workshop van een van de Synergy Weeks van vorig jaar erin doen. De workshop die je helpt met nadenken over... ja, functies, banen waar men straks heen kan. En of die wel bij jou passen of niet. En aan het einde van het workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap te zetten? Dus die raad ik heel erg aan. En er was vorig jaar een presentatie die ging over... hoe vind je een stageplek? En ik vond het maar weinig aan over... hoe vind je een afstudeerproject? En ik dacht, heel veel studenten daar ook wel hulp bij kunnen gebruiken. En wat meer handvatten, wanneer ze moeten beginnen... hoe ze het best kunnen aanpakken, hoe ze erachter... kunnen komen, welk onderwerp ze het best kunnen tackelen... en wat mensen doen om te gaan. Dus dat is ook een van de dingen die ik heb gehoord. En er waren niet superveel mensen bij die presentatie, maar... ik denk dat dat wel heel belangrijk is. Ja. Ja, maar ik zou het niet twee zeggen.",
+                  "reasoning": "Most explicit demonstration: in a final-year context the participant asks for a structured workshop that ends with concrete, time-bounded next steps (10-minute / day / week actions). This directly shows imminence-driven structure-seeking and demand for actionable skill-building; removing this quote would significantly weaken evidence for the core pattern.",
+                  "utterance_text": "Ja, wat ik zei dus... Ik zou echt die workshop van een van de Synergy Weeks van vorig jaar erin doen. De workshop die je helpt met nadenken over... ja, functies, banen waar men straks heen kan. En of die wel bij jou passen of niet. En aan het einde van de workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap te zetten? Dus die raad ik heel erg aan. En er was vorig jaar een presentatie die ging over... hoe vind je een stageplek? En ik vond het maar weinig aan over... hoe vind je een afstudeerproject? En ik dacht, heel veel studenten daar ook wel hulp bij kunnen gebruiken. En wat meer handvatten, wanneer ze moeten beginnen... hoe ze het best kunnen aanpakken, hoe ze erachter... kunnen komen, welk onderwerp ze het best kunnen tackelen... en wat mensen doen om te gaan. Dus dat is ook een van de dingen die ik heb gehoord. En er waren niet superveel mensen bij die presentatie, maar... ik denk dat dat wel heel belangrijk is. Ja. Ja, maar ik zou het niet twee zeggen.",
+                  "utterance_timestamp": 899.0,
+                  "code_name": "Seeking clarity on career fit",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c95",
+                  "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg",
+                  "utterance_idx": 38,
+                  "quote_text": "Ok\u0000e9, wat zijn de vervolgstappen die ik nu kan nemen? Dus ik heb dit allemaal gezegd, kan je mij vertellen waar ik naar verder zou kunnen kijken als je dit zo hebt gehoord? Wat zijn de vervolgstappen voor mij?",
+                  "reasoning": "Reinforcing evidence from a different participant: explicitly requests clear next steps to act on their current situation, replicating the pattern of seeking structured, actionable guidance in transition-ready students and strengthening generalizability.",
+                  "utterance_text": "Oké, wat zijn de vervolgstappen die ik nu kan nemen? Dus ik heb dit allemaal gezegd, kan je mij vertellen waar ik naar verder zou kunnen kijken als je dit zo hebt gehoord? Wat zijn de vervolgstappen voor mij?",
+                  "utterance_timestamp": 1106.0,
+                  "code_name": "Seeking clear next steps for professional growth",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c154",
+                  "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x",
+                  "utterance_idx": 11,
+                  "quote_text": "Ik heb al best wel een portfolio kunnen opbouwen tijdens mijn projecten op de universiteit. Ik ga nu voor mijn laatste scriptie met een bedrijf samenwerken. Dus dat heb ik al wel gedaan, die gesprekken gehad.",
+                  "reasoning": "Boundary/negative case: this participant already has substantive industry exposure (portfolio and a thesis collaboration with a company), which reduces the immediate uncertainty and the pressure for basic structured workshops or step-by-step guidance—demonstrating when the claim weakens.",
+                  "utterance_text": "Ik heb al best wel een portfolio kunnen opbouwen tijdens mijn projecten op de universiteit. Ik ga nu voor mijn laatste scriptie met een bedrijf samenwerken. Dus dat heb ik al wel gedaan, die gesprekken gehad.",
+                  "utterance_timestamp": 336.0,
+                  "code_name": "Building a professional portfolio",
+                  "code_type": "Experience"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_3",
+              "claim": "In personal-compass workshops, participants tend to prefer structured, hands-on small-group coaching with follow-up because structure converts vague reflection into practical experiments and deliverables while reducing choice overload, except when they want open-ended exploration/rest or rely on self-directed trial-and-error.",
+              "boundary": "Preference for structure weakens among participants who prioritize free exploration, rest, or unstructured creative play, or who already have strong self-directed routines where rigid structure feels unnecessary.",
+              "grounded_in_participants": 9,
+              "supporting_patterns": [
+                "conditional.pattern_3 (structured small-group coaching preference)",
+                "driver.driver_4 (cognitive-load→structure-seeking)",
+                "tension.tension_3 (personalized vs scalable formats)"
+              ],
+              "reasoning": "Students link actionable outcomes with structured formats that include scaffolds and follow-up (conditional.pattern_3), and they cite overwhelm as a trigger for seeking structure (driver_4). The format tension shows desire for depth alongside scalability constraints, with boundaries where structure is not desired.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c42",
+                  "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger",
+                  "utterance_idx": 16,
+                  "quote_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "reasoning": "Most explicit articulation that participants prefer a hands-on workshop with an instructor to ask questions, concrete in-workshop assignments and follow-up homework — directly supports the claim that structured, coached sessions convert reflection into practical experiments and deliverables.",
+                  "utterance_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "utterance_timestamp": 457.0,
+                  "code_name": "Desiring hands-on workshops with support",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 15,
+                  "quote_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "reasoning": "Reinforces preference for small-group or one-on-one coaching with personal feedback and repeated follow-up sessions rather than one-off events, showing the same structured+follow-up pattern from another participant.",
+                  "utterance_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "utterance_timestamp": 956.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c14",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 2,
+                  "quote_text": "Omdat ik denk dat het een beetje een proces is van trial and error. Ja, je kan van tevoren wel heel veel nagaan denken over hoe jij als persoon in elkaar zit. Maar als je pas echt dingen gaat doen, dan weet je zeker of dat iets is voor jou of niet en welke richting je bijvoorbeeld ook op wil. Want dat is ook iets wat ik bijvoorbeeld zie onder persoonlijke ontwikkeling, is dat je een duidelijker zicht krijgt in wat je bijvoorbeeld wil doen in de toekomst of dat soort dingen.",
+                  "reasoning": "Explicitly states a preference for learning through trial-and-error and trying things out independently rather than guided structure, illustrating the boundary case where preference for rigid structure weakens.",
+                  "utterance_text": "Omdat ik denk dat het een beetje een proces is van trial and error. Ja, je kan van tevoren wel heel veel nagaan denken over hoe jij als persoon in elkaar zit. Maar als je pas echt dingen gaat doen, dan weet je zeker of dat iets is voor jou of niet en welke richting je bijvoorbeeld ook op wil. Want dat is ook iets wat ik bijvoorbeeld zie onder persoonlijke ontwikkeling, is dat je een duidelijker zicht krijgt in wat je bijvoorbeeld wil doen in de toekomst of dat soort dingen. Dat zou wel iets zijn wat mij zou helpen in het ontdekken als mij als persoon, als ik weet wat het einddoel is waar ik naartoe zou willen gaan.",
+                  "utterance_timestamp": 139.0,
+                  "code_name": "Desiring to learn through practical experiences",
+                  "code_type": "Motivation"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_8",
+              "claim": "Across self-discovery efforts, participants tend to reach actionable direction when hands-on experimentation is paired with translation supports (alumni stories, step plans) because the combination reveals capabilities and shows how to map them to real roles, except when either component is missing, resources are misaligned with the discipline, or risk constraints prevent pursuing identified paths.",
+              "boundary": "The integration breaks when students only experiment without translation (know likes but not careers), only attend workshops without trials (know options but not fit), lack access to meaningful trials/instruction, encounter discipline-mismatched career resources, or face personal risk/constraint barriers.",
+              "grounded_in_participants": 12,
+              "supporting_patterns": [
+                "conditional.pattern_3 (conditional integration)",
+                "conditional.pattern_2 (reinforcing career-orientation motivations)",
+                "driver.driver_3 (structured-reflection→gap recognition)",
+                "driver.driver_9 (transferability demand)",
+                "conditional.pattern_1 (experience-driven self-knowledge)"
+              ],
+              "reasoning": "Participants describe learning fit via experimentation and needing supports to translate insights into steps. The integration pattern specifies the synergy of trials plus translation. Drivers and reinforcing motivations explain why the combo produces direction, with clear failure modes when elements are absent or misaligned.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c23",
+                  "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+                  "utterance_idx": 3,
+                  "quote_text": "Na cursus zou ik niet zeggen. Ik zou het nou niet echt een cursus noemen of een boek lezen over hoe je het beste een baan kiest. Het zal vast bestaan. Maar ik denk dat ik wel al een keer eerder op een oude Synergy Week bij een onderdeel ben geweest. Het was een soort van workshop met waar wil je heen? Wat is momenteel je ultieme doel? Als in waar zie je jezelf al werken? Dat was een hele goede cursus. Vooral omdat ze ook de tijd namen om de stappen doorheen te gaan. Ok\u0000e9, maar waar heb je dus interesse in? Maar ook in wat voor een werkomgeving zie je jezelf straks werken? Een kantoorbaan, vier dagen per week, fysiek, praktisch, theoretisch. En dan heb ik het gevoel dat ik er niet meer in kan. En waar ben je goed in en waar wil je beter in worden? Zo in hele kleine stapjes op te delen kreeg je aan het einde een heel goed beeld van waar je eigenlijk heen wil. Omdat je gewoon het gesprek met jezelf aangaat over baanmogelijkheden. En ja, voor de rest, het eindigt met een stappenplan maken. Dus ik guess dat ik wel eens een keer eerder zoiets heb gehad, inderdaad.",
+                  "reasoning": "Explicitly describes a hands-on workshop that guided participants through small, practical steps and ended with a concrete steps-plan — directly showing that experiential sessions plus translation (a step plan) produce actionable direction; removing this quote would greatly weaken evidence for the claim's core mechanism.",
+                  "utterance_text": "Na cursus zou ik niet zeggen. Ik zou het nou niet echt een cursus noemen of een boek lezen over hoe je het beste een baan kiest. Het zal vast bestaan. Maar ik denk dat ik wel al een keer eerder op een oude Synergy Week bij een onderdeel ben geweest. Het was een soort van workshop met waar wil je heen? Wat is momenteel je ultieme doel? Als in waar zie je jezelf al werken? Dat was een hele goede cursus. Vooral omdat ze ook de tijd namen om de stappen doorheen te gaan. Oké, maar waar heb je dus interesse in? Maar ook in wat voor een werkomgeving zie je jezelf straks werken? Een kantoorbaan, vier dagen per week, fysiek, praktisch, theoretisch. En dan heb ik het gevoel dat ik er niet meer in kan. En waar ben je goed in en waar wil je beter in worden? Zo in hele kleine stapjes op te delen kreeg je aan het einde een heel goed beeld van waar je eigenlijk heen wil. Omdat je gewoon het gesprek met jezelf aangaat over baanmogelijkheden. En ja, voor de rest, het eindigt met een stappenplan maken. Dus ik guess dat ik wel eens een keer eerder zoiets heb gehad, inderdaad.",
+                  "utterance_timestamp": 159.0,
+                  "code_name": "Engaging in self-reflection through courses",
+                  "code_type": "Experience"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c4",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 4,
+                  "quote_text": "Ik zou er heel erg willen uithalen dat ik geholpen word. Want onder kompas zie ik een beetje de richting die je op wilt als persoon in de toekomst. En ik denk dat dat heel nuttig kan zijn voor industrieel ontwerpensstudenten in de Synergy Week, omdat er toch wel veel IEO-studenten zijn die niet zo goed weten welke richting ze op kunnen met deze studie. Dus ik denk dat workshops of bijvoorbeeld lectures van oud-SPD'ers of oud-masterstudenten die dus nu een bepaalde baan hebben gekregen en die een workshop geven of een lecture, et cetera, dat dat heel veel waarde kan geven in jouw kompas als persoon.",
+                  "reasoning": "Shows the same pattern from a different participant: translation supports (alumni lectures/workshops) are seen as valuable for mapping personal compass to concrete career directions, reinforcing that translation aids turn exploration into actionable direction.",
+                  "utterance_text": "Ik zou er heel erg willen uithalen dat ik geholpen word. Want onder kompas zie ik een beetje de richting die je op wilt als persoon in de toekomst. En ik denk dat dat heel nuttig kan zijn voor industrieel ontwerpensstudenten in de Synergy Week, omdat er toch wel veel IEO-studenten zijn die niet zo goed weten welke richting ze op kunnen met deze studie. Dus ik denk dat workshops of bijvoorbeeld lectures van oud-SPD'ers of oud-masterstudenten die dus nu een bepaalde baan hebben gekregen en die een workshop geven of een lecture, et cetera, dat dat heel veel waarde kan geven in jouw kompas als persoon.",
+                  "utterance_timestamp": 299.0,
+                  "code_name": "Desiring insights from others' experiences",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c14",
+                  "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+                  "utterance_idx": 7,
+                  "quote_text": "I guess... I guess I still don't know what these value sets mean in terms of opportunities and the fit I have for them, you know, with them. And so I guess I would really like to know what would be the natural fit and to see whether the things that I like to pursue are in line with what my value sets and my compas are. But next to that, I also think, well, could you repeat this question one more time because I want to answer it.",
+                  "reasoning": "Demonstrates the boundary: the participant understands preferences/values but cannot map them to opportunities — showing that without translation supports (mapping, alumni stories, step plans) experimentation or self-knowledge alone does not yield actionable career direction.",
+                  "utterance_text": "I guess... I guess I still don't know what these value sets mean in terms of opportunities and the fit I have for them, you know, with them. And so I guess I would really like to know what would be the natural fit and to see whether the things that I like to pursue are in line with what my value sets and my compas are. But next to that, I also think, well, could you repeat this question one more time because I want to answer it.",
+                  "utterance_timestamp": 226.0,
+                  "code_name": "Seeking clarity on value sets and opportunities",
+                  "code_type": "Motivation"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "theme_id": "theme_2",
+          "theme_name": "Social calibration for values and career fit",
+          "theme_description": "Students learn who they are and where they fit by testing their views against relatable others. Conversations with peers, alumni, and mentors surface blind spots, operationalize values, and make options plausible through role models and referrals. Curation and relevance determine whether dialogue clarifies or confuses.",
+          "design_implications": "Curate mentor and alumni pools matched by discipline and value themes; run facilitated peer circles with structured feedback prompts to reveal blind spots; capture and index relatable career narratives; host decision and ethics clinics that translate values into concrete pathways; manage advice overload with synthesis tools and guided follow-ups; provide self-guided alternatives for students who prefer solitary reflection.",
+          "claims": [
+            {
+              "claim_id": "claim_2",
+              "claim": "In peer and professional conversations, participants tend to clarify values and career fit and actively seek feedback because interpersonal exchanges surface blind spots and provide vicarious, relatable examples (perspective-contrast), except when conversations are non-relatable, conflicting, or participants prefer solitary/spiritual reflection.",
+              "boundary": "The mechanism falters when interactions are one-way or generic, when professional backgrounds are distant from students’ fields, when multiple conflicting inputs increase ambiguity, or when students eschew dialogue for solitary reflection.",
+              "grounded_in_participants": 11,
+              "supporting_patterns": [
+                "conditional.pattern_2 (conversations-and-feedback learning driver)",
+                "driver.driver_7 (perspective-contrast)",
+                "driver.driver_8 (vicarious exposure)",
+                "conditional.pattern_7 (community support reduces overwhelm)"
+              ],
+              "reasoning": "Co-occurring reports of valuing feedback, learning from peers/professionals, and gaining clarity indicate conversations function as a mechanism for self-discovery (conditional.pattern_2). Drivers 7 and 8 explain the ‘why’: perspective contrast and vicarious narratives. Boundary descriptions note overload or poor fit can nullify the benefits.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c4",
+                  "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg",
+                  "utterance_idx": 25,
+                  "quote_text": "Nou, dat zorgt voor, die kunnen de dingen waar je niet over hebt nagedacht, dus alle blinde vlekken een beetje aanwijzen, dus als je niet hebt nagedacht over, wat ik veel, als ik alleen maar op de perfecte plek wil werken, kan dat wel, verdien ik dan wel genoeg geld, misschien werkt dat wel helemaal niet, misschien moet ik iets voorzichtiger zijn met die ambitie, of misschien moet ik juist nog ambitieuzer zijn, en nog kritischer op waar ik ga werken. We hebben gewoon andere meningen en hoe andere mensen daarin staan en andere visies wil ik graag horen. Dat zou ik in de vorm vinden.",
+                  "reasoning": "Most explicit demonstration: directly states that conversations surface 'blind spots' and other perspectives which change how they view ambition and fit — showing interpersonal exchanges clarify values/career fit and prompt feedback-driven reassessment. Removing this would significantly weaken evidence for the mechanism (surfacing blind spots through dialogue).",
+                  "utterance_text": "Nou, dat zorgt voor, die kunnen de dingen waar je niet over hebt nagedacht, dus alle blinde vlekken een beetje aanwijzen, dus als je niet hebt nagedacht over, wat ik veel, als ik alleen maar op de perfecte plek wil werken, kan dat wel, verdien ik dan wel genoeg geld, misschien werkt dat wel helemaal niet, misschien moet ik iets voorzichtiger zijn met die ambitie, of misschien moet ik juist nog ambitieuzer zijn, en nog kritischer op waar ik ga werken. We hebben gewoon andere meningen en hoe andere mensen daarin staan en andere visies wil ik graag horen. Dat zou ik in de vorm vinden.",
+                  "utterance_timestamp": 768.0,
+                  "code_name": "Identifying blind spots in career planning",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c4",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 5,
+                  "quote_text": "Ik hoop heel erg dat ik mezelf zou kunnen herkennen in de verhalen die zij vertellen, omdat ze toch hetzelfde pad hebben belopen als ik door bijvoorbeeld dezelfde studie afgerond te hebben en dan op die manier hun verhaal vertellen over waar zij dan terecht zijn gekomen in het bedrijfsleven of welke baan zij hebben aangenomen. Dat je jezelf herkent en daarmee kan vergelijken en daarin misschien een stukje wijsheid van hun kan meenemen en kan snappen welke mogelijkheden er voor jou zijn na het afronden van deze studie bijvoorbeeld.",
+                  "reasoning": "Reinforcing evidence from a different participant: expresses wanting vicarious, relatable examples (alumni stories) to recognize oneself and translate others' experiences into understanding career possibilities — supports the claim that interpersonal, relatable examples help clarify fit and values.",
+                  "utterance_text": "Ik hoop heel erg dat ik mezelf zou kunnen herkennen in de verhalen die zij vertellen, omdat ze toch hetzelfde pad hebben belopen als ik door bijvoorbeeld dezelfde studie afgerond te hebben en dan op die manier hun verhaal vertellen over waar zij dan terecht zijn gekomen in het bedrijfsleven of welke baan zij hebben aangenomen. Dat je jezelf herkent en daarmee kan vergelijken en daarin misschien een stukje wijsheid van hun kan meenemen en kan snappen welke mogelijkheden er voor jou zijn na het afronden van deze studie bijvoorbeeld.",
+                  "utterance_timestamp": 368.0,
+                  "code_name": "Desiring insights from others' experiences",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c56",
+                  "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+                  "utterance_idx": 14,
+                  "quote_text": "Ik heb wel eens gewerkt met portfolio, maar dat was voor een vak voor I.O. Ik ben wel eens op bedrijfevenementen geweest en ook netwerkevenementen. Alleen sommige van die is wel weer een tijdje geleden en dan had je misschien een ander beeld van wat je straks gaat doen of een andere visie. En andere waren bijvoorbeeld evenementen waarbij juist bedrijven zichzelf presenteren en misschien vind je dan het eerst op zich niet iets wat je aandacht trekt of je interesse opwekt. En stage niet gedaan, dus dat in ieder geval niet. Ja, je praat natuurlijk met mensen over dingen, vooral ik heb wat vrienden die al werken, dus je hoort ook hun ervaringen alleen maar op. Maar ik denk dat het een hele mooie manier is om te gaan kijken naar de mensen die al werken en hoe ze hun ervaring hebben gehad. Alleen toevallig zijn het wel allemaal mensen die vanuit andere achtergrond technisch achtergrond komen. Dus op zich weinig verhalen specifiek over bijvoorbeeld plekken, functies of bedrijven waarvan ik weet van oh dit zou ook interessant voor mij kunnen zijn. Maar ja, dus er is wel er is wel verkend op dat gebied.",
+                  "reasoning": "Contrasting/boundary case: describes interactions that are one-way or non-relatable (company presentations; friends/professionals from different technical backgrounds), limiting usefulness for recognizing fit — demonstrates when the mechanism (clarifying through interpersonal, relatable examples) falters.",
+                  "utterance_text": "Ik heb wel eens gewerkt met portfolio, maar dat was voor een vak voor I.O. Ik ben wel eens op bedrijfevenementen geweest en ook netwerkevenementen. Alleen sommige van die is wel weer een tijdje geleden en dan had je misschien een ander beeld van wat je straks gaat doen of een andere visie. En andere waren bijvoorbeeld evenementen waarbij juist bedrijven zichzelf presenteren en misschien vind je dan het eerst op zich niet iets wat je aandacht trekt of je interesse opwekt. En stage niet gedaan, dus dat in ieder geval niet. Ja, je praat natuurlijk met mensen over dingen, vooral ik heb wat vrienden die al werken, dus je hoort ook hun ervaringen alleen maar op. Maar ik denk dat het een hele mooie manier is om te gaan kijken naar de mensen die al werken en hoe ze hun ervaring hebben gehad. Alleen toevallig zijn het wel allemaal mensen die vanuit andere achtergrond technisch achtergrond komen. Dus op zich weinig verhalen specifiek over bijvoorbeeld plekken, functies of bedrijven waarvan ik weet van oh dit zou ook interessant voor mij kunnen zijn. Maar ja, dus er is wel er is wel verkend op dat gebied.",
+                  "utterance_timestamp": 574.0,
+                  "code_name": "Building a professional portfolio",
+                  "code_type": "Experience"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_5",
+              "claim": "When weighing moral/prosocial aims against professional ambition, participants tend to seek critical reflection and mentor critique to translate values into concrete career choices because external perspectives operationalize ethics into actionable pathways, except when market-driven goals dominate and ethical alignment is deprioritized.",
+              "boundary": "Students emphasizing autonomy/market incentives are less likely to pursue critical ethical reflection and may prioritize tactics over values work; the dynamic also weakens if reflective prompts are perfunctory or not coupled with expert guidance.",
+              "grounded_in_participants": 8,
+              "supporting_patterns": [
+                "conditional.pattern_5 (values-into-career alignment via critical reflection)",
+                "tension.tension_4 (moral vs professional ambition)",
+                "driver.driver_3 (structured-reflection→gap recognition)"
+              ],
+              "reasoning": "Reports of balancing moral and professional aims co-occur with requests for critique/mentoring (conditional.pattern_5). Structured reflection surfaces misalignments (driver_3), explaining demand for guidance. The moral–market tension (tension_4) clarifies why some participants deprioritize this route.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c199",
+                  "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+                  "utterance_idx": 11,
+                  "quote_text": "I think I'm quite clear on regarding my value set. And when I'm giving a value, I quite quickly can tell whether it fits me or whether it doesn't align with me. So I guess it's more like what does it imply? That is what I'm interested in. And also, by the way, where these, you know, who else has these and what has that given them? What has that brought them? I'm really curious whether there's something that I can, you know, that is basically either competitive advantage or that is something like a wind in the back that I should leverage. And so it's not just about what you're doing. It's about what you're doing and what you're doing. I'm really curious what's hidden in me.",
+                  "reasoning": "Explicitly links personal values to career implications and asks about others' experiences (external perspectives) and competitive advantages—showing a direct desire to translate ethics/values into concrete career pathways via external examples/mentorship.",
+                  "utterance_text": "I think I'm quite clear on regarding my value set. And when I'm giving a value, I quite quickly can tell whether it fits me or whether it doesn't align with me. So I guess it's more like what does it imply? That is what I'm interested in. And also, by the way, where these, you know, who else has these and what has that given them? What has that brought them? I'm really curious whether there's something that I can, you know, that is basically either competitive advantage or that is something like a wind in the back that I should leverage. And so it's not just about what you're doing. It's about what you're doing and what you're doing. I'm really curious what's hidden in me.",
+                  "utterance_timestamp": 332.0,
+                  "code_name": "Identifying personal values and preferences",
+                  "code_type": "Experience"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c199",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 4,
+                  "quote_text": "Ik zou er heel erg willen uithalen dat ik geholpen word. Want onder kompas zie ik een beetje de richting die je op wilt als persoon in de toekomst. En ik denk dat dat heel nuttig kan zijn voor industrieel ontwerpensstudenten in de Synergy Week, omdat er toch wel veel IEO-studenten zijn die niet zo goed weten welke richting ze op kunnen met deze studie. Dus ik denk dat workshops of bijvoorbeeld lectures van oud-SPD'ers of oud-masterstudenten die dus nu een bepaalde baan hebben gekregen en die een workshop geven of een lecture, et cetera, dat dat heel veel waarde kan geven in jouw kompas als persoon.",
+                  "reasoning": "Demonstrates the same pattern from another participant: wanting help to shape a 'kompas' and explicitly recommending workshops/lectures from alumni to understand career directions—shows recurrence of seeking external/mentor input to operationalize values into career choices.",
+                  "utterance_text": "Ik zou er heel erg willen uithalen dat ik geholpen word. Want onder kompas zie ik een beetje de richting die je op wilt als persoon in de toekomst. En ik denk dat dat heel nuttig kan zijn voor industrieel ontwerpensstudenten in de Synergy Week, omdat er toch wel veel IEO-studenten zijn die niet zo goed weten welke richting ze op kunnen met deze studie. Dus ik denk dat workshops of bijvoorbeeld lectures van oud-SPD'ers of oud-masterstudenten die dus nu een bepaalde baan hebben gekregen en die een workshop geven of een lecture, et cetera, dat dat heel veel waarde kan geven in jouw kompas als persoon.",
+                  "utterance_timestamp": 299.0,
+                  "code_name": "Desiring insights from others' experiences",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c46",
+                  "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg",
+                  "utterance_idx": 2,
+                  "quote_text": "Bedenken... Eh, waarom is het het eerste waar ik aan denk? Eh, ik vind ethiek gewoon belangrijk en ik zie om me heen dat mensen soms weinig nadenken over ethiek. En wat juist is en wat niet juist is. En dat er soms heel erg wordt ontworpen vanuit een professionele ambitie in plaats van vanuit wat er goed is voor de wereld.",
+                  "reasoning": "Shows the boundary/negative case: participant observes that professional ambition often drives design decisions instead of ethics—evidence of situations where market/professional goals dominate and ethical alignment is deprioritized, undermining the claim's pattern.",
+                  "utterance_text": "Bedenken... Eh, waarom is het het eerste waar ik aan denk? Eh, ik vind ethiek gewoon belangrijk en ik zie om me heen dat mensen soms weinig nadenken over ethiek. En wat juist is en wat niet juist is. En dat er soms heel erg wordt ontworpen vanuit een professionele ambitie in plaats van vanuit wat er goed is voor de wereld.",
+                  "utterance_timestamp": 67.0,
+                  "code_name": "Identifying personal values and preferences",
+                  "code_type": "Experience"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_7",
+              "claim": "When accessing community resources (peers, professors, industry contacts), participants tend to shift from uncertainty to concrete actions because social networks provide role models and referrals that make options plausible, except when networks are homogenous, produce option overload, or lack relevance to the student’s field.",
+              "boundary": "This effect fails when conversations generate conflicting signals that heighten ambiguity, when networks do not map to students’ disciplines, or when interactions are superficial with no follow-up opportunities.",
+              "grounded_in_participants": 10,
+              "supporting_patterns": [
+                "conditional.pattern_7 (community support reduces overwhelm)",
+                "driver.driver_7 (perspective-contrast)",
+                "driver.driver_8 (vicarious exposure)"
+              ],
+              "reasoning": "Participants credit communities with reducing uncertainty and catalyzing steps (conditional.pattern_7). Mechanistically, contrasting perspectives and relatable narratives translate options into feasible next steps (drivers 7 and 8). Overload and irrelevance are noted boundaries.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c39",
+                  "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+                  "utterance_idx": 19,
+                  "quote_text": "Ja, wat ik zei dus... Ik zou echt die workshop van een van de Synergy Weeks van vorig jaar erin doen. De workshop die je helpt met nadenken over... ja, functies, banen waar men straks heen kan. En of die wel bij jou passen of niet. En aan het einde van de workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap er te zetten? Dus die raad ik heel erg aan. En er was vorig jaar een presentatie die ging over... hoe vind je een stageplek? En ik vond het maar weinig aan over... hoe vind je een afstudeerproject? En ik dacht, heel veel studenten daar ook wel hulp bij kunnen gebruiken. En wat meer handvatten, wanneer ze moeten beginnen... hoe ze het best kunnen aanpakken, hoe ze erachter... kunnen komen, welk onderwerp ze het best kunnen tackelen... en wat mensen doen om te gaan. Dus dat is ook een van de dingen die ik heb gehoord. En er waren niet superveel mensen bij die presentatie, maar... ik denk dat dat wel heel belangrijk is. Ja. Ja, maar ik zou het niet twee zeggen.",
+                  "reasoning": "Explicitly shows a community resource (workshop) turning career uncertainty into concrete, time-bound actions (10-minute/day/week steps) — a clear example of networks producing plausible options and actionable steps; removing this quote would substantially weaken evidence for social interactions producing concrete actions.",
+                  "utterance_text": "Ja, wat ik zei dus... Ik zou echt die workshop van een van de Synergy Weeks van vorig jaar erin doen. De workshop die je helpt met nadenken over... ja, functies, banen waar men straks heen kan. En of die wel bij jou passen of niet. En aan het einde van de workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap te zetten? Dus die raad ik heel erg aan. En er was vorig jaar een presentatie die ging over... hoe vind je een stageplek? En ik vond het maar weinig aan over... hoe vind je een afstudeerproject? En ik dacht, heel veel studenten daar ook wel hulp bij kunnen gebruiken. En wat meer handvatten, wanneer ze moeten beginnen... hoe ze het best kunnen aanpakken, hoe ze erachter... kunnen komen, welk onderwerp ze het best kunnen tackelen... en wat mensen doen om te gaan. Dus dat is ook een van de dingen die ik heb gehoord. En er waren niet superveel mensen bij die presentatie, maar... ik denk dat dat wel heel belangrijk is. Ja. Ja, maar ik zou het niet twee zeggen.",
+                  "utterance_timestamp": 899.0,
+                  "code_name": "Seeking clarity on career fit",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c71",
+                  "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg",
+                  "utterance_idx": 24,
+                  "quote_text": "Ik zou het wel leuk vinden met inspirerende mensen, dus gewoon gave docenten, om in gesprek te gaan over een baan en hoe je nou je persoonlijke... Jezelf als persoon en ontwerper kan uiten in een baan. En hoe je nou eerst een beetje een mindere baan kiest om gewoon ervaring op te doen of moet je echt meteen op de juiste plek zitten. Een beetje, misschien carri\u0000e8readvies van een blurper, van mensen die, nou ja, inspirerende docenten of \u0000fcberhaupt professionals. Voor de rest gewoon praten met andere studenten is altijd een goeie. Dus ik vind een discussieformat altijd leuk of gewoon een gespreksformat.",
+                  "reasoning": "Another participant explicitly seeks conversations with inspiring professors and professionals to understand concrete career choices (e.g., taking a lesser job for experience) — demonstrates the same pattern (role models/referral conversations making options plausible) from a different person, strengthening generalizability.",
+                  "utterance_text": "Ik zou het wel leuk vinden met inspirerende mensen, dus gewoon gave docenten, om in gesprek te gaan over een baan en hoe je nou je persoonlijke... Jezelf als persoon en ontwerper kan uiten in een baan. En hoe je nou eerst een beetje een mindere baan kiest om gewoon ervaring op te doen of moet je echt meteen op de juiste plek zitten. Een beetje, misschien carrièreadvies van een blurper, van mensen die, nou ja, inspirerende docenten of überhaupt professionals. Voor de rest gewoon praten met andere studenten is altijd een goeie. Dus ik vind een discussieformat altijd leuk of gewoon een gespreksformat.",
+                  "utterance_timestamp": 693.0,
+                  "code_name": "Desiring career advice from professionals",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c65",
+                  "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+                  "utterance_idx": 14,
+                  "quote_text": "Ik heb wel eens gewerkt met portfolio, maar dat was voor een vak voor I.O. Ik ben wel eens op bedrijfeventen geweest en ook netwerkevenementen. Alleen sommige van die is wel weer een tijdje geleden en dan had je misschien een ander beeld van wat je straks gaat doen of een andere visie. En andere waren bijvoorbeeld evenementen waarbij juist bedrijven zichzelf presenteren en misschien vind je dan het eerst op zich niet iets wat je aandacht trekt of je interesse opwekt. En stage niet gedaan, dus dat in ieder geval niet. Ja, je praat natuurlijk met mensen over dingen, vooral ik heb wat vrienden die al werken, dus je hoort ook hun ervaringen alleen maar op. Maar ik denk dat het een hele mooie manier is om te gaan kijken naar de mensen die al werken en hoe ze hun ervaring hebben gehad. Alleen toevallig zijn het wel allemaal mensen die vanuit andere achtergrond technisch achtergrond komen. Dus op zich weinig verhalen specifiek over bijvoorbeeld plekken, functies of bedrijven waarvan ik weet van oh dit zou ook interessant voor mij kunnen zijn. Maar ja, dus er is wel er is wel verkend op dat gebied.",
+                  "reasoning": "Shows the boundary condition: the participant's network is homogeneous (technical backgrounds) and thus lacks relevant, discipline-mapped stories — illustrating when social networks fail to produce plausible options and concrete actions; removing this would weaken evidence for the 'except when' condition.",
+                  "utterance_text": "Ik heb wel eens gewerkt met portfolio, maar dat was voor een vak voor I.O. Ik ben wel eens op bedrijfevenementen geweest en ook netwerkevenementen. Alleen sommige van die is wel weer een tijdje geleden en dan had je misschien een ander beeld van wat je straks gaat doen of een andere visie. En andere waren bijvoorbeeld evenementen waarbij juist bedrijven zichzelf presenteren en misschien vind je dan het eerst op zich niet iets wat je aandacht trekt of je interesse opwekt. En stage niet gedaan, dus dat in ieder geval niet. Ja, je praat natuurlijk met mensen over dingen, vooral ik heb wat vrienden die al werken, dus je hoort ook hun ervaringen alleen maar op. Maar ik denk dat het een hele mooie manier is om te gaan kijken naar de mensen die al werken en hoe ze hun ervaring hebben gehad. Alleen toevallig zijn het wel allemaal mensen die vanuit andere achtergrond technisch achtergrond komen. Dus op zich weinig verhalen specifiek over bijvoorbeeld plekken, functies of bedrijven waarvan ik weet van oh dit zou ook interessant voor mij kunnen zijn. Maar ja, dus er is wel er is wel verkend op dat gebied.",
+                  "utterance_timestamp": 574.0,
+                  "code_name": "Building a professional portfolio",
+                  "code_type": "Experience"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "theme_id": "theme_3",
+          "theme_name": "Experiments and artifacts as mirrors for identity and skills",
+          "theme_description": "Students discover strengths, limits, and preferences through low-stakes making and by assembling artifacts like portfolios. Doing and building expose real capabilities and presentation gaps, prompting targeted coaching and confidence work—provided access, instruction, and reflective linkage to roles are in place.",
+          "design_implications": "Provide accessible, taught maker/hobby labs and tool training; integrate reflective prompts that link creative outputs to roles and transferable skills; run portfolio studios with storytelling coaching, mock interviews, and confidence techniques; schedule restorative, low-pressure practice time; lower barriers (equipment access, guided sessions) and ensure quality instruction.",
+          "claims": [
+            {
+              "claim_id": "claim_4",
+              "claim": "In low-stakes creative or hobby-based activities outside the curriculum, participants tend to explore identity and discover strengths because hands-on experimentation reveals real preferences and offers restorative space that supports reflection, except when they prioritize immediate credential-building, activities are inaccessible or poorly taught, or the experience is not linked to reflection.",
+              "boundary": "The effect diminishes when students are focused on near-term job applications/credentials, when tools lack instruction or are inaccessible, or when creative time is treated purely as downtime without reflective linkage to career decisions.",
+              "grounded_in_participants": 10,
+              "supporting_patterns": [
+                "conditional.pattern_4 (creative/hobby-based exploration as identity work)",
+                "conditional.pattern_1 (experience-driven self-knowledge)",
+                "driver.driver_9 (transferability demand)"
+              ],
+              "reasoning": "Participants report learning about strengths/limits via trying new skills (conditional.pattern_1) and valuing creative, low-pressure contexts for self-discovery (conditional.pattern_4). Desire for replicable skills (driver_9) explains sustained engagement. Boundaries reflect time pressure for credentials and access/teaching constraints.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c110",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 3,
+                  "quote_text": "Nou, ik moet zeggen dat ik zelf iets minder van de spirituele activiteiten ben, maar dat ik wel veel vriendinnen heb die daarin geïnteresseerd zijn. Dus soms ga ik wel eens mee naar Pilates. Dat is wel iets wat ik ook een beetje klassificeer onder die hoek. Maar verder ben ik vooral iemand die veel verschillende dingen, zoals ik al zei, wil uitproberen. En een voorbeeld daarvan is dat ik bijvoorbeeld dan opeens een cursus doe om beter te leren omgaan met Adobe-programma's bijvoorbeeld. Dat heb ik gedaan. Dat heeft me heel veel opgeleverd, omdat ik daaruit merkte dat ik het lastig vond om grafisch ontwerp te doen. Terwijl ik dat wel ook heel leuk vind, alleen dat heeft me wel tot de conclusie gebracht dat ik misschien sterker ben in het businessgedeelte van het ontwerpen dan per se in het grafisch ontwerpen. Maar dat kwam dus ook alleen omdat ik het echt ging uitproberen en die cursus ging volgen. Dus het heeft me wel veel conclusies opgeleverd. Maar verder ben ik niet per se heel erg iemand die mindset dingen zou doen.",
+                  "reasoning": "Most explicit example: the speaker describes a hands-on course outside the curriculum (Adobe) that directly revealed a personal strength (better in business-side of design than graphic design) and produced concrete self-knowledge. If removed, the claim that low-stakes experimentation reveals preferences/strengths and supports reflection would be substantially weaker.",
+                  "utterance_text": "Nou, ik moet zeggen dat ik zelf iets minder van de spirituele activiteiten ben, maar dat ik wel veel vriendinnen heb die daarin geïnteresseerd zijn. Dus soms ga ik wel eens mee naar Pilates. Dat is wel iets wat ik ook een beetje klassificeer onder die hoek. Maar verder ben ik vooral iemand die veel verschillende dingen, zoals ik al zei, wil uitproberen. En een voorbeeld daarvan is dat ik bijvoorbeeld dan opeens een cursus doe om beter te leren omgaan met Adobe-programma's bijvoorbeeld. Dat heb ik gedaan. Dat heeft me heel veel opgeleverd, omdat ik daaruit merkte dat ik het lastig vond om grafisch ontwerp te doen. Terwijl ik dat wel ook heel leuk vind, alleen dat heeft me wel tot de conclusie gebracht dat ik misschien sterker ben in het businessgedeelte van het ontwerpen dan per se in het grafisch ontwerpen. Maar dat kwam dus ook alleen omdat ik het echt ging uitproberen en die cursus ging volgen. Dus het heeft me wel veel conclusies opgeleverd. Maar verder ben ik niet per se heel erg iemand die mindset dingen zou doen.",
+                  "utterance_timestamp": 203.0,
+                  "code_name": "Exploring new skills outside the curriculum",
+                  "code_type": "Experience"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c110",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 9,
+                  "quote_text": "So I have been learning how to do pottery and it has taught me a new process. So it's really nice because I get to learn how to work with my hands in a different way that I hadn't tried out so far. And it is fulfilling on a personal level because I am capable of switching off from my regular routine.",
+                  "reasoning": "Reinforces the pattern from a different participant: a low-stakes, creative hobby (pottery) taught a new way of working, revealed preferences for hands-on practice, and provided restorative space for reflection. Its presence strengthens generalizability across participants.",
+                  "utterance_text": "So I have been learning how to do pottery and it has taught me a new process. So it's really nice because I get to learn how to work with my hands in a different way that I hadn't tried out so far. And it is fulfilling on a personal level because I am capable of switching off from my regular routine.",
+                  "utterance_timestamp": 208.0,
+                  "code_name": "Learning through hands-on experiences",
+                  "code_type": "Experience"
+                },
+                "contrasting_quote": {
+                  "code_id": "c190",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 14,
+                  "quote_text": "Ja, wat ik als industrieel ontwerpstudent heel erg heb gemist is het leren omgaan met de machines binnen de PEMD. Dus daarbij bedoel ik dat het een hele mooie manier is om 3D te printen. Dat wordt meer eigenlijk een beetje losgelaten en mensen moeten dat maar zelf uitproberen dan dat we daar echt les in hebben gehad. Daarnaast vind ik het ook leuk om bijvoorbeeld die zaagmachines of de CNC-machines of frezen of naaimachines die dus nu in de PNB staan, om daar echt meer vakken over te hebben en meer te stimuleren rondom prototyping. Daarnaast zou ik het ook leuk vinden om bijvoorbeeld workshops in schilderen te doen of andere artistieke dingen zoals kleien of dat soort dingen.",
+                  "reasoning": "Shows the boundary condition: when tools/technical skills are not properly taught (left for students to 'try themselves'), opportunities for productive exploration and skill-building are limited. This quote evidences when the positive effect of creative/hobby activities diminishes due to lack of instruction or accessibility.",
+                  "utterance_text": "Ja, wat ik als industrieel ontwerpstudent heel erg heb gemist is het leren omgaan met de machines binnen de PEMD. Dus daarbij bedoel ik dat het een hele mooie manier is om 3D te printen. Dat wordt meer eigenlijk een beetje losgelaten en mensen moeten dat maar zelf uitproberen dan dat we daar echt les in hebben gehad. Daarnaast vind ik het ook leuk om bijvoorbeeld die zaagmachines of de CNC-machines of frezen of naaimachines die dus nu in de PNB staan, om daar echt meer vakken over te hebben en meer te stimuleren rondom prototyping. Daarnaast zou ik het ook leuk vinden om bijvoorbeeld workshops in schilderen te doen of andere artistieke dingen zoals kleien of dat soort dingen.",
+                  "utterance_timestamp": 873.0,
+                  "code_name": "Identifying gaps in 3D modeling skills",
+                  "code_type": "Experience"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_6",
+              "claim": "During portfolio-building, participants tend to request presentation coaching, mock interviews, and confidence techniques because creating an artifact exposes storytelling and presentation gaps (artifact-as-feedback), except when portfolio tasks are purely academic or students already feel confident or professionally coached.",
+              "boundary": "The linkage weakens when portfolios are graded academic exercises not intended for employers, when students possess strong prior coaching, or when their presentation skills are already validated through experience.",
+              "grounded_in_participants": 9,
+              "supporting_patterns": [
+                "conditional.pattern_6 (portfolio/practical-skills linkage)",
+                "driver.driver_1 (artifact-as-feedback)"
+              ],
+              "reasoning": "Students report that assembling portfolios reveals weaknesses that motivate targeted skill development (conditional.pattern_6). Driver_1 explains the mechanism: tangible artifacts make gaps visible and prompt practice. Boundaries align with contexts where external presentation stakes are low or skills are already strong.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c186",
+                  "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger",
+                  "utterance_idx": 11,
+                  "quote_text": "Ja, goede vraag. Ik ben begonnen aan een portfolio, maar ik weet eigenlijk niet zo goed hoe ik dat moet aanpakken. En voor de rest, ja, weet ik gewoon niet zo goed wat het verstandigste is om te doen.",
+                  "reasoning": "Most explicit demonstration that creating a portfolio exposed gaps and uncertainty about how to present/approach work; if removed, direct evidence linking artifact-building to seeking guidance would be substantially weaker.",
+                  "utterance_text": "Ja, goede vraag. Ik ben begonnen aan een portfolio, maar ik weet eigenlijk niet zo goed hoe ik dat moet aanpakken. En voor de rest, ja, weet ik gewoon niet zo goed wat het verstandigste is om te doen.",
+                  "utterance_timestamp": 315.0,
+                  "code_name": "Preparing a portfolio",
+                  "code_type": "Experience"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c188",
+                  "conversation_id": "conv_8201k80ds1f6ed0sdsnw2q2t8t87",
+                  "utterance_idx": 19,
+                  "quote_text": "Ik denk dat ik wel beter zou kunnen en willen woorden in presenteren, maar daar werk ik al aan. En zoals ik eerder al aangaf, heb ik soms moeite met het",
+                  "reasoning": "Shows the same pattern (desire to improve presentation skills) from a different participant who is also preparing portfolio-related materials in the same conversation; reinforces recurrence across participants.",
+                  "utterance_text": "Ik denk dat ik wel beter zou kunnen en willen woorden in presenteren, maar daar werk ik al aan. En zoals ik eerder al aangaf, heb ik soms moeite met het",
+                  "utterance_timestamp": 491.0,
+                  "code_name": "Desiring to improve presentation skills",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c95",
+                  "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+                  "utterance_idx": 11,
+                  "quote_text": "Yeah, actually, I feel like this university have a lot of opportunities that I can do because I have already found a lot of opportunity to write a paper or to get some coach on academic writing because I've already prepared for writing two papers and my graduation project. this has already occupied a lot for achieving my goal the only thing that I want to do is not get missed in these different paths like different opportunities I want to have a skills of right time management and also how can I become more stable when doing multi-project and also multi different type of people to cooperate with so like I would say like in different direction as I mentioned I think I mentioned three direction right time management because you know we're talking about the same thing but it's not just about the same thing it's about to cooperate with a lot of people I need to have a very good skill in time management to get everything done and also guarantee with my tutor that they can do it for me and then second of all, I need to know how can I, you know, what did I want to say. I also want to become stable because I want to cooperate with a lot of people. I need a great vision to somehow foster the team dynamic and team passion. I don't want to say no to others, but sometimes I want to add some critical value to the project because everyone wants to do the same stuff. But we need to co-align our value and motivation. So when we agree on others, we still need to keep our stability in this dynamic cooperation environment. And the other thing that I think is really important is that you have to be able to do it yourself. You have to be able to do it with your own hands, and the third should be what did I say? All the skills for multitasking. How should I arrange something properly? Like time management is another stuff. How do we arrange time? But the skill for multitasking, it's like how can we shift from a task to another quickly? And also end it soon to say, oh, when should it be the end of today's session? Because like it should be like every day we practice this. It's not just about what you're doing in your life. It's about what you're doing in your life. It's about what you're doing in your life. It should be like every day we put on a little bit effort then when it becomes longer, you can see the effort. It's not like putting the effort within one day that would like totally not gonna work. Yeah, I think this, like three of these skills would be the most practical and feasible way for me to achieve what I want.",
+                  "reasoning": "Demonstrates the boundary condition: this participant already has academic coaching/opportunities (academic writing coaching, papers, graduation project) and focuses on time management and research tasks rather than seeking presentation coaching; if removed, evidence for the 'except when' condition (prior coaching/academic focus reduces need for presentation help) would be weaker.",
+                  "utterance_text": "Yeah, actually, I feel like this university have a lot of opportunities that I can do because I have already found a lot of opportunity to write a paper or to get some coach on academic writing because I've already prepared for writing two papers and my graduation project. this has already occupied a lot for achieving my goal the only thing that I want to do is not get missed in these different paths like different opportunities I want to have a skills of right time management and also how can I become more stable when doing multi-project and also multi different type of people to cooperate with so like I would say like in different direction as I mentioned I think I mentioned three direction right time management because you know we're talking about the same thing but it's not just about the same thing it's about to cooperate with a lot of people I need to have a very good skill in time management to get everything done and also guarantee with my tutor that they can do it for me and then second of all, I need to know how can I, you know, what did I want to say. I also want to become stable because I want to cooperate with a lot of people. I need a great vision to somehow foster the team dynamic and team passion. I don't want to say no to others, but sometimes I want to add some critical value to the project because everyone wants to do the same stuff. But we need to co-align our value and motivation. So when we agree on others, we still need to keep our stability in this dynamic cooperation environment. And the other thing that I think is really important is that you have to be able to do it yourself. You have to be able to do it with your own hands, and the third should be what did I say? All the skills for multitasking. How should I arrange something properly? Like time management is another stuff. How do we arrange time? But the skill for multitasking, it's like how can we shift from a task to another quickly? And also end it soon to say, oh, when should it be the end of today's session? Because like it should be like every day we practice this. It's not just about what you're doing in your life. It's about what you're doing in your life. It's about what you're doing in your life. It should be like every day we put on a little bit effort then when it becomes longer, you can see the effort. It's not like putting the effort within one day that would like totally not gonna work. Yeah, I think this, like three of these skills would be the most practical and feasible way for me to achieve what I want.",
+                  "utterance_timestamp": 553.0,
+                  "code_name": "Identifying personal development goals",
+                  "code_type": "Experience"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "q2",
+      "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?",
+      "question_description": "Exploring students' mental models of career development and their current progress",
+      "question_type": "descriptive",
+      "themes": [
+        {
+          "theme_id": "theme_1",
+          "theme_name": "Structure to tame the transition",
+          "theme_description": "Students interpret their professional future as a near-term leap that feels exciting yet ambiguous, so they seek stepwise plans and structured, interactive formats that yield concrete outputs to convert uncertainty into action. As graduation nears, many have already built portfolios, taken part-time roles, or mapped next steps; the need for heavy scaffolding weakens when mentors or clear opportunities exist, or when students deliberately choose open-ended exploration.",
+          "design_implications": "Offer adaptive roadmaps and step-by-step planners aligned to program milestones; run workshops that end with concrete 10‑minute/day/week actions and integrate them with capstone timelines; include lightweight exploratory tracks for students who prefer openness; intake whether students already have mentors or secured opportunities to calibrate the level of structure.",
+          "claims": [
+            {
+              "claim_id": "claim_1",
+              "claim": "In the near-graduation context, participants tend to take concrete preparatory actions (e.g., portfolio building, part-time work, seeking stepwise plans) because mixed excitement and anxiety about the transition focuses attention on actionable next steps, except when they already have mentors, recent industry exposure, or confirmed opportunities that reduce uncertainty.",
+              "boundary": "The effect weakens when students have targeted guidance (mentors, industry professionals, prior internships/part-time roles) or when they intentionally choose open-ended transitions (trial-and-error, gap time), reducing both anxiety and the perceived need for structured scaffolding.",
+              "grounded_in_participants": 12,
+              "supporting_patterns": [
+                "pattern_1",
+                "pattern_4",
+                "driver_6",
+                "tension_6"
+              ],
+              "reasoning": "Conditional patterns show emotions around c154/c185 drive concrete preparation; pattern_4 expands this to requests for clear plans. Driver_6 explains the life-stage mechanism converting ambivalence into scaffolding needs. Tension_6 captures the uncertainty-to-roadmap dynamic. Boundary notes align with pattern boundaries (mentors/internships reduce the driver).",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c154",
+                  "conversation_id": "conv_0201k84267hgemh92fpvf9h1rf1x",
+                  "utterance_idx": 11,
+                  "quote_text": "Ik heb al best wel een portfolio kunnen opbouwen tijdens mijn projecten op de universiteit. Ik ga nu voor mijn laatste scriptie met een bedrijf samenwerken. Dus dat heb ik al wel gedaan, die gesprekken gehad.",
+                  "reasoning": "Most explicit demonstration of near-graduation leading to concrete preparatory actions (portfolio building and arranging a thesis with a company). Removing this quote would significantly weaken evidence that students take tangible steps as graduation approaches.",
+                  "utterance_text": "Ik heb al best wel een portfolio kunnen opbouwen tijdens mijn projecten op de universiteit. Ik ga nu voor mijn laatste scriptie met een bedrijf samenwerken. Dus dat heb ik al wel gedaan, die gesprekken gehad.",
+                  "utterance_timestamp": 336.0,
+                  "code_name": "Building a professional portfolio",
+                  "code_type": "Experience"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 20,
+                  "quote_text": "I would want to get coaching, so somebody helping me, first of all, pimp up my projects and explain them in a way that is interesting, where I can make the most out of what I have done. Then I would also want somebody to coach me on which projects are interesting for what kind of job. And I would also want somebody to inspire me with different choices of portfolios and how you can create a meaningful portfolio that makes a difference in your application.",
+                  "reasoning": "Reinforces the pattern with a different participant requesting concrete, actionable support (coaching to improve projects and tailor portfolios) as part of preparing for post-graduation steps; its removal would reduce evidence of recurrence across participants.",
+                  "utterance_text": "I would want to get coaching, so somebody helping me, first of all, pimp up my projects and explain them in a way that is interesting, where I can make the most out of what I have done. Then I would also want somebody to coach me on which projects are interesting for what kind of job. And I would also want somebody to inspire me with different choices of portfolios and how you can create a meaningful portfolio that makes a difference in your application.",
+                  "utterance_timestamp": 583.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c71",
+                  "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+                  "utterance_idx": 16,
+                  "quote_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "reasoning": "Clear boundary case: having a mentor who provides targeted, relevant guidance reduces perceived need for broader preparatory interventions. Removing this quote would weaken evidence for the 'except when' condition.",
+                  "utterance_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "utterance_timestamp": 957.0,
+                  "code_name": "Connecting with professors for guidance",
+                  "code_type": "Motivation"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_7",
+              "claim": "When faced with overwhelming career options, participants tend to prefer structured, interactive formats that produce concrete outputs because structure simplifies decisions and converts reflection into action, except when they value open-ended exploration and free-form dialogue over prescriptive plans.",
+              "boundary": "The structure preference does not appear among students who favor unstructured, philosophical conversations or who already receive mentorship that reduces ambiguity without formal structure.",
+              "grounded_in_participants": 10,
+              "supporting_patterns": [
+                "pattern_6",
+                "driver_8",
+                "tension_1"
+              ],
+              "reasoning": "Conditional pattern_6 (c101→c42/c82/c162/c93) and driver_8 (decision-simplification) explain why structure is attractive under overload. Tension_1 situates the autonomy-versus-structure trade-off. Boundaries reflect preference for open-ended formats and mentor-driven clarity.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c42",
+                  "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger",
+                  "utterance_idx": 16,
+                  "quote_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "reasoning": "Most explicit statement preferring a structured, interactive format that produces concrete assignments and follow-up tasks — directly supports claim that structure simplifies decisions and converts reflection into action. Removing this would significantly weaken the primary evidence for the claim.",
+                  "utterance_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "utterance_timestamp": 457.0,
+                  "code_name": "Desiring hands-on workshops with support",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c95",
+                  "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+                  "utterance_idx": 19,
+                  "quote_text": "Ja, wat ik zei dus... Ik zou echt die workshop van een van de Synergy Weeks van vorig jaar erin doen. De workshop die je helpt met nadenken over... ja, functies, banen waar men straks heen kan. En of die wel bij jou passen of niet. En aan het einde van de workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap te zetten? Dus die raad ik heel erg aan.",
+                  "reasoning": "Different participant reiterates desire for a structured workshop that ends with concrete, time-bound next steps (10-minute/day/week), reinforcing the pattern across participants. Removing this would reduce cross-participant generalizability.",
+                  "utterance_text": "Ja, wat ik zei dus... Ik zou echt die workshop van een van de Synergy Weeks van vorig jaar erin doen. De workshop die je helpt met nadenken over... ja, functies, banen waar men straks heen kan. En of die wel bij jou passen of niet. En aan het einde van de workshop wordt er een concreet stapblad gemaakt van... wat zou je nu in 10 minuten kunnen doen om die stap erheen te zetten? Wat zou je in een dag kunnen doen om die stap erheen te zetten? Wat zou je in een week kunnen fixen om die stap te zetten? Dus die raad ik heel erg aan. En er was vorig jaar een presentatie die ging over... hoe vind je een stageplek? En ik vond het maar weinig aan over... hoe vind je een afstudeerproject? En ik dacht, heel veel studenten daar ook wel hulp bij kunnen gebruiken. En wat meer handvatten, wanneer ze moeten beginnen... hoe ze het best kunnen aanpakken, hoe ze erachter... kunnen komen, welk onderwerp ze het best kunnen tackelen... en wat mensen doen om te gaan. Dus dat is ook een van de dingen die ik heb gehoord. En er waren niet superveel mensen bij die presentatie, maar... ik denk dat dat wel heel belangrijk is. Ja. Ja, maar ik zou het niet twee zeggen.",
+                  "utterance_timestamp": 899.0,
+                  "code_name": "Seeking clarity on career fit",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c23",
+                  "conversation_id": "conv_8201k80ds1f6ed0sdsnw2q2t8t87",
+                  "utterance_idx": 4,
+                  "quote_text": "Het lezen van boeken vond ik moeilijk, want het is niet echt een heen en weer. Het is geen uitwisseling van informatie, dus daarom vind ik gesprekken wel fijner, omdat je effectief feedback krijgt en het veel persoonlijker is dan alleen een boek te lezen. Maar vanuit gesprekken in andere perspectieven, leer ik toch heel veel over mezelf en hoe ik communiceer en misschien ook hoe ik beter kan communiceren bijvoorbeeld.",
+                  "reasoning": "Shows the boundary where a participant values open-ended, reciprocal conversations and exploratory dialogue (prefers free-form exchange over prescriptive materials), demonstrating when the structured preference does not hold. Its removal would weaken evidence for the negative case.",
+                  "utterance_text": "Het lezen van boeken vond ik moeilijk, want het is niet echt een heen en weer. Het is geen uitwisseling van informatie, dus daarom vind ik gesprekken wel fijner, omdat je effectief feedback krijgt en het veel persoonlijker is dan alleen een boek te lezen. Maar vanuit gesprekken in andere perspectieven, leer ik toch heel veel over mezelf en hoe ik communiceer en misschien ook hoe ik beter kan communiceren bijvoorbeeld.",
+                  "utterance_timestamp": 154.0,
+                  "code_name": "Finding reading books challenging",
+                  "code_type": "Experience"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "theme_id": "theme_2",
+          "theme_name": "Iterative coaching for self‑presentation",
+          "theme_description": "Students see their professional future as a narrative they must present credibly through portfolios and job applications; because this work externalizes identity and involves ambiguous trade‑offs, they value personalized, iterative critique and simulated practice. They have begun curating artifacts and want cycles of feedback; this pull fades when strong mentors, exemplars, or recent application experience already provide guidance, and fails in large one-off sessions without individualized feedback.",
+          "design_implications": "Stand up portfolio studios and application labs that combine small recurring cohorts with 1:1 slots; use exemplars and clear rubrics to make trade-offs discussable; track revisions across cycles to show progress; prioritize mock interviews and portfolio reviews over generic talks; enable structured peer critique under expert oversight.",
+          "claims": [
+            {
+              "claim_id": "claim_3",
+              "claim": "When actively preparing or curating portfolios, participants tend to seek personalized, iterative coaching because portfolio work externalizes identity and reveals ambiguous trade-offs that require tailored critique, except when reliable coaching/examples already exist or large generic sessions are the only available format.",
+              "boundary": "The coaching pull diminishes when students have concrete portfolio experience, access to mentors/peer exemplars, or institutional clinics; it also fails when support is limited to large, generic one-offs that do not provide individualized feedback, leaving issues unaddressed.",
+              "grounded_in_participants": 13,
+              "supporting_patterns": [
+                "pattern_4",
+                "pattern_7",
+                "pattern_2",
+                "driver_1",
+                "driver_2"
+              ],
+              "reasoning": "Patterns link portfolio activity (c28/c186) to frustration (c114) and to seeking tailored feedback (c8/c115). Driver_1 (portfolio→presentation) explains why identity/presentation gaps surface, and driver_2 (applications→feedback) explains why iterative critique is perceived as high-value. Boundaries reflect cases with existing support or only generic sessions.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 15,
+                  "quote_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "reasoning": "Most explicit demonstration: explicitly requests one-on-one or very small-group coaching, demands ongoing/follow-up sessions (not one-off workshops), and links those formats to receiving truly personalized feedback and skill development—directly evidencing the claim's core (pull toward personalized, iterative coaching and failure of large one-offs). If removed, the claim would lose its clearest statement of iterative, individualized need.",
+                  "utterance_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "utterance_timestamp": 956.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 20,
+                  "quote_text": "I would want to get coaching, so somebody helping me, first of all, pimp up my projects and explain them in a way that is interesting, where I can make the most out of what I have done. Then I would also want somebody to coach me on which projects are interesting for what kind of job. And I would also want somebody to inspire me with different choices of portfolios and how you can create a meaningful portfolio that makes a difference in your application.",
+                  "reasoning": "Reinforces the pattern with a different participant: requests tailored, project-level coaching (how to present and which projects suit which jobs) and inspirational, personalized guidance—showing recurrence of the desire for individualized critique when preparing portfolios.",
+                  "utterance_text": "I would want to get coaching, so somebody helping me, first of all, pimp up my projects and explain them in a way that is interesting, where I can make the most out of what I have done. Then I would also want somebody to coach me on which projects are interesting for what kind of job. And I would also want somebody to inspire me with different choices of portfolios and how you can create a meaningful portfolio that makes a difference in your application.",
+                  "utterance_timestamp": 583.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c52",
+                  "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+                  "utterance_idx": 16,
+                  "quote_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "reasoning": "Shows the boundary condition: this participant's need for broader personalized coaching is diminished because they already have a reliable mentor/ exemplar to guide them—demonstrating when the coaching pull does not hold. If removed, evidence for the 'except when' clause would be weaker.",
+                  "utterance_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "utterance_timestamp": 957.0,
+                  "code_name": "Connecting with professors for guidance",
+                  "code_type": "Motivation"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_8",
+              "claim": "In job-application preparation, participants tend to seek simulated practice with iterative feedback because procedural exercises translate uncertainty into usable behaviors and validation, except when they already have recent application experience or only high-level, one-off formats are offered without practice.",
+              "boundary": "The feedback-seeking weakens when students possess fresh interview experience or mentor feedback, prefer self-directed learning, or when institutional constraints limit sessions to large, generic talks that provide information but no individualized critique.",
+              "grounded_in_participants": 9,
+              "supporting_patterns": [
+                "driver_3",
+                "driver_2",
+                "pattern_4"
+              ],
+              "reasoning": "Driver_3 links application skills to clarity/validation. The second driver_2 (applications→feedback) articulates the simulated practice + critique mechanism. Pattern_4 (personalized support cluster) reinforces demand for individualized guidance. Boundaries align with driver boundaries (experience/mentors, generic sessions).",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 15,
+                  "quote_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "reasoning": "Most explicit demonstration: participant requests small-group or one-on-one coaching, emphasizes ongoing follow-up sessions (not one-off), and asks for personalized, iterative feedback—directly supporting the claim that participants seek simulated/practical practice with iterative critique.",
+                  "utterance_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "utterance_timestamp": 956.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c42",
+                  "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger",
+                  "utterance_idx": 16,
+                  "quote_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "reasoning": "Reinforces pattern from a different participant: explicitly asks for hands-on workshop with concrete assignments and an expert available for questions—showing recurrence of preference for practice-based formats that provide actionable feedback.",
+                  "utterance_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "utterance_timestamp": 457.0,
+                  "code_name": "Desiring hands-on workshops with support",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c52",
+                  "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+                  "utterance_idx": 16,
+                  "quote_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "reasoning": "Contrasts the claim by showing a boundary condition: this participant downplays the need for additional practice/feedback because they already have up-to-date mentor guidance, illustrating when feedback-seeking weakens.",
+                  "utterance_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "utterance_timestamp": 957.0,
+                  "code_name": "Connecting with professors for guidance",
+                  "code_type": "Motivation"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "theme_id": "theme_3",
+          "theme_name": "Practice-first upskilling and team readiness",
+          "theme_description": "Students associate professional readiness with demonstrable, replicable skills—especially when they notice curricular gaps or collaboration friction in multicultural teams—so they prefer hands-on, small-group workshops with follow-ups to build competence, confidence, and leadership habits. Demand lessens for effective self-directed learners, stable teams, or when issues are individual scheduling rather than intercultural dynamics.",
+          "design_implications": "Deliver modular, small-group workshop series with spaced sessions and take-home assignments; include role-plays that engineer disagreement and rotate leadership methods to practice team management; provide concise toolkits and checklists for collaboration; add self-study pathways and resource libraries for independent learners; use brief diagnostics to route students to the right intensity.",
+          "claims": [
+            {
+              "claim_id": "claim_2",
+              "claim": "In moments when students perceive curricular skill gaps, participants tend to prefer hands-on, small-group workshops with follow-ups because practical formats rapidly build replicable competence and confidence, except when they already self-teach effectively or the curriculum/peers cover the gap.",
+              "boundary": "Preference for workshops declines when students are effective self-directed learners (videos, external courses, peer learning) or when institutional teaching already supplies the needed skills, or when the skill is peripheral to their intended path.",
+              "grounded_in_participants": 14,
+              "supporting_patterns": [
+                "pattern_2",
+                "pattern_3",
+                "driver_2",
+                "tension_4"
+              ],
+              "reasoning": "Conditional patterns (c96→c97; c96/c134→c97/c148/c121) show the causal trigger from skill gaps to workshop desire. Driver_2 details the competence-remediation mechanism (procedural ability + confidence). Tension_4 situates the trade-off against scalable formats. Boundaries match the noted self-teaching and curricular coverage exceptions.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 15,
+                  "quote_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "reasoning": "Most explicit statement of the claim: participant explicitly prefers one-on-one or small-group (4–5) workshops with personal feedback and scheduled follow-up sessions rather than one-off events, arguing that repeated, supported practice is needed to truly build and demonstrate competence.",
+                  "utterance_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "utterance_timestamp": 956.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c97",
+                  "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger",
+                  "utterance_idx": 16,
+                  "quote_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "reasoning": "Reinforces the pattern with a different participant: explicitly prefers hands-on workshops where participants practice with an expert available for questions and with concrete tasks plus take-home assignments — supporting rapid, replicable skill-building and confidence.",
+                  "utterance_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "utterance_timestamp": 457.0,
+                  "code_name": "Desiring hands-on workshops with support",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c134",
+                  "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg",
+                  "utterance_idx": 26,
+                  "quote_text": "Even denken. Ja, ik kom constant op nieuwe kleine dingetjes tegen. Meestal als ik wat nodig heb, dan fix ik het zelf wel. Dan ga ik zelf op zoek naar een video of iets. Ik heb nou nooit echt dat ik iets vind van... oh, dat kan ik echt niet zelf uitvinden. Dus ik denk dat Synergy Week meer een plek is... waar je nieuwe potenti\u000eble skills ontdekt... dan dat het echt het invullen is van behoeftes die je hebt. Meestal vullen mensen die behoeftes zelf al in...",
+                  "reasoning": "Demonstrates the boundary condition: this participant explains they typically self-teach (videos, self-directed search) and view the event as exploratory rather than a needed remediation, showing preference for workshops declines when learners can effectively self-direct to fill skill gaps.",
+                  "utterance_text": "Even denken. Ja, ik kom constant op nieuwe kleine dingetjes tegen. Meestal als ik wat nodig heb, dan fix ik het zelf wel. Dan ga ik zelf op zoek naar een video of iets. Ik heb nou nooit echt dat ik iets vind van... oh, dat kan ik echt niet zelf uitvinden. Dus ik denk dat Synergy Week meer een plek is... waar je nieuwe potentiële skills ontdekt... dan dat het echt het invullen is van behoeftes die je hebt. Meestal vullen mensen die behoeftes zelf al in...",
+                  "utterance_timestamp": 833.0,
+                  "code_name": "Seeking efficient learning strategies",
+                  "code_type": "Experience"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_6",
+              "claim": "In multicultural or cross-disciplinary team settings, participants tend to request concrete team-management tools and leadership practice because culture-related friction and perceived collaboration gaps highlight readiness risks, except when teams are stable or issues are primarily individual time-management rather than intercultural dynamics.",
+              "boundary": "Demand for team tools weakens when students have strong prior teamwork experiences, report well-functioning teams, or frame problems as scheduling/individual skill gaps; it is also attenuated when programs prioritize individual technical workshops over collaboration training.",
+              "grounded_in_participants": 10,
+              "supporting_patterns": [
+                "pattern_5",
+                "pattern_8",
+                "driver_7",
+                "driver_3"
+              ],
+              "reasoning": "Patterns 5 and 8 link multicultural tensions (c184/c157) to requests for team tools (c194/c117/c170). Driver_7 explains the capability alignment mechanism (readiness framed around collaboration), while driver_3 connects efficiency pressures to team-management needs. Boundary conditions match the conditional and driver boundaries.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c194",
+                  "conversation_id": "conv_8201k80ds1f6ed0sdsnw2q2t8t87",
+                  "utterance_idx": 9,
+                  "quote_text": "Bijvoorbeeld dat ik mijn tijd beter kan inplannen of hoe ik met andere mensen omga in een groep die niet evenveel of goed werken. En ook de culturele verschil die er sindsnieuw ook is, omdat er bij de master nieuwe mensen van de hele wereld bij zijn gekomen. Dat levert soms spanning op en heeft ook invloed op de kwaliteit van het werk. Verder is het ook fijn om te weten wat andere mensen naast hun studie misschien doen.",
+                  "reasoning": "Most explicit request for concrete team-management tools tied directly to cultural differences and collaboration problems: asks for ways to plan time, manage uncooperative group members, and notes cultural tensions affecting work quality — removing this would substantially weaken evidence for the claim.",
+                  "utterance_text": "Bijvoorbeeld dat ik mijn tijd beter kan inplannen of hoe ik met andere mensen omga in een groep die niet evenveel of goed werken. En ook de culturele verschil die er sindsnieuw ook is, omdat er bij de master nieuwe mensen van de hele wereld bij zijn gekomen. Dat levert soms spanning op en heeft ook invloed op de kwaliteit van het werk. Verder is het ook fijn om te weten wat andere mensen naast hun studie misschien doen.",
+                  "utterance_timestamp": 243.0,
+                  "code_name": "Seeking efficient learning strategies",
+                  "code_type": "Experience"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c194",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 24,
+                  "quote_text": "I would want a group workshop where, um, maybe like five people have to try out different, um, methods and, um, yeah. So each of the people might have their own goals. So then, um, that we get a presentation on which methods could be interesting for us to try out. And then each person, um, can choose whichever one they think might be the most interesting and then mix the teams based on this so that you can, um, try out things and try to push people towards disagreement and those kinds of things during the workshop so that, um, you have to actually create something in the workshop, but, um, then challenges might arise and then through the different methods you need to tackle those challenges.",
+                  "reasoning": "Reinforces the pattern from another participant: explicitly requests practical leadership/teamwork methods and a workshop to try team-management techniques and handle engineered disagreements — shows recurrence of demand for concrete team tools.",
+                  "utterance_text": "I would want a group workshop where, um, maybe like five people have to try out different, um, methods and, um, yeah. So each of the people might have their own goals. So then, um, that we get a presentation on which methods could be interesting for us to try out. And then each person, um, can choose whichever one they think might be the most interesting and then mix the teams based on this so that you can, um, try out things and try to push people towards disagreement and those kinds of things during the workshop so that, um, you have to actually create something in the workshop, but, um, then challenges might arise and then through the different methods you need to tackle those challenges.",
+                  "utterance_timestamp": 727.0,
+                  "code_name": "Desire for interactive learning experiences",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c71",
+                  "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+                  "utterance_idx": 16,
+                  "quote_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "reasoning": "Demonstrates the boundary condition: this participant does not seek broader team-management or leadership training because they already have a mentor and a clear individual path — showing when the demand for team tools weakens.",
+                  "utterance_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "utterance_timestamp": 957.0,
+                  "code_name": "Connecting with professors for guidance",
+                  "code_type": "Motivation"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "theme_id": "theme_4",
+          "theme_name": "Clarity through social calibration and exposure",
+          "theme_description": "Students make sense of their professional future by calibrating their values and fit against others’ lived experiences; networking with alumni/professors and guided conversations in coursework reduce uncertainty about roles and expectations. Many already engage in panels, chats, and reflective tasks; the effect weakens when reflection is perfunctory, when students prioritize rest/exploration, or when existing networks already provide sufficient signals.",
+          "design_implications": "Curate interactive alumni and professor sessions organized by domain/role with ample Q&A and small-group sparring; pair events with pre/post reflective prompts and capture insights to feed students’ plans; offer mentorship matching and a searchable story library of career paths; provide low-stakes mixers for socially hesitant students and respect periods of downtime by offering asynchronous reflection options.",
+          "claims": [
+            {
+              "claim_id": "claim_4",
+              "claim": "In career exploration activities, participants tend to pursue networking events and community connections because industry exposure plus peer/professor ties reduce uncertainty about fit and expectations, except when they prioritize rest/exploration or already have supportive networks that mitigate perceived risk.",
+              "boundary": "The motivation weakens when students choose downtime/self-exploration, report low participation/value from prior events, feel socially comfortable only in low-stakes contexts, or already hold part-time work/mentors that provide sufficient signals and access.",
+              "grounded_in_participants": 11,
+              "supporting_patterns": [
+                "pattern_3",
+                "driver_9",
+                "driver_4",
+                "pattern_1",
+                "tension_5"
+              ],
+              "reasoning": "Pattern_3 shows a reinforcing cluster around industry connections and community. Driver_9 adds the need for market/context signals via professors/alumni. Driver_4 ties low prior value to seeking legitimizing, structured access. The social-discomfort conditional (pattern_1) and tension_5 explain how social factors modulate engagement. Boundaries derive from c80/c89 and existing networks.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c71",
+                  "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+                  "utterance_idx": 14,
+                  "quote_text": "I think for students, it's a great opportunity to connect with a professor who has some experience so they get to learn from professors or the network of them.",
+                  "reasoning": "Explicitly links connecting with professors to learning and access to their networks—this shows industry/professor ties are pursued to gain information and access that reduce uncertainty about fit and expectations. Removing this would substantially weaken evidence that students seek professor connections for uncertainty reduction.",
+                  "utterance_text": "I think for students, it's a great opportunity to connect with a professor who has some experience so they get to learn from professors or the network of them.",
+                  "utterance_timestamp": 262.0,
+                  "code_name": "Connecting with professors for guidance",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c78",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 6,
+                  "quote_text": "Ja, dat zou me heel fijn lijken. En ik denk ook dat het leuk is om een soort interactieve workshop met die mensen te doen. Of in ieder geval een open discussie of communicatiemiddel waarin je echt kan sparren met die oud-studenten om er op die manier achter te komen. Alleen waar ik ook nog wel aan zat te denken is dat het misschien leuk is om heel veel soorten verschillende workshops te organiseren. En dan per vakgebied, zeg maar, welke richting je bijvoorbeeld op zou kunnen gaan. Dus dat je bijvoorbeeld, stel er is een deel consultancy en dat er dan een aantal oud-studenten die bijvoorbeeld consultant zijn geworden langskomen. En dus echt ook laten zien hoe het in dat werkveld gaat en welke specifieke taken jij als joer dan binnen die bedrijfsstructuur kan aannemen, zeg maar.",
+                  "reasoning": "A different participant advocates interactive alumni/industry sessions to 'find out' how roles and fields actually function—reinforces that students pursue networking/events to learn about fit and daily expectations. Its removal would reduce evidence of the pattern recurring across participants.",
+                  "utterance_text": "Ja, dat zou me heel fijn lijken. En ik denk ook dat het leuk is om een soort interactieve workshop met die mensen te doen. Of in ieder geval een open discussie of communicatiemiddel waarin je echt kan sparren met die oud-studenten om er op die manier achter te komen. Alleen waar ik ook nog wel aan zat te denken is dat het misschien leuk is om heel veel soorten verschillende workshops te organiseren. En dan per vakgebied, zeg maar, welke richting je bijvoorbeeld op zou kunnen gaan. Dus dat je bijvoorbeeld, stel er is een deel consultancy en dat er dan een aantal oud-studenten die bijvoorbeeld consultant zijn geworden langskomen. En dus echt ook laten zien hoe het in dat werkveld gaat en welke specifieke taken jij als joer dan binnen die bedrijfsstructuur kan aannemen, zeg maar.",
+                  "utterance_timestamp": 424.0,
+                  "code_name": "Desiring industry networking events",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c71",
+                  "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+                  "utterance_idx": 16,
+                  "quote_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "reasoning": "Shows the boundary condition: this participant already has a mentor who provides guidance and access, reducing need to attend broader networking events. This is a direct negative case—removing it would weaken evidence for the 'except when' part of the claim.",
+                  "utterance_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "utterance_timestamp": 957.0,
+                  "code_name": "Connecting with professors for guidance",
+                  "code_type": "Motivation"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_5",
+              "claim": "During coursework and guided conversations, participants tend to seek clarity on career fit and values because structured reflection surfaces uncertainties that they then calibrate against others’ experiences, except when prior mentoring has already produced actionable clarity or when reflection is too shallow to generate insight.",
+              "boundary": "The pattern does not hold when students have clear, targeted guidance from mentors/industry exposure, or when reflective activities are perfunctory and fail to elicit meaningful signals, limiting downstream motivation to seek clarity.",
+              "grounded_in_participants": 9,
+              "supporting_patterns": [
+                "pattern_6",
+                "driver_5"
+              ],
+              "reasoning": "Pattern_6 (c2/c23→c14/c3/c61) establishes reflection as the mechanism that propels clarity-seeking. Driver_5 provides the sense-making via social calibration mechanism. Boundaries mirror the conditional boundary (mentor clarity) and driver boundary (shallow reflection).",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c2",
+                  "conversation_id": "conv_0001k7hn2xgyfs4r0jhrbfcxexzv",
+                  "utterance_idx": 3,
+                  "quote_text": "By asking questions about, like specifically within the courses, about what kind of the value sets are of yourself by asking yourself questions like why, why, why is that of interest to you? Having personality tests taken. And of course having chats with peers about, you know, what your preferences are, why people want to pursue certain things. And of course, at some point, you will have had difficult discussions, again, with peers or with professionals, in which you just clearly get a sense by noticing that you are totally not agreeing or you have some disaffect towards a certain idea or type of work.",
+                  "reasoning": "Most explicit demonstration that coursework and guided conversations (course questions, tests, chats, difficult discussions with peers/professionals) prompt structured reflection that surfaces uncertainties and lets participants calibrate feelings and fit against others' perspectives; removing this would significantly weaken the core mechanism in the claim.",
+                  "utterance_text": "By asking questions about, like specifically within the courses, about what kind of the value sets are of yourself by asking yourself questions like why, why, why is that of interest to you? Having personality tests taken. And of course having chats with peers about, you know, what your preferences are, why people want to pursue certain things. And of course, at some point, you will have had difficult discussions, again, with peers or with professionals, in which you just clearly get a sense by noticing that you are totally not agreeing or you have some disaffect towards a certain idea or type of work.",
+                  "utterance_timestamp": 108.0,
+                  "code_name": "Engaging in self-reflection through courses",
+                  "code_type": "Experience"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c14",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 5,
+                  "quote_text": "Ik hoop heel erg dat ik mezelf zou kunnen herkennen in de verhalen die zij vertellen, omdat ze toch hetzelfde pad hebben belopen als ik door bijvoorbeeld dezelfde studie afgerond te hebben en dan op die manier hun verhaal vertellen over waar zij dan terecht zijn gekomen in het bedrijfsleven of welke baan zij hebben aangenomen. Dat je jezelf herkent en daarmee kan vergelijken en daarin misschien een stukje wijsheid van hun kan meenemen en kan snappen welke mogelijkheden er voor jou zijn na het afronden van deze studie bijvoorbeeld.",
+                  "reasoning": "Shows the same pattern from another participant: using others' experiences (alumni stories) to compare and derive clarity about career fit and opportunities, reinforcing that calibration against others recurs across participants.",
+                  "utterance_text": "Ik hoop heel erg dat ik mezelf zou kunnen herkennen in de verhalen die zij vertellen, omdat ze toch hetzelfde pad hebben belopen als ik door bijvoorbeeld dezelfde studie afgerond te hebben en dan op die manier hun verhaal vertellen over waar zij dan terecht zijn gekomen in het bedrijfsleven of welke baan zij hebben aangenomen. Dat je jezelf herkent en daarmee kan vergelijken en daarin misschien een stukje wijsheid van hun kan meenemen en kan snappen welke mogelijkheden er voor jou zijn na het afronden van deze studie bijvoorbeeld.",
+                  "utterance_timestamp": 368.0,
+                  "code_name": "Desiring insights from others' experiences",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c2",
+                  "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg",
+                  "utterance_idx": 12,
+                  "quote_text": "Het is lekker. Ik lees wel boeken. Ik kijk video's hierover. Ik ga naar discussiepanels bijvoorbeeld van studium generalen. En wat doen we nog meer? Ja, er zijn best wel veel vakken die hier ook over gaan. Dus in die vakken schrijf je ook essays en ga je de discussie ook aan. En ik denk dat elk vak wel een soort van onderdeel van het vak wel gaat over hoe je ethisch de dingen van het vak kan bewust en ethisch kan toepassen. Alleen, ik denk alleen dat er dingen vaak alleen maar een hokje worden om in te vullen. Dus een afvink iets in plaats van dat het principieel het doel zelf wordt. Niet alleen iets is wat ook nog gedaan moet worden.",
+                  "reasoning": "Demonstrates the boundary condition: reflective coursework can be perfunctory (a 'checkbox' exercise) and thus fail to generate meaningful insight or motivation to seek clarity; this counters the general pattern and shows when it does not hold.",
+                  "utterance_text": "Het is lekker. Ik lees wel boeken. Ik kijk video's hierover. Ik ga naar discussiepanels bijvoorbeeld van studium generalen. En wat doen we nog meer? Ja, er zijn best wel veel vakken die hier ook over gaan. Dus in die vakken schrijf je ook essays en ga je de discussie ook aan. En ik denk dat elk vak wel een soort van onderdeel van het vak wel gaat over hoe je ethisch de dingen van het vak kan bewust en ethisch kan toepassen. Alleen, ik denk alleen dat er dingen vaak alleen maar een hokje worden om in te vullen. Dus een afvink iets in plaats van dat het principieel het doel zelf wordt. Niet alleen iets is wat ook nog gedaan moet worden.",
+                  "utterance_timestamp": 230.0,
+                  "code_name": "Engaging in self-reflection through courses",
+                  "code_type": "Experience"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "question_id": "q4",
+      "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?",
+      "question_description": "Discovering preferred learning formats, workshop styles, and engagement types",
+      "question_type": "descriptive",
+      "themes": [
+        {
+          "theme_id": "theme_1",
+          "theme_name": "Active, coached practice over passive content",
+          "theme_description": "Students enjoy formats where they can practice skills in small groups with real-time facilitation and feedback. Doing the task (tools, interviews, teamwork) in a human, guided setting feels immediately useful, builds confidence, and transfers to future work—whereas lecture-only or artificial simulations fail to meet this need.",
+          "design_implications": "Prioritize hands-on workshops and simulations with facilitators who provide live coaching; keep cohorts small (≈4–8), include take-home outputs or next-step tasks, and schedule iterative follow-ups. De-emphasize lecture-only sessions and avoid AI-only practice for high-stakes skills. Offer multiple time slots to address capacity and ensure access.",
+          "claims": [
+            {
+              "claim_id": "claim_1",
+              "claim": "In Synergy Week programming, participants tend to opt for hands-on, tool-specific workshops with guided practice and take-home outputs because perceived gaps in practical design tools make scaffolded, replicable learning feel immediately valuable, except when they already have proficiency or mentors, or when time/capacity constraints make practice-based formats impractical.",
+              "boundary": "This claim should fail when (a) learners report existing proficiency or active mentorship networks; (b) they prefer concise lectures/downloadable resources over in-person practice; or (c) workshops are hard to access due to full capacity or scheduling conflicts. Observable falsifiers: high-proficiency students still choosing multi-session coached tool workshops at equal or higher rates than novices; strong attendance for lecture-only alternatives while practice-based sessions underfill.",
+              "grounded_in_participants": 14,
+              "supporting_patterns": [
+                "pattern_1",
+                "driver_1",
+                "driver_10",
+                "tension_3",
+                "tension_4",
+                "driver_8"
+              ],
+              "reasoning": "Conditional patterns show students linking 3D/modeling skill gaps to a desire for guided, reproducible workshops; drivers specify the competence-gap mechanism and skill-to-portfolio needs; tensions about quick 101 vs deeper practice and capacity constraints explain when uptake drops.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c97",
+                  "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger",
+                  "utterance_idx": 16,
+                  "quote_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "reasoning": "Most explicit instance of the claim: participant requests hands‑on, guided workshops with someone available for questions, concrete in-session assignments and extra take‑home exercises — directly showing preference for scaffolded, replicable tool/practice learning.",
+                  "utterance_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "utterance_timestamp": 457.0,
+                  "code_name": "Desiring hands-on workshops with support",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c121",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 13,
+                  "quote_text": "I would want to get out, obviously, a piece of jewelry that I can take home. And then also a fun experience where I get to chat to other people who are also interested in a small craft like that. And yeah, like the social part of it, I think would be very fun. And then I think I would also want to learn this skill so that I can duplicate it at home if possible with easy materials and a quick starter pack.",
+                  "reasoning": "Reinforces the pattern from a different participant: wants a short, hands‑on workshop that produces a take‑home output and a replicable starter pack to continue practice independently.",
+                  "utterance_text": "I would want to get out, obviously, a piece of jewelry that I can take home. And then also a fun experience where I get to chat to other people who are also interested in a small craft like that. And yeah, like the social part of it, I think would be very fun. And then I think I would also want to learn this skill so that I can duplicate it at home if possible with easy materials and a quick starter pack.",
+                  "utterance_timestamp": 365.0,
+                  "code_name": "Desiring tangible outcomes from workshops",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c42",
+                  "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+                  "utterance_idx": 26,
+                  "quote_text": "Yeah, it depends. Like if it can be a one-on-one maybe it can be similar like a person they can interact with a lot of people and then give the guidance to these people. Yeah, that could be an option. Lecture also definitely works if they can arrange everything into a PowerPoint then we can all download the PowerPoint and PowerPoint actually could transmit further. I mean, like be there present in person could be also a nice option. But actually, if that's a PowerPoint and put it everywhere or like if they can send to everybody's email, it's like a lot very strong resources. I mean, not everybody can be there in person, but they do need the information. Does that make sense?",
+                  "reasoning": "Demonstrates a boundary condition: this participant favors concise lecture materials / downloadable resources as a practical alternative to in‑person practice, showing when practice‑based formats might be less preferred.",
+                  "utterance_text": "Yeah, it depends. Like if it can be a one-on-one maybe it can be similar like a person they can interact with a lot of people and then give the guidance to these people. Yeah, that could be an option. Lecture also definitely works if they can arrange everything into a PowerPoint then we can all download the PowerPoint and PowerPoint actually could transmit further. I mean, like be there present in person could be also a nice option. But actually, if that's a PowerPoint and put it everywhere or like if they can send to everybody's email, it's like a lot very strong resources. I mean, not everybody can be there in person, but they do need the information. Does that make sense?",
+                  "utterance_timestamp": 1392.0,
+                  "code_name": "Emphasizing choice and availability in workshops",
+                  "code_type": "Motivation"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_5",
+              "claim": "In preparation-oriented Synergy Week sessions, participants tend to favor interactive mock interviews and live feedback because practicing in low-stakes, human settings reduces anxiety and builds transferable soft skills, except when simulations feel artificial or lack follow-up, or when participants already feel interview-ready and prefer informational content.",
+              "boundary": "Engagement should drop with AI-driven or scripted simulations perceived as non-human, and when there is no iterative feedback or scheduled practice; confident students may opt for talks or guides instead. Falsifiers: AI-only mock interviews generating equal or higher satisfaction and confidence gains than human-facilitated practice with feedback.",
+              "grounded_in_participants": 9,
+              "supporting_patterns": [
+                "pattern_5",
+                "driver_5",
+                "driver_9",
+                "tension_5"
+              ],
+              "reasoning": "Conditional evidence ties interview anxiety to interactive practice preferences; drivers explain anxiety-reduction via scaffolded exposure and feedback; tensions show the balance between open interaction and needed structure/follow-up.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c25",
+                  "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+                  "utterance_idx": 15,
+                  "quote_text": "Ja, ik denk toch dat... Ik weet dat er echt heel veel mogelijkheden voor zijn... ook gewoon buiten Synergy Week. Ik heb wel eens van Ser een portfolio-workshop gehad... of een cv-workshop. Maar ik denk dat je wil in plaats van grote lijnen uitleg... over bijvoorbeeld interviews en sollicitaties en dat soort dingen... misschien voor de mensen die het durven een workshop die je echt gewoon gaat testen. Wat als er gewoon een workshop is waarin je aan het begin van de workshop... een heel kort sollicitatie gaat uitacteren. Volgens mij jij gaat op sollicitatie bij een bedrijf. En daarna bespreek je ze samen met die workshopgever wat er goed ging en wat er slecht ging. En dan krijg je ook een beetje het gevoel van hoe kan zo'n gesprek gaan. En natuurlijk kunnen verschillende bedrijven al die gesprekken anders gaan. Maar het zou bijvoorbeeld een heleboel mensen dat de angst kan ontnemen of beter op kan voorbereiden.",
+                  "reasoning": "Most explicit endorsement of interactive mock interviews with immediate feedback: proposes acting out short interviews, then reviewing what went well/poorly to reduce anxiety and better prepare — removing this quote would significantly weaken evidence for practice-oriented mock interviews reducing anxiety and building skills.",
+                  "utterance_text": "Ja, ik denk toch dat... Ik weet dat er echt heel veel mogelijkheden voor zijn... ook gewoon buiten Synergy Week. Ik heb wel eens van Ser een portfolio-workshop gehad... of een cv-workshop. Maar ik denk dat je wil in plaats van grote lijnen uitleg... over bijvoorbeeld interviews en sollicitaties en dat soort dingen... misschien voor de mensen die het durven een workshop die je echt gewoon gaat testen. Wat als er gewoon een workshop is waarin je aan het begin van de workshop... een heel kort sollicitatie gaat uitacteren. Volgens mij jij gaat op sollicitatie bij een bedrijf. En daarna bespreek je ze samen met die workshopgever wat er goed ging en wat er slecht ging. En dan krijg je ook een beetje het gevoel van hoe kan zo'n gesprek gaan. En natuurlijk kunnen verschillende bedrijven al die gesprekken anders gaan. Maar het zou bijvoorbeeld een heleboel mensen dat de angst kan ontnemen of beter op kan voorbereiden.",
+                  "utterance_timestamp": 664.0,
+                  "code_name": "Seeking practical job application skills",
+                  "code_type": "Experience"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 15,
+                  "quote_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "reasoning": "Reinforces the pattern from a different participant: explicit preference for one-on-one or small-group coaching with personalised feedback and scheduled follow-up (iterative practice), strengthening generalizability; removing it would reduce evidence for the importance of live feedback and follow-up.",
+                  "utterance_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "utterance_timestamp": 956.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c174",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 28,
+                  "quote_text": "It was mostly good, but sometimes the questions were a little bit... I think sometimes the answers were... Yeah, like the AI was not human enough. So it was asking questions that were a little bit stupid, I guess. I mean, not that it's not a very good model already, but the questions shouldn't be like, I don't know, why is it nice to do this when it's an obvious answer from the human experience? And then also, one time I was taking a break from speaking and then I paused in my sentence and then the AI jumped in and repeated what I said. That was a little bit irritating, but other than that, it was quite good.",
+                  "reasoning": "Demonstrates the boundary condition: AI-driven simulations perceived as 'not human enough' and interruptive reduce authenticity and engagement, showing when mock-interview practice is less effective — removing it would weaken evidence for the 'except when' case about artificial/AI simulations.",
+                  "utterance_text": "It was mostly good, but sometimes the questions were a little bit... I think sometimes the answers were... Yeah, like the AI was not human enough. So it was asking questions that were a little bit stupid, I guess. I mean, not that it's not a very good model already, but the questions shouldn't be like, I don't know, why is it nice to do this when it's an obvious answer from the human experience? And then also, one time I was taking a break from speaking and then I paused in my sentence and then the AI jumped in and repeated what I said. That was a little bit irritating, but other than that, it was quite good.",
+                  "utterance_timestamp": 867.0,
+                  "code_name": "Experiencing mixed feelings about AI interviews",
+                  "code_type": "Experience"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_7",
+              "claim": "In team-based learning offerings during Synergy Week, participants experiencing collaboration friction tend to select simulation-based leadership and teamwork workshops with real-time facilitation because practicing methods in small teams provides tools to manage multicultural dynamics and time pressure, except when sessions are lecture-only or when students already have effective mentorship or established team practices.",
+              "boundary": "Interest should decline when workshops are non-interactive or theoretical, or for students reporting stable teams/mentors. Falsifiers: lecture-only teamwork talks achieving equal or higher perceived usefulness than facilitated simulations among students who reported prior team friction.",
+              "grounded_in_participants": 8,
+              "supporting_patterns": [
+                "pattern_4",
+                "driver_7",
+                "tension_6",
+                "pattern_2"
+              ],
+              "reasoning": "Conditional evidence ties team friction to a desire for practice-based formats; the driver clarifies efficiency/time-management motives; tensions around multicultural collaboration highlight why real-time facilitation is valued over passive instruction.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c170",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 24,
+                  "quote_text": "I would want a group workshop where, um, maybe like five people have to try out different, um, methods and, um, yeah. So each of the people might have their own goals. So then, um, that we get a presentation on which methods could be interesting for us to try out. And then each person, um, can choose whichever one they think might be the most interesting and then mix the teams based on this so that you can, um, try out things and try to push people towards disagreement and those kinds of things during the workshop so that, um, you have to actually create something in the workshop, but, um, then challenges might arise and then through the different methods you need to tackle those challenges.",
+                  "reasoning": "Most explicit demonstration: participant requests small-group, hands-on teamwork sessions where methods are practiced in real time, deliberately generating challenges (disagreement) to practice tools for managing team dynamics — directly supports the claim that participants with collaboration friction prefer simulation-style, facilitated workshops to learn practical team-management techniques.",
+                  "utterance_text": "I would want a group workshop where, um, maybe like five people have to try out different, um, methods and, um, yeah. So each of the people might have their own goals. So then, um, that we get a presentation on which methods could be interesting for us to try out. And then each person, um, can choose whichever one they think might be the most interesting and then mix the teams based on this so that you can, um, try out things and try to push people towards disagreement and those kinds of things during the workshop so that, um, you have to actually create something in the workshop, but, um, then challenges might arise and then through the different methods you need to tackle those challenges.",
+                  "utterance_timestamp": 727.0,
+                  "code_name": "Desire for interactive learning experiences",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c170",
+                  "conversation_id": "conv_6901k7vn2m6wff78qdcc9m1w18eq",
+                  "utterance_idx": 12,
+                  "quote_text": "Ik denk dan een praktijkgerichte opdracht. Misschien is het ook wel leuk om juist andere faculteiten erbij te betrekken en dan een soort mini-project te doen binnen de Synergy Week en misschien is dat wel langer dan \u0000e9\u0000e9n sessie, dat je gewoon een week lang als een soort pressure cooker sessie aan een project werkt.",
+                  "reasoning": "Reinforces pattern from a different participant: advocates for a practical, multi-day 'pressure cooker' team project during Synergy Week — another instance of preferring immersive, simulation-like teamwork formats to practice collaboration under pressure.",
+                  "utterance_text": "Ik denk dan een praktijkgerichte opdracht. Misschien is het ook wel leuk om juist andere faculteiten erbij te betrekken en dan een soort mini-project te doen binnen de Synergy Week en misschien is dat wel langer dan één sessie, dat je gewoon een week lang als een soort pressure cooker sessie aan een project werkt.",
+                  "utterance_timestamp": 546.0,
+                  "code_name": "Desiring practical, interdisciplinary projects",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c71",
+                  "conversation_id": "conv_8301k85q3kgpehp91ajv8xtpex05",
+                  "utterance_idx": 16,
+                  "quote_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "reasoning": "Contrasting/boundary case: this participant reports having an effective mentor and therefore not needing additional workshop-style support, demonstrating the 'except when' condition that students with established mentorship may not seek facilitated teamwork/simulation offerings.",
+                  "utterance_text": "No, I don't think so. Because I want to pursue a PhD with... I think I already figured it out with my mentor because she graduated from the university that I want to apply for. So I don't think that's a problem. I just need to ask her about what should I do. So it's pretty simple for me. I find the right person to guide me.",
+                  "utterance_timestamp": 957.0,
+                  "code_name": "Connecting with professors for guidance",
+                  "code_type": "Motivation"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "theme_id": "theme_2",
+          "theme_name": "People-powered career navigation",
+          "theme_description": "Students prefer human, personalized routes into careers—tailored portfolio/CV coaching that yields concrete next steps and informal, low-barrier conversations with alumni and professionals. These interactions decode expectations and build confidence more effectively than generic, formal, or misaligned events.",
+          "design_implications": "Offer bookable 1:1 and small-group portfolio/CV clinics with actionable step plans and scheduled check-ins; curate informal alumni/professional mixers by discipline and role. Avoid sponsor-driven, generic fairs and overly formal formats. Match students to relevant mentors and provide light scaffolds for conversations to lower social barriers.",
+          "claims": [
+            {
+              "claim_id": "claim_3",
+              "claim": "In career-facing Synergy Week activities, participants tend to seek personalized coaching and portfolio/CV clinics that yield clear next steps because uncertainty about career fit and how to present projects creates demand for actionable, individualized feedback, except when they already have clarity or mentors, or when support is one-off without follow-up.",
+              "boundary": "Interest should drop among students with established portfolios/mentors or when offerings lack tailored critique and structured follow-through (e.g., step plans, scheduled check-ins). Falsifiers: students with high career clarity disproportionately attending personalized clinics; one-off, no-follow-up clinics producing equal perceived usefulness as cohort-based coaching.",
+              "grounded_in_participants": 11,
+              "supporting_patterns": [
+                "pattern_3",
+                "pattern_5",
+                "driver_4",
+                "driver_5",
+                "driver_6",
+                "tension_3",
+                "tension_5"
+              ],
+              "reasoning": "Conditional and driver patterns link portfolio/career uncertainty to individualized coaching and actionable outputs; the reinforcing cluster shows structure increases coaching value; tensions reveal trade-offs with scalability and desired critique depth.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 15,
+                  "quote_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "reasoning": "Most explicit demonstration: directly requests one-on-one or small-group personalized coaching, emphasizes need for personal feedback and scheduled follow-up sessions (not one-off). This ties personalized coaching to actionable learning with clear next steps and shows the boundary that one-off offerings are insufficient; removing it would substantially weaken evidence for both demand for individualized critique and the importance of follow-up.",
+                  "utterance_text": "Ja, één op één coaching zou ik eigenlijk het allerfijnst vinden, maar ik snap ook als dat niet kan wat betreft de capaciteiten, omdat het dan heel lang duurt om alle leerlingen dat te leren. Alleen zou ik het wel heel fijn vinden om gerichte begeleiding daarin te ontvangen. Dus het kan ook in een workshop zijn, maar dan wel met een klein groepje studenten van vier à vijf mensen, zodat je wel dus nog echt persoonlijke feedback krijgt en dat er echt nog met jou wordt meegekeken over hoe goed je nou eenmaal die skills echt beheerst en dat er daar ook vervolg sessies op ingepland kunnen worden. Dus niet een eenmalige workshop, want dan heb ik het idee dat je elke keer maar een beetje ervan leert, maar echt misschien een maand of misschien wel twee maanden workshop dat je elke week even iets maakt of iets leert in die ruimte.",
+                  "utterance_timestamp": 956.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c125",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 20,
+                  "quote_text": "I would want to get coaching, so somebody helping me, first of all, pimp up my projects and explain them in a way that is interesting, where I can make the most out of what I have done. Then I would also want somebody to coach me on which projects are interesting for what kind of job. And I would also want somebody to inspire me with different choices of portfolios and how you can create a meaningful portfolio that makes a difference in your application.",
+                  "reasoning": "Reinforces the pattern across a different participant: explicitly asks for personalized coaching focused on improving project presentation and selecting projects for specific jobs (portfolio/CV coaching). This corroborates demand for individualized, actionable feedback on portfolios and how to present work for career fit.",
+                  "utterance_text": "I would want to get coaching, so somebody helping me, first of all, pimp up my projects and explain them in a way that is interesting, where I can make the most out of what I have done. Then I would also want somebody to coach me on which projects are interesting for what kind of job. And I would also want somebody to inspire me with different choices of portfolios and how you can create a meaningful portfolio that makes a difference in your application.",
+                  "utterance_timestamp": 583.0,
+                  "code_name": "Desire for personalized coaching",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c134",
+                  "conversation_id": "conv_1301k7vyhh3pfnzatx7v5dbv93pg",
+                  "utterance_idx": 26,
+                  "quote_text": "Even denken. Ja, ik kom constant op nieuwe kleine dingetjes tegen. Meestal als ik wat nodig heb, dan fix ik het zelf wel. Dan ga ik zelf op zoek naar een video of iets. Ik heb nou nooit echt dat ik iets vind van... oh, dat kan ik echt niet zelf uitvinden. Dus ik denk dat Synergy Week meer een plek is... waar je nieuwe potentiële skills ontdekt... dan dat het echt het invullen is van behoeftes die je hebt. Meestal vullen mensen die behoeftes zelf al in...",
+                  "reasoning": "Shows the boundary condition: this participant reports that they typically self-serve (find videos/how-tos) and view Synergy Week as for discovering new skills rather than filling existing needs, implying reduced interest in personalized clinics among those who already address their needs independently. This contrasts the claim and demonstrates when demand for tailored coaching may drop.",
+                  "utterance_text": "Even denken. Ja, ik kom constant op nieuwe kleine dingetjes tegen. Meestal als ik wat nodig heb, dan fix ik het zelf wel. Dan ga ik zelf op zoek naar een video of iets. Ik heb nou nooit echt dat ik iets vind van... oh, dat kan ik echt niet zelf uitvinden. Dus ik denk dat Synergy Week meer een plek is... waar je nieuwe potentiële skills ontdekt... dan dat het echt het invullen is van behoeftes die je hebt. Meestal vullen mensen die behoeftes zelf al in...",
+                  "utterance_timestamp": 833.0,
+                  "code_name": "Seeking efficient learning strategies",
+                  "code_type": "Experience"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_4",
+              "claim": "In events aimed at industry exposure during Synergy Week, participants tend to prefer informal, low-barrier networking with alumni and professionals because conversational contact helps decode employer expectations and builds confidence, except when events are generic/sponsor-driven, misaligned with disciplines, too formal, or when students already have industry contacts.",
+              "boundary": "Preference should weaken for highly branded or discipline-misaligned fairs, or for formal, high-stakes networking; it should also drop among students with existing networks. Falsifiers: generic sponsor fairs matching or exceeding satisfaction of informal alumni mixers; anxious students reporting equal comfort in formal recruiting booths as in casual meetups.",
+              "grounded_in_participants": 10,
+              "supporting_patterns": [
+                "pattern_4",
+                "driver_6",
+                "driver_9",
+                "tension_4",
+                "driver_8"
+              ],
+              "reasoning": "Patterns indicate a desire for community-based, practical guidance; drivers show uncertainty and social anxiety mechanisms that favor informal formats; tensions and capacity concerns mark limits where design/misalignment reduce value.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c78",
+                  "conversation_id": "conv_8801k7py4t2bfj4rzqqv6ynp06d9",
+                  "utterance_idx": 6,
+                  "quote_text": "Ja, dat zou me heel fijn lijken. En ik denk ook dat het leuk is om een soort interactieve workshop met die mensen te doen. Of in ieder geval een open discussie of communicatiemiddel waarin je echt kan sparren met die oud-studenten om er op die manier achter te komen. Alleen waar ik ook nog wel aan zat te denken is dat het misschien leuk is om heel veel soorten verschillende workshops te organiseren. En dan per vakgebied, zeg maar, welke richting je bijvoorbeeld op zou kunnen gaan. Dus dat je bijvoorbeeld, stel er is een deel consultancy en dat er dan een aantal oud-studenten die bijvoorbeeld consultant zijn geworden langskomen. En dus echt ook laten zien hoe het in dat werkveld gaat en welke specifieke taken jij als joer dan binnen die bedrijfsstructuur kan aannemen, zeg maar.",
+                  "reasoning": "Explicitly prefers informal, interactive discussions with alumni to 'spar' and learn how work in specific fields is actually done — directly evidences that conversational contact decodes employer expectations and is valued over generic presentations; removing it would notably weaken the claim.",
+                  "utterance_text": "Ja, dat zou me heel fijn lijken. En ik denk ook dat het leuk is om een soort interactieve workshop met die mensen te doen. Of in ieder geval een open discussie of communicatiemiddel waarin je echt kan sparren met die oud-studenten om er op die manier achter te komen. Alleen waar ik ook nog wel aan zat te denken is dat het misschien leuk is om heel veel soorten verschillende workshops te organiseren. En dan per vakgebied, zeg maar, welke richting je bijvoorbeeld op zou kunnen gaan. Dus dat je bijvoorbeeld, stel er is een deel consultancy en dat er dan een aantal oud-studenten die bijvoorbeeld consultant zijn geworden langskomen. En dus echt ook laten zien hoe het in dat werkveld gaat en welke specifieke taken jij als joer dan binnen die bedrijfsstructuur kan aannemen, zeg maar.",
+                  "utterance_timestamp": 424.0,
+                  "code_name": "Desiring industry networking events",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c102",
+                  "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+                  "utterance_idx": 29,
+                  "quote_text": "Now I'm working in a company, like a big organization for the first time and with the colleagues just doing a lunch meeting or just having some conversation. If you have social anxiety, it's going to be really difficult to get used to the corporate environment. So I think from that experience, conversational skills are very important. Also, just having close friends and some people you know, it's very helpful when you need some support or even job recommendation, something like that. So in general, it's an important skill.",
+                  "reasoning": "A different participant emphasizes conversational interactions (casual talks, lunches, friends) as key to building confidence and getting recommendations — reinforcing that low-barrier conversational contact serves career decoding and support across participants.",
+                  "utterance_text": "Now I'm working in a company, like a big organization for the first time and with the colleagues just doing a lunch meeting or just having some conversation. If you have social anxiety, it's going to be really difficult to get used to the corporate environment. So I think from that experience, conversational skills are very important. Also, just having close friends and some people you know, it's very helpful when you need some support or even job recommendation, something like that. So in general, it's an important skill.",
+                  "utterance_timestamp": 628.0,
+                  "code_name": "Gaining practical experience through current roles",
+                  "code_type": "Experience"
+                },
+                "contrasting_quote": {
+                  "code_id": "c70",
+                  "conversation_id": "conv_9501k7q7wqghfyvay23y59ckjhmj",
+                  "utterance_idx": 7,
+                  "quote_text": "Ja, ik denk dat één, ik zou gewoon heel erg aanraden die hier ook weer in te doen. Ik weet even niet hoe die heten, maar een soort van vind jou, ontdek jouw perfecte loopbaan. Of iets in die trant was het van kom erachter wat bij jou past in je werkleven. Dus ik zou dat vooral weer organiseren. En ja, ik denk ook vooral van hoe begin je nou eraan? Hoe komt men erachter wat er echt allemaal te doen is? Want je hebt de technische bedrijven dagen aan de TU. Maar er komen er bijvoorbeeld heel veel technische bedrijven die niet per se aansluiten op dingen die je met industrieel ontwerpen weer kan doen bijvoorbeeld. Dat hoor je ook al vaker, dat daar veel bedrijven staan waar vooral de andere faculteiten goed op aansluiten.",
+                  "reasoning": "Points out that highly branded/technical company fairs often don't align with the participant's discipline (industrial design), illustrating the boundary condition where preference for generic sponsor-driven fairs weakens; this contrasts the anchor by showing when informal alumni interactions are comparatively more valuable.",
+                  "utterance_text": "Ja, ik denk dat één, ik zou gewoon heel erg aanraden die hier ook weer in te doen. Ik weet even niet hoe die heten, maar een soort van vind jou, ontdek jouw perfecte loopbaan. Of iets in die trant was het van kom erachter wat bij jou past in je werkleven. Dus ik zou dat vooral weer organiseren. En ja, ik denk ook vooral van hoe begin je nou eraan? Hoe komt men erachter wat er echt allemaal te doen is? Want je hebt de technische bedrijven dagen aan de TU. Maar er komen er bijvoorbeeld heel veel technische bedrijven die niet per se aansluiten op dingen die je met industrieel ontwerpen weer kan doen bijvoorbeeld. Dat hoor je ook al vaker, dat daar veel bedrijven staan waar vooral de andere faculteiten goed op aansluiten.",
+                  "utterance_timestamp": 320.0,
+                  "code_name": "Seeking clarity on value sets and opportunities",
+                  "code_type": "Motivation"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "theme_id": "theme_3",
+          "theme_name": "Make-and-mingle with room to breathe",
+          "theme_description": "Students enjoy small-group, artifact-making sessions that are fun and social, but they also want space to recharge. Engagement rises when the week blends outcome-oriented workshops with short creative or social breaks, and drops when schedules are too intense or when students simply need leisure.",
+          "design_implications": "Design a paced schedule that interleaves 60–90 minute outcome-focused workshops with 30–45 minute creative/social breaks; offer tangible take-home projects and low-effort drop-ins. Avoid back-to-back intensives and manage capacity to prevent oversubscription. Provide asynchronous resources so students who prioritize rest don’t miss key learning.",
+          "claims": [
+            {
+              "claim_id": "claim_2",
+              "claim": "In Synergy Week, participants tend to choose small-group, project-based sessions that produce tangible artifacts and include social enjoyment because collaborative making delivers both learning and a fun, restorative reward, except when formats are large/lecture-based, oversubscribed, or students prefer unstructured leisure due to tight schedules.",
+              "boundary": "The preference should diminish when sessions are lecture-heavy, formal, or lack interactivity; when popular workshops are capacity-limited and repeatedly fill; or when students explicitly seek low-effort leisure. Falsifiers: equal or higher satisfaction and attendance for large lectures than for small-group artifact-making; no drop in interest despite persistent capacity barriers.",
+              "grounded_in_participants": 12,
+              "supporting_patterns": [
+                "pattern_2",
+                "pattern_3",
+                "driver_2",
+                "driver_3",
+                "tension_2",
+                "tension_1",
+                "driver_8"
+              ],
+              "reasoning": "Patterns tie collaborative learning and tangible outputs to enjoyment; drivers highlight curiosity- and social-affiliation mechanisms; tensions show trade-offs with lecture scale, relaxation needs, and capacity, clarifying when the pattern holds.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c113",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 13,
+                  "quote_text": "I would want to get out, obviously, a piece of jewelry that I can take home. And then also a fun experience where I get to chat to other people who are also interested in a small craft like that. And yeah, like the social part of it, I think would be very fun. And then I think I would also want to learn this skill so that I can duplicate it at home if possible with easy materials and a quick starter pack.",
+                  "reasoning": "Explicitly links a small-group, project-based workshop (jewelry-making) to tangible artifact (take-home piece), social enjoyment (chatting with others), and learning a replicable skill—this single quote most directly encapsulates the claim and removing it would substantially weaken evidence of the pattern.",
+                  "utterance_text": "I would want to get out, obviously, a piece of jewelry that I can take home. And then also a fun experience where I get to chat to other people who are also interested in a small craft like that. And yeah, like the social part of it, I think would be very fun. And then I think I would also want to learn this skill so that I can duplicate it at home if possible with easy materials and a quick starter pack.",
+                  "utterance_timestamp": 365.0,
+                  "code_name": "Desiring tangible outcomes from workshops",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c97",
+                  "conversation_id": "conv_2201k7z1bpwxe6srp0s531greger",
+                  "utterance_idx": 16,
+                  "quote_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "reasoning": "Reinforces preference for hands-on, small-group workshops with guided making, concrete outputs and follow-up practice—shows the same pattern from a different participant, increasing generalizability.",
+                  "utterance_text": "Ja, vooral gewoon een workshop en dan bij voorkeur een workshop waarbij we gewoon aan de slag gaan en zelf een beetje kunnen uitproberen, maar dat er wel iemand is aan wie we echt vragen kunnen stellen als we vastlopen en met een paar concrete opdrachten die we moeten uitvoeren en misschien ook extra opdrachten die we dan na de workshop nog zelf kunnen uitvoeren thuis.",
+                  "utterance_timestamp": 457.0,
+                  "code_name": "Desiring hands-on workshops with support",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c88",
+                  "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+                  "utterance_idx": 32,
+                  "quote_text": "I don't think I will get like a course or workshop, but I think I will learn it from my friends who already have good skills.",
+                  "reasoning": "Demonstrates a boundary/negative case: this participant prefers informal, peer-based or self-directed learning instead of formal workshops, showing situations where the stated preference for structured small-group sessions may not hold.",
+                  "utterance_text": "I don't think I will get like a course or workshop, but I think I will learn it from my friends who already have good skills.",
+                  "utterance_timestamp": 725.0,
+                  "code_name": "Learning from peers informally",
+                  "code_type": "Motivation"
+                }
+              }
+            },
+            {
+              "claim_id": "claim_6",
+              "claim": "Across Synergy Week, participants tend to engage more with a mix of structured, outcome-oriented workshops and short creative breaks because they want both efficient, transferable learning and opportunities to recharge, except when schedules are dominated by intense sessions, when students prefer purely leisure activities, or when timing prevents attendance at structured sessions.",
+              "boundary": "The effect should weaken if programming is overly serious or tightly packed, or for students prioritizing rest-only activities; it should also weaken when structured sessions are hard to schedule. Falsifiers: equal engagement and satisfaction in all-serious schedules without integrated breaks; no drop-off in interest despite stacked, back-to-back intensive sessions.",
+              "grounded_in_participants": 13,
+              "supporting_patterns": [
+                "pattern_6",
+                "pattern_5",
+                "driver_2",
+                "driver_3",
+                "tension_1",
+                "tension_2"
+              ],
+              "reasoning": "Pattern 6 articulates the dual need for structure and recovery; the reinforcing cluster shows how structure, coaching, and narratives produce lasting outcomes; drivers and tensions explain why mixing formats optimizes both learning and well-being.",
+              "evidence": {
+                "anchor_quote": {
+                  "code_id": "c113",
+                  "conversation_id": "conv_3101k7py2h9veekvh281hk1p90wb",
+                  "utterance_idx": 13,
+                  "quote_text": "I would want to get out, obviously, a piece of jewelry that I can take home. And then also a fun experience where I get to chat to other people who are also interested in a small craft like that. And yeah, like the social part of it, I think would be very fun. And then I think I would also want to learn this skill so that I can duplicate it at home if possible with easy materials and a quick starter pack.",
+                  "reasoning": "Explicitly combines a short creative break (jewelry workshop, fun/social) with an outcome-oriented, transferable objective (a tangible product to take home and a skill replicable at home). If removed, the claim's core pattern—participants wanting both efficient, transferable learning and recharging creative activities—loses a clear, concrete example.",
+                  "utterance_text": "I would want to get out, obviously, a piece of jewelry that I can take home. And then also a fun experience where I get to chat to other people who are also interested in a small craft like that. And yeah, like the social part of it, I think would be very fun. And then I think I would also want to learn this skill so that I can duplicate it at home if possible with easy materials and a quick starter pack.",
+                  "utterance_timestamp": 365.0,
+                  "code_name": "Desiring tangible outcomes from workshops",
+                  "code_type": "Motivation"
+                },
+                "reinforcing_quote": {
+                  "code_id": "c108",
+                  "conversation_id": "conv_6301k7v6j7gwfwf91kpavsp4c9xn",
+                  "utterance_idx": 26,
+                  "quote_text": "I say fun with learning, but we don't want to focus just fun. Certain learning and certain interaction, certain connections happen in a fun way. That will be good during the Synergy Week.",
+                  "reasoning": "Reiterates the same pattern from a different participant: a preference for mixing meaningful learning/interaction with enjoyable formats. This shows the pattern recurs across participants and contexts, strengthening generalizability.",
+                  "utterance_text": "I say fun with learning, but we don't want to focus just fun. Certain learning and certain interaction, certain connections happen in a fun way. That will be good during the Synergy Week.",
+                  "utterance_timestamp": 608.0,
+                  "code_name": "Wanting a balance between learning and fun",
+                  "code_type": "Motivation"
+                },
+                "contrasting_quote": {
+                  "code_id": "c111",
+                  "conversation_id": "conv_1301k7z4nxbfe0cvzvscqbbff3mx",
+                  "utterance_idx": 49,
+                  "quote_text": "Yeah. Yeah, yeah, yeah, definitely. Because for me Synergy Week was more like recharging and having my own time. I didn't really participate much about the school activities so maybe I don't have that much useful stuff that I can give to you but I think it's really valuable that students get some just time to not going to the university or to courses.",
+                  "reasoning": "Demonstrates the boundary condition: some students treat Synergy Week primarily as downtime and opt out of structured activities, preferring leisure/recharge-only. This provides the negative case that weakens the claim when schedules or priorities favor rest over structured programming.",
+                  "utterance_text": "Yeah. Yeah, yeah, yeah, definitely. Because for me Synergy Week was more like recharging and having my own time. I didn't really participate much about the school activities so maybe I don't have that much useful stuff that I can give to you but I think it's really valuable that students get some just time to not going to the university or to courses.",
+                  "utterance_timestamp": 1069.0,
+                  "code_name": "Seeking a mental break from routine",
+                  "code_type": "Motivation"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

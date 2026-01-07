@@ -1,0 +1,97 @@
+.claimDetail {
+  padding: 2.5rem;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0;
+}
+
+.participantsBadge {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #f59e0b;
+  background: #fef3c7;
+  padding: 0.5rem 1rem;
+  border-radius: 16px;
+}
+
+.section {
+  margin-bottom: 2rem;
+}
+
+.sectionTitle {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #374151;
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #374151;
+  margin: 0;
+}
+
+.patternList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.patternItem {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: #374151;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.patternItem:last-child {
+  border-bottom: none;
+}
+
+.codesList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.codeItem {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  background: #f9fafb;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+}
+
+.codeName {
+  font-weight: 500;
+  color: #374151;
+  font-size: 0.9375rem;
+}
+
+.codeType {
+  font-size: 0.8125rem;
+  color: #6b7280;
+  background: #ffffff;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+}
+

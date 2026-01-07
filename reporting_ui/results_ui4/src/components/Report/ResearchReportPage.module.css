@@ -1,0 +1,37 @@
+.container {
+  display: flex;
+  min-height: 100vh;
+  background: #f9fafb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.mainContent {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 55% 45%;
+  gap: 0;
+  margin-left: 240px; /* Width of nav rail */
+}
+
+.loading,
+.error {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 3rem;
+  margin-left: 240px;
+  font-size: 1.1rem;
+  color: #6b7280;
+}
+
+.error {
+  color: #dc2626;
+}
+
+@media (max-width: 1200px) {
+  .mainContent {
+    grid-template-columns: 1fr;
+  }
+}
+

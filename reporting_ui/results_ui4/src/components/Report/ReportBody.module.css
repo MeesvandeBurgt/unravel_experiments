@@ -1,0 +1,93 @@
+.reportBody {
+  background: #ffffff;
+  padding: 3rem 4rem;
+  overflow-y: auto;
+  height: 100vh;
+}
+
+.content {
+  max-width: 100%;
+  line-height: 1.7;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0 0 2rem;
+  letter-spacing: -0.02em;
+}
+
+.section {
+  margin-bottom: 4rem;
+}
+
+.sectionTitle {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 1.5rem;
+  letter-spacing: -0.01em;
+}
+
+.questionTitle {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 1rem;
+  line-height: 1.4;
+}
+
+.questionDescription {
+  font-size: 1rem;
+  color: #6b7280;
+  margin: 0 0 2rem;
+  font-style: italic;
+}
+
+.themeSection {
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.themeSection:last-child {
+  border-bottom: none;
+}
+
+.themeTitle {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin: 0 0 1rem;
+}
+
+.themeDescription {
+  font-size: 1rem;
+  color: #374151;
+  margin: 0 0 1.5rem;
+  line-height: 1.7;
+}
+
+.implicationsBox {
+  background: #f3f4f6;
+  border-left: 3px solid #f59e0b;
+  padding: 1rem 1.5rem;
+  margin-top: 1rem;
+  border-radius: 4px;
+}
+
+.implicationsText {
+  font-size: 1rem;
+  color: #374151;
+  margin: 0;
+  line-height: 1.7;
+}
+
+.summaryText {
+  font-size: 1rem;
+  color: #374151;
+  margin: 0;
+  line-height: 1.7;
+}
+

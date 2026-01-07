@@ -1,0 +1,19 @@
+.contextPanel {
+  background: #f9fafb;
+  padding: 3rem 2rem;
+  overflow-y: auto;
+  height: 100vh;
+  border-left: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+}
+
+.contextContent {
+  position: relative;
+  min-height: 100%;
+}
+
+.contextBlock {
+  margin-bottom: 3rem;
+}
+

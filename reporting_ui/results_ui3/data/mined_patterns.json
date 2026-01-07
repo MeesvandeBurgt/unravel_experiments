@@ -1,0 +1,1903 @@
+{
+  "summary": {
+    "total_questions": 4,
+    "successfully_processed": 4,
+    "pattern_counts": {
+      "conditional": 41,
+      "tension": 40,
+      "driver": 43
+    }
+  },
+  "patterns_by_type": {
+    "conditional": [
+      {
+        "pattern_id": "pattern_1",
+        "pattern_description": "Transition anxiety pattern: when students are in the experience of preparing to move from study to work (preparing for transition to full-time work; preparing a portfolio), this experience drives motivations for clarity, actionable next steps and emotional coping (experiencing excitement/anxiety about the future; seeking clear next steps; seeking clarity on career fit). The co-occurrence shows WHY: the imminence of the transition makes abstract identity questions urgent — students want concrete workshops, step-plans and targeted skill-building to reduce uncertainty and convert values into marketable choices.",
+        "related_codes": [
+          "c154",
+          "c186",
+          "c185",
+          "c95",
+          "c14"
+        ],
+        "boundary_description": "Breaks down when students already have direct industry exposure, an established portfolio or mentoring (codes such as c156, c186 when paired with evidence of prior internships) — in those cases the urgent anxiety and need for basic next-steps are reduced and students instead seek advanced or specific opportunities rather than general orientation.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_2",
+        "pattern_description": "Conversations-and-feedback learning driver: experiences of talking with others (peer conversations; free conversations with professionals) function as the mechanism through which students learn about themselves — these experiences co-occur with motivations for feedback, critical reflection, and networking (valuing the role of feedback; recognizing value of feedback; seeking community support; wanting to learn from peers; desiring insights from others' experiences). WHY: interpersonal exchange surfaces blind spots, validates values and provides practical examples that students use to position themselves.",
+        "related_codes": [
+          "c23",
+          "c56",
+          "c171",
+          "c86",
+          "c102",
+          "c34",
+          "c4"
+        ],
+        "boundary_description": "Does not hold when students prefer solitary or spiritual reflection as the primary route to self-knowledge (e.g., interest in mindset/spiritual practices referenced separately) or when conversations produce conflicting signals that increase ambiguity (instances where reading/conversation 'made [students] more unclear'); in those cases conversations can overload rather than clarify.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_3",
+        "pattern_description": "Structured small-group coaching preference: students who want to develop their personal compass favor structured, hands-on, scaffolded formats that produce follow-up and measurable progress (desiring a structured learning experience; desiring structured activities; preferring hands-on learning; desire for personalized coaching; wanting clear next steps). WHY: structured formats transform vague self-reflection into practical experiments and deliverables (portfolios, step plans) that make identity-career alignment actionable.",
+        "related_codes": [
+          "c42",
+          "c82",
+          "c148",
+          "c125",
+          "c95",
+          "c127"
+        ],
+        "boundary_description": "Pattern weakens for participants who primarily want free exploration, rest or unstructured creative play (codes c80, c191, c137) or who rely on self-directed trial-and-error; in those cases rigid structure can feel restrictive or unnecessary.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_4",
+        "pattern_description": "Creative/hobby-based exploration as identity work: engagement in creative or leisure activities outside the curriculum (seeking creative activities; exploring new skills outside the curriculum; valuing productive leisure; desire to learn skills that can be replicated at home) acts as a low-stakes mechanism for self-discovery. WHY: creative leisure gives students space to experiment with skills, discover affinities/strengths and recharge, which clarifies preferences and supports professional identity formation without the pressure of formal evaluation.",
+        "related_codes": [
+          "c190",
+          "c110",
+          "c137",
+          "c121",
+          "c37"
+        ],
+        "boundary_description": "Does not apply when students prioritize immediate career-fit or credential-building (e.g., when preparing for job applications or perceiving limited time), or when creative activities are treated purely as downtime without reflective linkage to career choices.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_5",
+        "pattern_description": "Values-into-career alignment via critical reflection: when students express concern for balancing moral/pro-social aims with professional ambition (desiring a balance between professional and moral ambitions), they concurrently seek critical reflection skills and harsh feedback (desiring critical reflection skills; connecting with professors for guidance). WHY: clarifying the ethical dimension of one’s work requires external critique and mentor perspectives to translate values into concrete professional choices.",
+        "related_codes": [
+          "c46",
+          "c198",
+          "c71"
+        ],
+        "boundary_description": "Pattern is weaker for students focused primarily on autonomy or market-driven goals (codes such as c15 or participants emphasizing purely economic/value-driven career aims); for them moral-ambition alignment is deprioritized and reflective critique is sought less.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_6",
+        "pattern_description": "Portfolio/practical-skills linkage driving coaching needs: students engaged in concrete career-preparation activities (preparing a portfolio; preparing for transition) simultaneously express motivation to improve presentation and practical skills (desiring to improve presentation skills; wanting techniques for self-assurance). WHY: the tangible task of assembling a portfolio exposes deficits (presentation, storytelling, confidence) that motivate desire for targeted practice, mock interviews and iterative feedback.",
+        "related_codes": [
+          "c186",
+          "c188",
+          "c93",
+          "c95"
+        ],
+        "boundary_description": "Does not apply when students postpone portfolio work due to overwhelm or lack of clarity (instances coded as feeling overwhelmed by choices c101 or not knowing where to start); in those cases students often want orientation first (c14/c3) before tactical presentation training.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_7",
+        "pattern_description": "Community support reduces overwhelm and enables exploration: when students access community resources (peer interactions, industry contacts, professors) they report reduced uncertainty and more concrete action orientation (seeking community support in learning; desiring to connect with industry professionals; valuing peer interactions). WHY: social networks provide role models, referrals and concrete examples of career paths which turn abstract possibilities into plausible next steps.",
+        "related_codes": [
+          "c102",
+          "c39",
+          "c65",
+          "c71"
+        ],
+        "boundary_description": "Pattern fails for students who experience an overload of options from networks (reading/conversations that 'made [them] unclear') or when networks are homogenous and do not represent relevant career paths (e.g., students whose contacts are from different disciplinary backgrounds), leaving uncertainty intact (codes indicating feeling overwhelmed by choices c101).",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_1",
+        "pattern_description": "Experience-driven self-knowledge: students learn about their personal strengths and limits primarily through hands-on, creative experimentation rather than through abstract reflection alone. When students try new skill-based or creative activities (workshops, prototyping, craft or art classes, extracurricular courses) they encounter concrete task demands that reveal where they perform well and where they struggle, producing actionable insight about personal fit (e.g., preferring business aspects over graphic design). This explains why reflective statements about strengths/weaknesses co-occur with a motivation to seek creative activities — the creative activities serve as a mechanism that drives reflective learning about the self.",
+        "related_codes": [
+          "c177",
+          "c190"
+        ],
+        "boundary_description": "The pattern does not hold when students do not engage in actual practice (only discuss or reflect theoretically) or when the available activities are either outside a student's interest (e.g., spiritual/mindset activities some students avoid) or inaccessible/insufficiently taught (e.g., prototyping machines that are not accompanied by instruction). In those cases students may reflect without gaining clear evidence of fit or may want creative activities but cannot derive insight because of lack of access or relevance (illustrated by quotes noting disinterest in certain activities and lack of formal teaching on machines).",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_2",
+        "pattern_description": "Reinforcing career-orientation motivations: wanting clarity on career fit (which jobs suit me) and wanting clarity on how personal values translate into career implications co-occur and mutually reinforce a demand for concrete, actionable career guidance. Together these motivations drive students to value workshops, alumni stories, step-by-step plans and practical advice that translate values and self-knowledge into specific career choices and next steps. The co-occurrence is driven by students' uncertainty about risk and fit (e.g., entrepreneurship versus stable jobs) and by the need to convert abstract values into tangible opportunities or competitive advantages.",
+        "related_codes": [
+          "c14",
+          "c199"
+        ],
+        "boundary_description": "This pattern weakens when students already feel clear about their value set but still lack translation into opportunities (i.e., clarity of values does not guarantee clarity of implication), or when institutional career events are poorly matched to the discipline (career fairs with companies that do not align with students' study), or when resource constraints and risk aversion prevent students from pursuing the paths identified. In such cases, motivating clarity on values or career fit alone does not produce the desired vocational action.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_3",
+        "pattern_description": "Conditional integration: maximal personal-compass development occurs when experiential experimentation (creative, hands-on trials) is combined with career-oriented translation supports (workshops, alumni narratives, concrete step plans). Trial-and-error exposure reveals capabilities and preferences (why a student might prefer the business side over graphic design), while career-value workshops and alumni exemplars show how those insights map to real job paths and next steps. The combination explains WHEN self-discovery leads to actionable direction: when students both try and are shown how to translate results into career options.",
+        "related_codes": [
+          "c177",
+          "c190",
+          "c14",
+          "c199"
+        ],
+        "boundary_description": "The integrated pattern breaks down if any element is missing: if students only experiment without translation, they may know what they like but not how to make it a career; if students only receive career workshops without experiential trials, they may understand options conceptually but not know if they truly fit them. It also fails when students lack institutional access to meaningful trials or when career resources do not fit the discipline, or when individual risk constraints prevent trying pathways (examples in quotes where values are clear but implications remain unknown, or where prototyping instruction is absent).",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "pattern_1",
+        "pattern_description": "Near-graduation experiences of preparing for the transition to full-time work (c154) are driven by simultaneous feelings of excitement and anxiety about the future (c185). The imminent transition motivates concrete preparations (part-time work, portfolio work, seeking concrete next steps) because students fear unknowns (finances, workplace fit) yet are energized by opportunities; anxiety focuses attention on actionable preparation while excitement sustains engagement.",
+        "related_codes": [
+          "c154",
+          "c185"
+        ],
+        "boundary_description": "This pattern weakens or does not apply for students who already have clear mentorship, recent industry exposure, or targeted guidance (e.g., learning from industry professionals c156 or having specific internship experience). In those cases participants describe being more prepared or less anxious and focus on advanced choices rather than basic transition preparation.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_2",
+        "pattern_description": "Identified gaps in practical, curricular skills (notably 3D modeling, c96) directly drive strong motivation for hands-on, supported workshops (c97). Students articulate that lack of formal curriculum training makes them want short practical interventions with coaching so they can build usable skills quickly; the skill-gap acts as the causal trigger for preferring hands-on formats over lectures.",
+        "related_codes": [
+          "c96",
+          "c97",
+          "c148"
+        ],
+        "boundary_description": "This driver is less applicable for students who already self-initiate learning outside curriculum (c110) or who rely on peer learning (c32 / represented in dataset by peers learning code c32 proxies like c32 quote mentions). When students have already solved the gap through self-directed videos, friends, or external practice, the urgency for structured workshops declines.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_3",
+        "pattern_description": "A reinforcing motivation cluster links industry connections, networking events and community support (c70, c78, c102, often paired with valuing peer interactions c65). These motivations co-occur: wanting industry exposure increases desire for networking events, which is amplified by wanting a supportive community and peer learning. Together they push students toward activities that expose them to employers, alumni and classmates to reduce uncertainty about fit and opportunity.",
+        "related_codes": [
+          "c70",
+          "c78",
+          "c102",
+          "c65"
+        ],
+        "boundary_description": "This cluster breaks down when students prioritise personal rest/exploration (c80), or when participants report low participation and therefore perceive little value (c89). In those contexts students favor downtime or self-reflection over active networking, reducing the reinforcing effect of these motivations.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_4",
+        "pattern_description": "A tight co-occurrence between desires for personalised feedback, career advice and coaching (c8, c52, c125, c115) indicates that students’ portfolio and application problems are driven by the need for individualized, actionable critique. When students lack tailored feedback they feel stuck (uncertain which projects to present), so they seek one-on-one or small-group coaching to convert work into employable narratives and concrete next steps.",
+        "related_codes": [
+          "c8",
+          "c52",
+          "c125",
+          "c115"
+        ],
+        "boundary_description": "The pattern does not hold when large-scale or generic interventions are provided (broad lectures or one-off large workshops, tied to codes like c81 positive general view), or when students lack time or are overwhelmed by many choices (c101). In those situations personalised coaching is either unavailable or deprioritised and portfolio difficulties remain unaddressed.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_5",
+        "pattern_description": "Multicultural team tensions (c184) co-occur with active seeking of team-management tools and leadership methods (c194, c117). When students encounter cultural differences in group work, that condition triggers demand for explicit methods and tools to manage collaboration; culture-related friction explains why students ask for facilitated teamwork practice and leadership guidance.",
+        "related_codes": [
+          "c184",
+          "c194",
+          "c117"
+        ],
+        "boundary_description": "This conditional relationship is weaker where collaboration issues are framed as individual time-management or task-selection problems (codes referencing time / multitasking in quotes). If the dominant challenge is scheduling or personal time management rather than cross-cultural dynamics, requests shift to time-management or skill-building (not team-management), so the cultural → team-tools link is less relevant.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_6",
+        "pattern_description": "Self-reflection activities embedded in coursework or conversations (c2, c23) drive motivations to clarify career fit and values (c14, c3, c61). In other words, when students engage in reflective exercises and peer/professional conversations they are propelled to seek concrete clarity about which careers align with their values—reflection functions as the mechanism that translates experience into targeted career-seeking behaviour.",
+        "related_codes": [
+          "c2",
+          "c23",
+          "c14",
+          "c61",
+          "c3"
+        ],
+        "boundary_description": "This pattern does not obtain for students who report already having clear, actionable guidance from mentors or who feel prepared by prior targeted support (e.g., individual mentoring c71 or industry guidance c156). In those cases reflection is less the primary driver because external guidance has already produced clarity.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_7",
+        "pattern_description": "Portfolio development is both an experienced activity and a pain point: building a professional portfolio (c28) co-occurs with seeking practical job-application skills (c25) and frustration with the portfolio process (c114). The causal logic shows that the practical need to present work for jobs causes students to focus on portfolio creation, which in turn creates frustration when guidance and hands-on coaching are missing.",
+        "related_codes": [
+          "c28",
+          "c25",
+          "c114",
+          "c115"
+        ],
+        "boundary_description": "When students receive concrete coaching or workshop-based portfolio support (c115) or have reliable peer/professional examples (c156), the frustration and paralysis around portfolio creation diminishes. Conversely, the pattern persists where coaching is absent or where students report overwhelm from too many possible choices (c101).",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_1",
+        "pattern_description": "Social discomfort in professional settings (experience of social anxiety) functions as a driver for seeking more interpersonal learning and feedback opportunities. Students who report difficulty with corporate social situations (c76) link that experience to valuing interactive feedback and conversational learning (c86, c34) and to connecting with professors/peers (c71) as mechanisms to build confidence and networks that support career entry.",
+        "related_codes": [
+          "c76",
+          "c86",
+          "c34",
+          "c71"
+        ],
+        "boundary_description": "This pattern breaks down when interactions feel low-stakes or mediated (e.g., students reporting comfort talking to an AI or informal fairs), or when students already have supportive networks/part-time work that reduce anxiety. For example, some participants described feeling comfortable and open in the AI conversation or at company fairs (quotes where they say they could be open and comfortable), indicating that social anxiety does not drive feedback-seeking in those contexts.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_2",
+        "pattern_description": "Difficulties and active work on portfolios (experience: preparing or being frustrated with portfolios) drive a strong, specific motivation for personalized coaching and presentation skill development. Students preparing portfolios (c186) or frustrated by the process (c114) consistently request tailored portfolio guidance and presentation improvements (c115, c188, c8, c29) because portfolio work is time-consuming, ambiguous and judged by employers, so individualized feedback is perceived as high value to make trade-offs visible and actionable.",
+        "related_codes": [
+          "c186",
+          "c114",
+          "c115",
+          "c188",
+          "c8",
+          "c29"
+        ],
+        "boundary_description": "This driver is weaker when students already have concrete portfolio experience or institutional support (e.g., participants who have built portfolios through projects or collaborated with companies), or when students prefer peer-based or self-directed learning. Quotes show some students have built portfolios or are self-teaching skills, reducing need for one-to-one coaching.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_3",
+        "pattern_description": "Identified technical or practical skill gaps (experience: missing 3D modelling, programming, practical production skills) create a preference for hands-on, workshop-style learning and structured practice. When students perceive curriculum gaps (c96, c134, c110, c129) they request practical workshops and repeatable skill sets (c97, c148, c121, c104) because such formats allow rapid acquisition, replication at home and direct transfer to professional tasks.",
+        "related_codes": [
+          "c96",
+          "c134",
+          "c110",
+          "c129",
+          "c97",
+          "c148",
+          "c121",
+          "c104"
+        ],
+        "boundary_description": "Pattern does not hold for students who already self-teach effectively or who feel able to discover skills via ad-hoc resources; several quotes describe students fixing needs themselves (searching videos, taking courses), indicating hands-on workshops are less necessary for self-directed learners or when the curriculum already provides the skill.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_4",
+        "pattern_description": "Anticipation of the transition to full-time work produces mixed emotions and drives demand for concrete, actionable career planning. Students preparing for the transition (c154) experience both excitement and anxiety (c185, c27) and therefore request clear outcomes and stepwise guidance (c162), structured learning formats (c42) and practical experiences (c170) to lower uncertainty and make the next steps tangible.",
+        "related_codes": [
+          "c154",
+          "c185",
+          "c27",
+          "c162",
+          "c42",
+          "c170"
+        ],
+        "boundary_description": "This relationship is weaker for participants who already have part-time jobs, internships or mentors (quotes indicate some students work part-time or have mentors they can ask), or for students who accept trial-and-error as sufficient preparation; in those cases the desire for stepwise workshops or concrete handbooks is reduced.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_5",
+        "pattern_description": "Clusters of personalized-support motivations co-occur and reinforce one another: desire for individualized feedback (c8), career advice from professionals (c52), and personalized coaching (c125) are mutually supportive drivers that together form a single demand for close, professional mentorship. When present together, they indicate students expect help that both improves specific projects and maps those projects to job opportunities.",
+        "related_codes": [
+          "c8",
+          "c52",
+          "c125",
+          "c4",
+          "c71"
+        ],
+        "boundary_description": "The reinforcing effect weakens when students prefer scalable formats (lectures, downloadable resources) or peer learning; some quotes show students valuing lectures or downloadable materials as acceptable alternatives, or preferring group discussion formats instead of one-on-one mentorship due to capacity constraints.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_6",
+        "pattern_description": "When students feel overwhelmed by the breadth of career choices (experience: feeling overwhelmed, c101) they explicitly prefer structured, interactive formats that produce concrete outputs (c42, c82, c162) and confidence-building techniques (c93). Structure reduces paralysis by providing handholds, clear exercises and follow-up tasks that convert reflection into action.",
+        "related_codes": [
+          "c101",
+          "c42",
+          "c82",
+          "c162",
+          "c93"
+        ],
+        "boundary_description": "Pattern is not observed for students who value open-ended, free-form conversations or philosophical debates (some quotes show students craving free conversations with inspiring people); in those cases structure may feel restrictive and not preferred.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_7",
+        "pattern_description": "Tension between professional ambition and moral/ethical ambitions (c46) drives a demand for critical reflection skills and feedback (c198, c199). Students worried about aligning values with career choices use reflective feedback and critical discussion formats to resolve whether career paths serve ethical aims or simply ambition, seeing reflection as necessary to translate values into competitive advantages.",
+        "related_codes": [
+          "c46",
+          "c198",
+          "c199",
+          "c14"
+        ],
+        "boundary_description": "This pattern is less salient for students focused primarily on practical skill acquisition or entrepreneurship where immediate employability and autonomy (c15, c129) dominate; in those contexts ethical debates are secondary and reflective formats are deprioritized.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_8",
+        "pattern_description": "Multicultural team tensions and perceived gaps in collaborative experience (c184, c157) trigger requests for concrete team-management tools and practical teamwork experiences (c194, c170, c117). Students who note cultural differences or weak experience with cross-discipline collaboration seek workshops and tools to manage team dynamics and to practice leadership methods in pressured, real-world-like settings.",
+        "related_codes": [
+          "c184",
+          "c157",
+          "c194",
+          "c170",
+          "c117"
+        ],
+        "boundary_description": "This driver does not appear when students report stable, functioning teams or when collaboration experience is already strong (some quotes describe existing part-time work or project experience), and it is attenuated where students prioritize individual skills or technical workshops over team-management training.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "pattern_1",
+        "pattern_description": "Technical skill gaps in prototyping and 3D tooling (experience of limited 3D-modeling instruction) drive a clear demand for hands‑on, tool‑focused workshops and support. Students who report lacking instruction in Solidworks/Blender or in PEMD/machining (experience) express motivation for guided practical sessions (hands‑on workshops, small‑group coaching), desire to learn specific tools and replicable workflows, and want training that yields immediately usable skills for portfolios and employability. The co‑occurrence pattern indicates the experience of missing tool training explains why students prefer applied, scaffolded sessions over lectures.",
+        "related_codes": [
+          "c96",
+          "c97",
+          "c163",
+          "c148",
+          "c121"
+        ],
+        "boundary_description": "This pattern weakens when students already possess tool experience or prefer autonomous self‑study: some participants explicitly state they already use/know Solidworks or KeyShot or can self‑find tutorials (e.g., quotes noting personal experience with KeyShot/Solidworks or that they 'fix it' by searching videos). It also does not hold for students who judge 3D modeling irrelevant to their track (a participant remarking 'I don't think I need 3D modeling anymore').",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "pattern_2",
+        "pattern_description": "Struggles with portfolio creation (experience: frustration, active preparation) drive motivation for concrete, coached interventions that produce tangible outcomes. Where students feel overwhelmed selecting projects or organizing narratives, they ask for guided portfolio coaching, inspirational examples, and workshops that produce a physical or finished portfolio item. Co‑occurrence of portfolio frustration/preparation with desires for coaching, inspiration, presentation skills and tangible products shows the experience explains the demand for concrete, mentor‑led activities that map skills to marketable artifacts.",
+        "related_codes": [
+          "c114",
+          "c186",
+          "c115",
+          "c128",
+          "c29",
+          "c113",
+          "c188"
+        ],
+        "boundary_description": "Pattern does not apply when students already have built portfolios or relevant internship experience (quotes indicate some students have substantial portfolios or company collaborations), or when students prefer informal peer help. In those cases, the urgency for formal coached workshops is reduced and students rely on self‑directed or peer‑based portfolio development.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "pattern_3",
+        "pattern_description": "Anxiety and uncertainty about the transition to professional life (experience: preparing for transition, feeling excited/anxious) drive a demand for career‑facing skills and structured career supports: career counseling, employer expectations, networking opportunities, and concrete next steps. Students nearing graduation who report unfamiliarity with job roles or employer expectations co‑occur with motivations for career counseling, industry networking events, and learning from professionals — indicating the emotional/experiential uncertainty explains why students prioritize actionable career guidance over abstract programming of skills.",
+        "related_codes": [
+          "c154",
+          "c185",
+          "c73",
+          "c70",
+          "c78",
+          "c156",
+          "c95",
+          "c36"
+        ],
+        "boundary_description": "This pattern breaks down for students who already have mentors, clear trajectories, or are pursuing academic paths (quotes where a student has a mentor and a defined PhD plan, or expresses confidence in existing preparation). For those, general career counseling/networking is less salient and they prefer discipline‑specific or research‑focused guidance.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "pattern_4",
+        "pattern_description": "A pronounced preference for structured, hands‑on, and replicable learning (motivation for structured Synergy Week modules, small‑group coaching, and take‑home practice) drives demand for workshops that combine active practice, follow‑up tasks, and clear next steps. Co‑occurrences show students want small cohorts, ongoing sessions (not one‑offs), clear handouts/step plans, and skills that can be reproduced at home — the experience of time pressures and competing commitments explains why learners favor concise, scaffolded paths to competence.",
+        "related_codes": [
+          "c42",
+          "c82",
+          "c148",
+          "c97",
+          "c121",
+          "c95",
+          "c134"
+        ],
+        "boundary_description": "Pattern weakens when students prefer informal or peer‑based learning (some say they learn from friends or self‑teach rather than formal courses) or when workshops are oversubscribed/one‑off (frustration with limited availability). In those conditions structured workshop offers may demotivate or fail to reach those students.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "pattern_5",
+        "pattern_description": "Perceived gaps in soft skills and team management (experience: difficulty with presentation, team dynamics, multicultural collaboration) drive motivations for leadership, communication, presentation, and team‑management training. Co‑occurring motivations for leadership methods, tools for team management, effective communication, and techniques for self‑assurance indicate students see soft skills as essential complements to technical ability for employability and project work.",
+        "related_codes": [
+          "c117",
+          "c194",
+          "c44",
+          "c93",
+          "c25",
+          "c71",
+          "c130"
+        ],
+        "boundary_description": "This pattern does not uniformly apply when students prioritize highly specialized academic or technical trajectories (some state academic/PhD preparation or discipline‑specific research skills take precedence) or when students feel soft skills are less measurable or are already developing them through work/volunteering; in such cases demand for formal soft‑skill workshops is lower.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "pattern_1",
+        "pattern_description": "Skills gaps in practical design tools (experience of lacking 3D/modeling skills) drive a clear preference for hands-on, tool-specific workshops where students can practice with guidance and produce replicable outcomes. Participants who mention gaps in Solidworks/Blender or limited prototyping access (c96, c163) pair that experience with wanting supported, practical sessions (c97, c110) and the ability to reproduce the skill at home (c121). The underlying why: students see these workshops as a direct mechanism to close curriculum gaps and gain immediately usable competencies.",
+        "related_codes": [
+          "c96",
+          "c163",
+          "c97",
+          "c110",
+          "c121"
+        ],
+        "boundary_description": "Pattern weakens for students who already have tool proficiency or established mentorship (quotes where participants say they are already prepared or have mentors; e.g., some say 'I have already got prepared' — conv_8301..._18 / c36). It also breaks down when scheduling or resource constraints make hands-on formats impractical (time conflicts or limited workshop capacity — c122, c169; e.g., pottery scheduling too tight conv_3101..._10).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_2",
+        "pattern_description": "Students strongly prefer small-group, project-based workshops that combine collaborative learning with tangible outputs and social/enjoyable elements. Motivation codes for collaborative learning and problem-solving (c107, c145) co-occur with desires for tangible takeaways (c113), productive/leisurely enjoyment (c137), and alignment of personal interest with activities (c139, c120). The why: creating an artifact or deliverable in a small team both teaches skills and provides a fun, socially engaging reward that feels like productive time off from routine study.",
+        "related_codes": [
+          "c107",
+          "c145",
+          "c113",
+          "c137",
+          "c139",
+          "c120"
+        ],
+        "boundary_description": "This pattern collapses when formats are large, lecture-based, or overly formal — students explicitly reject long lectures and non-interactive feedback circles (e.g., dislike of 'very serious activities' and preference for interactive sessions — c108, conv_8801..._17). It also fails when workshops are oversubscribed or capacity-limited (c169; participants demotivated when they repeatedly cannot register).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_3",
+        "pattern_description": "Uncertainty about career fit and project presentation (experiences of unclear next steps or struggling with portfolios) drives demand for personalized coaching and actionable feedback. Experience codes about preparing portfolios or not knowing how to start (c186, c25, c16/c? reflected in quotes) co-occur with motivations for individualized guidance (c125), portfolio development help (c115), valuing feedback (c171, c86), and the need for clear next steps (c95). The why: personalized coaching translates personal values and project artifacts into concrete career-relevant choices and immediate actions.",
+        "related_codes": [
+          "c186",
+          "c25",
+          "c125",
+          "c115",
+          "c171",
+          "c95"
+        ],
+        "boundary_description": "Pattern does not apply to students who already have clarity, mentors, or practical experience (quotes where students report being able to find mentors or having relevant prior experience — conv_8301..._16, conv_0001..._11). It also weakens when support is only one-off and lacks follow-up; participants ask for ongoing/cohort coaching rather than a single session (preference for multi-session or small-group coaching — conv_8801..._15).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_4",
+        "pattern_description": "When students want to understand employer expectations or explore career pathways, they seek low-barrier industry connections and networking events that mix informal conversation with exposure to professional roles. Motivation for industry connections and networking (c70, c78) co-occurs with valuing community support (c102), peer interactions (c65) and practical job-market guidance (c36). The why: direct contact with alumni/professionals makes abstract career possibilities concrete and provides actionable leads and advice.",
+        "related_codes": [
+          "c70",
+          "c78",
+          "c102",
+          "c65",
+          "c36"
+        ],
+        "boundary_description": "Ineffective when industry events are generic, heavily sponsored, or misaligned with students' disciplines (quotes criticizing 'sponsored' or unrelated booths — conv_9501..._8). Also less valuable for students who already have personal industry contacts or targeted mentorship (conv_8301..._16). Logistical constraints (capacity, event design) further reduce usefulness (c169).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_5",
+        "pattern_description": "Anxiety about interviews and public presentation drives preference for interactive, practice-based formats (mock interviews, live feedback, and conversational interview simulations). Motivations for interactive interviews and improved presentation skills (c174, c188) co-occur with experiences of social anxiety in formal settings (c76) and valuing feedback (c171/c86). The why: practicing in a low-stakes, interactive setting reduces anxiety and builds measurable soft skills that are hard to develop through passive formats.",
+        "related_codes": [
+          "c174",
+          "c188",
+          "c76",
+          "c171",
+          "c86",
+          "c25"
+        ],
+        "boundary_description": "Pattern weakens when substitute formats are non-human or poorly simulated (participants found AI-driven interviews less natural/more awkward — conv_3101..._28/30) or when formats are one-off without follow-up. It also may not apply to those already comfortable with interviews or who prefer purely informational sessions rather than practice (some participants report being prepared already — conv_8301..._18).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_6",
+        "pattern_description": "Students balance desire for structure and clear outcomes with the need to ‘recharge’ during Synergy Week: many want structured workshops that yield concrete next steps and replicable skills (c42, c82, c95, c121, c113), but concurrently value downtime and activities that provide a mental break (c191, c111, c80). The why: structured formats maximize perceived learning return and transferability, while breaks/less-serious activities are necessary to avoid burnout and maintain engagement.",
+        "related_codes": [
+          "c42",
+          "c82",
+          "c95",
+          "c121",
+          "c113",
+          "c191",
+          "c111",
+          "c80"
+        ],
+        "boundary_description": "Pattern does not hold when Synergy Week is overloaded with only intense, serious sessions — participants explicitly request a mix of serious and fun (c108) and note value in having unstructured time to explore (c80, conv_1301..._37). It also fails where scheduling constraints prevent participation in structured sessions or where students prefer purely leisure recharge without formal activities.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_1",
+        "pattern_description": "When students perceive gaps in practical, technical skills (e.g., 3D modeling, prototyping, programming), they are motivated to join hands-on workshops that combine guided support, small-group coaching, and structured follow-up so they can practice during the session and replicate skills at home. The experiential gap (feeling undertrained) drives a preference for multi-session or coached formats rather than one-off lectures.",
+        "related_codes": [
+          "c96",
+          "c97",
+          "c112",
+          "c121",
+          "c129",
+          "c63",
+          "c42",
+          "c82"
+        ],
+        "boundary_description": "This pattern breaks down when students face time or capacity constraints or already have accessible mentors/resources. Participants explicitly note scheduling limits or full workshops (conv_3101k7py2h9veekvh281hk1p90wb_10; conv_6901k7vn2m6wff78qdcc9m1w18eq_13; conv_8801k7py4t2bfj4rzqqv6ynp06d9_16) which reduce uptake of multi-session hands-on formats. It also does not apply when a student already has personal guidance/mentor (conv_8301k85q3kgpehp91ajv8xtpex05_16) or when a student would prefer a concise lecture/PPT to distribute resources rather than attending practice sessions (conv_8301k85q3kgpehp91ajv8xtpex05_26).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_2",
+        "pattern_description": "Students seeking career clarity and stronger employability respond to combined formats that offer (a) storytelling and examples from alumni/professionals, (b) concrete coaching to improve portfolios/CVs, and (c) step-by-step action plans. The experience of self-discovery through conversations (engaging with others' journeys) motivates attendance at interactive career/portfolio workshops that produce immediate, actionable outputs.",
+        "related_codes": [
+          "c4",
+          "c125",
+          "c28",
+          "c71",
+          "c14",
+          "c199"
+        ],
+        "boundary_description": "This driver is weakened when events are passive or lecture-only (students ask for interactive, practice-based formats; conv_8801k7py4t2bfj4rzqqv6ynp06d9_17) or when students already possess portfolios/industry exposure (conv_0201k84267hgemh92fpvf9h1rf1x_11; conv_8301k85q3kgpehp91ajv8xtpex05_16). It also fails when the workshop lacks concrete takeaways or follow-through (participants value a clear step plan and coaching; absence of such output reduces perceived value, e.g., conv_9501k7q7wqghfyvay23y59ckjhmj_19).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_3",
+        "pattern_description": "Short, creative, social workshops that produce a tangible takeaway (e.g., jewelry, pottery) and are easy to replicate at home are strong engagement drivers. The combination of fun/social interaction and quick, hands-on learning increases willingness to participate, especially when paired with a minimal time investment and an opportunity to connect with peers.",
+        "related_codes": [
+          "c120",
+          "c108",
+          "c121",
+          "c63",
+          "c82",
+          "c42"
+        ],
+        "boundary_description": "This pattern does not hold when students' schedules are tight or when workshops require long-term commitments (conv_3101k7py2h9veekvh281hk1p90wb_10 notes pottery needs planning). It also weakens when capacity is limited and popular fun workshops fill up (conv_6901k7vn2m6wff78qdcc9m1w18eq_13; conv_8801k7py4t2bfj4rzqqv6ynp06d9_16), causing frustration and reduced re-engagement.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_4",
+        "pattern_description": "When students experience team friction (multicultural tensions, uneven contribution, time-management problems), they are motivated by interactive, practice-based leadership and teamwork workshops that let them try methods in small teams and receive real-time guidance. Experiencing those team issues predicts attendance at simulation-based, facilitated group sessions to build tools for team management.",
+        "related_codes": [
+          "c117",
+          "c194",
+          "c170",
+          "c184",
+          "c82"
+        ],
+        "boundary_description": "The pattern breaks down if formats are non-interactive (lecture-only) or lack practical enactment—students explicitly ask for trial-and-error group exercises rather than passive instruction (conv_3101k7py2h9veekvh281hk1p90wb_24; conv_8301k85q3kgpehp91ajv8xtpex05_12). It also applies less to students who already have effective mentors or established team practices (conv_8301k85q3kgpehp91ajv8xtpex05_16).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "pattern_5",
+        "pattern_description": "Structured formats, personalized feedback/coaching, and peer/professional narratives co-occur as mutually reinforcing drivers: structured sessions (clear frameworks, handbooks) increase perceived usefulness of personalized coaching and alumni stories, and together they produce actionable outcomes (concrete assignments, stepplans) that sustain learning beyond Synergy Week.",
+        "related_codes": [
+          "c42",
+          "c82",
+          "c125",
+          "c4",
+          "c198",
+          "c199"
+        ],
+        "boundary_description": "This reinforcing cluster loses power when interaction quality is low (format feels artificial or non-human) or when sessions are one-off without follow-up. Participants critique interview/interactive tools that feel non-human (conv_3101k7py2h9veekvh281hk1p90wb_28; conv_3101k7py2h9veekvh281hk1p90wb_30) and call for ongoing, scheduled follow-ups rather than single events (conv_8801k7py4t2bfj4rzqqv6ynp06d9_15). Limited capacity and scheduling stress (c169, c122) also prevent this synergy from forming in practice.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      }
+    ],
+    "tension": [
+      {
+        "pattern_id": "tension_1",
+        "tension_type": "opposing_values",
+        "pattern_description": "Students simultaneously value time for personal exploration, rest and low-pressure creative experiences, but also feel pressure to use Synergy Week for concrete career-preparation and professionalization (portfolio, CV, job steps). These aims pull them in opposite directions about how the week should be used.",
+        "related_codes": [
+          "c80",
+          "c191",
+          "c87",
+          "c42",
+          "c95",
+          "c154",
+          "c73"
+        ],
+        "evidence": "Participants describe wanting a break and time for personal exploration (quotes: conv_1301k7z4nxbfe0cvzvscqbbff3mx_49; conv_0201k84267hgemh92fpvf9h1rf1x_17; conv_3101k7py2h9veekvh281hk1p90wb_2) while also asking for structured, career-focused workshops and clear next steps for professional growth (quotes: conv_2201k7z1bpwxe6srp0s531greger_14; conv_9501k7q7wqghfyvay23y59ckjhmj_20; conv_0201k84267hgemh92fpvf9h1rf1x_2). Co-occurrence patterns show many participants linking preparation/transition codes (c154, c95, c42, c73) to career anxiety and actionable needs, highlighting the trade-off between recuperative exploration and targeted professional development.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_2",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Students weigh pursuing autonomy/entrepreneurial or personally driven paths against choosing stable, conventional employment — a trade-off between independence and security in career strategy.",
+        "related_codes": [
+          "c15",
+          "c126",
+          "c154",
+          "c14",
+          "c185"
+        ],
+        "evidence": "Interviewees explicitly contrast autonomy/entrepreneurial desires with concerns about stability and readiness for work (conv_0001k7hn2xgyfs4r0jhrbfcxexzv_16 discusses entrepreneurship vs safety; conv_8201k80ds1f6ed0sdsnw2q2t8t87_13 notes uncertainty about non-9-to-5 options). Co-occurrence of transition and future-oriented codes (c154 with motivational codes about future excitement/anxiety c185) highlights participants navigating these competing strategies when forming a personal compass.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_3",
+        "tension_type": "tension_point",
+        "pattern_description": "Preference for highly personalized, one-on-one coaching and feedback versus the practical need for scalable group formats (lectures/workshops/handbooks) — a tension about learning format and depth of support.",
+        "related_codes": [
+          "c125",
+          "c71",
+          "c4",
+          "c42",
+          "c82",
+          "c34"
+        ],
+        "evidence": "Participants state a clear preference for one-on-one coaching and personal feedback (conv_8801k7py4t2bfj4rzqqv6ynp06d9_15; conv_0001k7hn2xgyfs4r0jhrbfcxexzv_26) while recognizing capacity constraints and recommending scalable solutions (conv_8301k85q3kgpehp91ajv8xtpex05_28 suggests handbooks/modules; conv_8301k85q3kgpehp91ajv8xtpex05_26 discusses lectures/PPT distribution). Co-occurrence patterns linking mentorship/professor contact (c71, c34) with structured learning (c42, c82) show participants alternate between demanding deep personalization and accepting group-based formats as realistic.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_4",
+        "tension_type": "opposing_values",
+        "pattern_description": "Moral/ethical ambition (design for the world) competes with professional ambition and market-driven incentives — students struggle to reconcile wanting to 'do good' with earning a living and professional advancement.",
+        "related_codes": [
+          "c46",
+          "c199",
+          "c71"
+        ],
+        "evidence": "Several participants explicitly articulate the need to balance moral ambition and professional ambition (conv_1301k7vyhh3pfnzatx7v5dbv93pg_2; conv_1301k7vyhh3pfnzatx7v5dbv93pg_11; conv_1301k7vyhh3pfnzatx7v5dbv93pg_21). Co-occurrence links between ethics/moral-ambition codes and desires for critical reflection or industry guidance (e.g., c46 with c198 and c71 in the dataset) point to practical tensions: wanting ethical decision-making and also concrete career advice/networking that may encourage market compromises.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_5",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Desire for creative, personally fulfilling leisure/skill activities (productive leisure and hobbies) competes with the need to build employable, career-oriented artifacts and skills (portfolios, presentation, practical tools).",
+        "related_codes": [
+          "c137",
+          "c68",
+          "c190",
+          "c129",
+          "c186",
+          "c188"
+        ],
+        "evidence": "Participants value hobbies and creative workshops as self-exploration and recharging (conv_3101k7py2h9veekvh281hk1p90wb_11; conv_6301k7v6j7gwfwf91kpavsp4c9xn_6; conv_3101k7py2h9veekvh281hk1p90wb_9) but also report pressure to prepare portfolios and presentation skills that directly affect employability (conv_2201k7z1bpwxe6srp0s531greger_11; conv_8201k80ds1f6ed0sdsnw2q2t8t87_14). Strong co-occurrence of portfolio-related codes (c186 with c188) shows participants juggling time and priorities between enjoyable creative pursuits and consequential career-building activities.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_6",
+        "tension_type": "opposing_values",
+        "pattern_description": "Students oscillate between wanting open-ended self-reflection and exploratory experiences (contemplation, conversations) and wanting structured, actionable guidance with clear next steps — reflection versus resolution.",
+        "related_codes": [
+          "c126",
+          "c23",
+          "c37",
+          "c95",
+          "c42"
+        ],
+        "evidence": "Many participants highlight the value of reflective conversations and discovery (conv_0001k7hn2xgyfs4r0jhrbfcxexzv_3; conv_0001k7hn2xgyfs4r0jhrbfcxexzv_21; conv_1301k7z4nxbfe0cvzvscqbbff3mx_7) while also asking for concrete, stepwise guidance and clear follow-up actions from workshops (conv_2201k7z1bpwxe6srp0s531greger_14; conv_9501k7q7wqghfyvay23y59ckjhmj_20). Co-occurrence links between reflective experience codes and practical guidance codes (e.g., c2/c14, c42/c95) indicate participants move between valuing introspective sense-making and needing tangible plans, creating a tension in preferred workshop design and outcomes.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_1",
+        "tension_type": "opposing_values",
+        "pattern_description": "Creative self-exploration and skill-play (pursuing diverse creative activities) versus pursuing clear career fit and stable, career-aligned choices.",
+        "related_codes": [
+          "c190",
+          "c14",
+          "c199"
+        ],
+        "evidence": "Students explicitly ask for creative, non-study activities and hands-on workshops (c190: conv_3101k7py2h9veekvh281hk1p90wb_1; conv_8201k80ds1f6ed0sdsnw2q2t8t87_23; conv_8801k7py4t2bfj4rzqqv6ynp06d9_14) while at the same time others emphasize the need to know which roles fit their values and to weigh stability vs autonomy (c14/c199: conv_0001k7hn2xgyfs4r0jhrbfcxexzv_7, _16, _11; conv_9501k7q7wqghfyvay23y59ckjhmj_7, _19, _20; conv_8801k7py4t2bfj4rzqqv6ynp06d9_5). These positions conflict when students must choose between time/effort for exploratory creative experiences and time/effort toward explicit career mapping or safer career paths.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_2",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Learning-by-doing (trial-and-error, trying many activities) versus structured career guidance and concrete steps to identify fit (reflection alone vs external, actionable guidance).",
+        "related_codes": [
+          "c177",
+          "c190",
+          "c14"
+        ],
+        "evidence": "Some students describe discovering strengths/limits through experimenting and courses (c177/c190: conv_8801k7py4t2bfj4rzqqv6ynp06d9_3; conv_8201k80ds1f6ed0sdsnw2q2t8t87_1; conv_8801k7py4t2bfj4rzqqv6ynp06d9_2), while others ask for workshops, lectures, and step-by-step plans to determine career fit (c14: conv_9501k7q7wqghfyvay23y59ckjhmj_19, _20; conv_8801k7py4t2bfj4rzqqv6ynp06d9_4). The tension appears as a trade-off between investing in open-ended experimentation and investing in structured, time‑bounded guidance to reach career decisions.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_3",
+        "tension_type": "tension_point",
+        "pattern_description": "Exploration for self-knowledge (broad experimentation and creative pursuits) versus targeted development of a competitive advantage informed by values (breadth vs depth).",
+        "related_codes": [
+          "c190",
+          "c177",
+          "c199"
+        ],
+        "evidence": "Participants value trying many creative/skill-based activities to learn about preferences and limits (c190/c177: conv_3101k7py2h9veekvh281hk1p90wb_1; conv_8801k7py4t2bfj4rzqqv6ynp06d9_3; conv_8201k80ds1f6ed0sdsnw2q2t8t87_1) but also want to know what their values imply for career advantage and how to leverage them (c199: conv_0001k7hn2xgyfs4r0jhrbfcxexzv_11; conv_0001k7hn2xgyfs4r0jhrbfcxexzv_7). This creates a tension about whether to remain broad and exploratory or to concentrate on developing specific strengths aligned with perceived competitive advantage.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "tension_1",
+        "tension_type": "opposing_values",
+        "pattern_description": "Autonomy and self-directed career exploration versus desire for structured guidance and clear next steps (students want independence but also ask for concrete, scaffolded help).",
+        "related_codes": [
+          "c15",
+          "c42",
+          "c95"
+        ],
+        "evidence": "Participants express a strong value for autonomy (c15: 'Levels of autonomy, those kinds of things.' conv_0001k7hn2xgyfs4r0jhrbfcxexzv_5) while simultaneously requesting structured, actionable guidance (c42, c95: requests for workshops with clear follow-up steps and concrete next steps; conv_2201k7z1bpwxe6srp0s531greger_16, conv_1301k7vyhh3pfnzatx7v5dbv93pg_38). Co-occurrence patterns show many students asking for 'clear next steps' or structured workshops even as they describe valuing independence, indicating navigation between self-direction and need for scaffolding.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_2",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Time for personal exploration and recharge (unstructured, restorative activities) competes with pressure to use Synergy Week for concrete skill-building and portfolio/job preparation.",
+        "related_codes": [
+          "c80",
+          "c28",
+          "c115"
+        ],
+        "evidence": "Some students emphasize using Synergy Week as downtime or personal exploration (c80: 'Synergy Week was more like recharging and having my own time.' conv_1301k7z4nxbfe0cvzvscqbbff3mx_49), while others push for focused portfolio development and portfolio coaching (c28, c115: requests for portfolio workshops and guidance; conv_3101k7py2h9veekvh281hk1p90wb_20, conv_0201k84267hgemh92fpvf9h1rf1x_12). This creates a trade-off in program design between restorative/unstructured formats and intensive, outcomes-focused activities.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_3",
+        "tension_type": "opposing_values",
+        "pattern_description": "Moral/ethical purpose in design (working for societal good) versus professional ambition and practical career outcomes (jobs, income, industry fit).",
+        "related_codes": [
+          "c46",
+          "c70"
+        ],
+        "evidence": "Students explicitly articulate a need to balance moral ambition with professional ambitions (c46: detailed reflections about balancing ethical aims and career goals; conv_1301k7vyhh3pfnzatx7v5dbv93pg_11, conv_1301k7vyhh3pfnzatx7v5dbv93pg_21). At the same time many ask for industry connections and concrete routes into companies (c70: 'I think it's nice if university can offer some industry connections' conv_1301k7z4nxbfe0cvzvscqbbff3mx_11). The tension emerges when students must choose between roles that maximize purpose versus those that maximize stability/networking/industry alignment.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_4",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Personalized one-on-one coaching (deep, tailored support) versus scalable group workshops and events (efficient but less individualized).",
+        "related_codes": [
+          "c125",
+          "c82",
+          "c73"
+        ],
+        "evidence": "Several participants state a preference for one-on-one coaching or small-group, recurring feedback (c125: 'Één op één coaching zou ik eigenlijk het allerfijnst vinden' conv_8801k7py4t2bfj4rzqqv6ynp06d9_15) while others propose workshops, lectures and larger events as practical formats to reach many students (c82/c73: requests for structured activities and career counseling workshops; conv_2201k7z1bpwxe6srp0s531greger_16, conv_1301k7z4nxbfe0cvzvscqbbff3mx_19). This is a trade-off between depth of impact per student and breadth/feasibility for organizers.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_5",
+        "tension_type": "opposing_values",
+        "pattern_description": "Desire for a social, collaborative work environment versus experienced or anticipated social anxiety in corporate / professional settings.",
+        "related_codes": [
+          "c24",
+          "c76"
+        ],
+        "evidence": "Students value social workplaces and peer interactions as important for satisfaction and learning (c24: 'Ik denk dat ik een sociale omgeving op de werkvloer belangrijk vind.' conv_0201k84267hgemh92fpvf9h1rf1x_4) but some report social anxiety or difficulty adapting to corporate social norms (c76: 'If you have social anxiety, it's going to be really difficult to get used to the corporate environment.' conv_1301k7z4nxbfe0cvzvscqbbff3mx_29). This reveals a tension where students want sociable teams but fear or experience barriers to participating fully.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_6",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Preference for hands-on, practical workshops and making tangible artefacts versus preference for deep, critical discussions and reflective debate about design's role.",
+        "related_codes": [
+          "c148",
+          "c9"
+        ],
+        "evidence": "Some participants repeatedly ask for hands-on workshops and skill-based sessions (c148: requests for jewelry, pottery, Solidworks or prototyping workshops; conv_3101k7py2h9veekvh281hk1p90wb_11, conv_0201k84267hgemh92fpvf9h1rf1x_15, conv_8801k7py4t2bfj4rzqqv6ynp06d9_14). Others ask for in-depth, philosophical or critical discussions about design and values (c9: 'I would actually want to be more confident... debates and discussions about deep topics' conv_0001k7hn2xgyfs4r0jhrbfcxexzv_29). The tension is programming choice: practical experiential learning vs conceptual, critical discourse.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_7",
+        "tension_type": "opposing_values",
+        "pattern_description": "Desire for immediate employability and industry networking (short-term career readiness) versus pursuit of longer-term, exploratory or academic paths (e.g., PhD or entrepreneurial autonomy).",
+        "related_codes": [
+          "c70",
+          "c83"
+        ],
+        "evidence": "Multiple students request industry networking, contacts, and help finding internships/companies (c70: conv_1301k7z4nxbfe0cvzvscqbbff3mx_11, conv_9501k7q7wqghfyvay23y59ckjhmj_20). Others conceive of longer-term academic or entrepreneurial routes (PhD, autonomy) and emphasize different metrics of success (quotes describing PhD ambitions and entrepreneurship trade-offs; conv_8301k85q3kgpehp91ajv8xtpex05_14, conv_0001k7hn2xgyfs4r0jhrbfcxexzv_16). Participants navigate between preparing for immediate job-market fit and investing in long-term exploratory/academic trajectories. (Note: c83 is not present as a code id in the code list; this pattern references the broader tension between c70 and participants' expressed PhD/entrepreneurship goals in quotes.)",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_1",
+        "tension_type": "opposing_values",
+        "pattern_description": "Autonomy and self-directed career paths versus desire for structured, guided learning and concrete frameworks for career preparation.",
+        "related_codes": [
+          "c15",
+          "c42"
+        ],
+        "evidence": "Some students emphasize autonomy and entrepreneurial freedom (e.g., conv_0001k7hn2xgyfs4r0jhrbfcxexzv_16 describing risks of entrepreneurship and valuing autonomy), while others ask explicitly for a clear, structured learning experience and stepwise guidance (e.g., conv_2201k7z1bpwxe6srp0s531greger_14 and conv_2201k7z1bpwxe6srp0s531greger_16 requesting concrete workshop formats and follow-up assignments). These positions rarely overlap in the co-occurrence data, indicating students navigate between wanting independence and wanting institutional scaffolding.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_2",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Personalized, one-on-one coaching and tailored feedback versus scalable, information-dense formats (lectures, downloadable materials) as ways to support career development.",
+        "related_codes": [
+          "c125",
+          "c42"
+        ],
+        "evidence": "Multiple participants request individualized coaching (c125) or small-group, ongoing feedback (conv_8801k7py4t2bfj4rzqqv6ynp06d9_15 describes preference for one-on-one or small group coaching). Others prefer scalable, structured resources like lectures or centralized materials (conv_8301k85q3kgpehp91ajv8xtpex05_26 endorses PowerPoint/lecture formats and distributed resources). The data show these as alternative strategies for achieving the same goal (better career preparation) and participants trade off depth/personalization against reach/efficiency.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_3",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Hands-on, practical skills and workshop-based learning versus pursuing academic/research-oriented career paths (e.g., PhD) that prioritize different activities and metrics of success.",
+        "related_codes": [
+          "c148",
+          "c140"
+        ],
+        "evidence": "Some students explicitly prefer practical, workshop-style experiences to build applied skills (conv_6301k7v6j7gwfwf91kpavsp4c9xn_24: 'So I prefer workshop'; many requests for hands-on sessions). Others are orienting toward academic trajectories such as PhD study (conv_8301k85q3kgpehp91ajv8xtpex05_16 and _17 describe plans to pursue PhD and view academia as a different career logic). These represent competing paths: learning-by-doing and prototyping versus time invested in academic research and its freedoms.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_4",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Learning approaches that favor rapid, replicable self-practice at home and efficiency versus supported, guided workshops that provide expert supervision and iterative feedback.",
+        "related_codes": [
+          "c121",
+          "c97"
+        ],
+        "evidence": "Participants describe wanting skills that can be replicated at home quickly (conv_3101k7py2h9veekvh281hk1p90wb_13 requests skills 'so that I can duplicate it at home' and c121 captures this motive), while others ask for hands-on workshops with active support and sustained mentoring (conv_8801k7py4t2bfj4rzqqv6ynp06d9_15 requests small-group, multi-week coaching; c97). This is a trade-off between scalable self-practice and the higher-cost, higher-support workshop model.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_5",
+        "tension_type": "opposing_values",
+        "pattern_description": "Moral or societal impact (ethical/moral ambition) versus professional ambition and career/financial considerations—students struggle to balance doing 'what's right' with pragmatic career choices.",
+        "related_codes": [
+          "c46",
+          "c15",
+          "c35"
+        ],
+        "evidence": "Several quotes articulate ethical/moral concerns about design practice and the need to balance 'moral ambition' with career aims (conv_1301k7vyhh3pfnzatx7v5dbv93pg_2, _11, _14). At the same time, students voice ambitions for autonomy, entrepreneurship, or practical career progress and the need to earn money or be 'serious' (conv_0001k7hn2xgyfs4r0jhrbfcxexzv_16; c15 and c35 relating to readiness/ambition). This creates a tension between values-driven goals and pragmatic career strategies.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_6",
+        "tension_type": "tension_point",
+        "pattern_description": "Feeling uncertain and overwhelmed by career choices versus craving concrete, actionable outcomes and step-by-step plans to reduce ambiguity.",
+        "related_codes": [
+          "c72",
+          "c162",
+          "c154"
+        ],
+        "evidence": "Students repeatedly report uncertainty about future direction and feeling overwhelmed by options (conv_2201k7z1bpwxe6srp0s531greger_10; c72, c101). Others explicitly ask for workshops that produce concrete follow-up steps and a clear plan of action (conv_9501k7q7wqghfyvay23y59ckjhmj_20 and conv_2201k7z1bpwxe6srp0s531greger_14 calling for a 'concrete stepplan' and actionable handholds; c162 and c154). The pattern shows a tension point where students oscillate between paralysis from too many choices and desire for pragmatic roadmaps.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "tension_1",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Students want both clearly structured, guided learning (workshops with frameworks, step-by-step outcomes) and informal, self-directed discovery (peer learning, ad-hoc exploration). These are competing approaches to skill acquisition: formal structure promises clarity and measurable next steps, while informal/self-directed paths promise flexibility and discovery.",
+        "related_codes": [
+          "c42",
+          "c82",
+          "c88",
+          "c34",
+          "c134",
+          "c121"
+        ],
+        "evidence": "High co-occurrence between structured-learning codes (c42–c82, jaccard 0.8) indicates desire for frameworks and organized activities (quotes: conv_2201k7z1..._14, conv_2201k7z1..._16). At the same time participants describe finding skills themselves via videos/peers and valuing informal conversations (quotes: conv_1301k7vy..._26: 'if I need something, I fix it myself'; conv_1301k7vy..._30: 'free conversation with professionals'). c71–c88 co-occurs (jaccard 0.667) showing professor/ informal connections exist, but there is no direct c42–c88 pairing in the co-occurrence list, suggesting participants navigate between choosing formal structure versus informal, self-paced strategies.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "tension_2",
+        "tension_type": "opposing_values",
+        "pattern_description": "Students express a moral/ethical orientation in design (prioritizing 'what's right for the world') that can conflict with career-focused, industry-driven ambitions (networking, getting jobs, economic value). This creates a values tension: designing for moral impact vs designing for professional/economic success.",
+        "related_codes": [
+          "c46",
+          "c198",
+          "c70",
+          "c73",
+          "c156"
+        ],
+        "evidence": "Participants explicitly discuss balancing 'moral ambition' with professional ambition and earning a living (quotes: conv_1301k7vy..._2, _11, _14, _21). Co-occurrence clusters show c46 linked to reflection codes (c198, c71) while industry-connection codes cluster together (c70–c73–c78). The dataset shows participants raising both sets of priorities but treating them as trade-offs (wanting to improve the world vs needing industry connections and career advice), indicating competing value orientations.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "tension_3",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Desire for hands-on, supported, often time-intensive workshops (machine training, one-on-one coaching, multi-week follow-up) conflicts with students' time constraints and desire for quick, replicable skills they can practice at home.",
+        "related_codes": [
+          "c97",
+          "c148",
+          "c169",
+          "c134",
+          "c121",
+          "c163"
+        ],
+        "evidence": "Students report missing practical machine/prototyping training and wanting guided, small-group or one-on-one formats (quotes: conv_8801k7py..._14 about PEMD machines; conv_8801k7py..._15 requesting small-group coaching). At the same time they cite tight schedules and preference for skills that can be replicated at home quickly (conv_3101k7py..._10: 'tight in my schedule'; conv_3101k7py..._13: 'duplicate it at home'). Workshop capacity frustration (c169) appears in the data (conv_6901k7vn..._13, conv_8801k7py..._16), reinforcing the trade-off between deep, supported learning and fast/accessible learning strategies.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "tension_4",
+        "tension_type": "tension_point",
+        "pattern_description": "Students want clear, actionable career guidance and step-by-step next steps (career counseling, concrete plans) but also value exploratory, conversational formats (peer stories, informal chats with professionals) that surface possibilities rather than prescriptive directions.",
+        "related_codes": [
+          "c95",
+          "c73",
+          "c22",
+          "c71",
+          "c34",
+          "c56"
+        ],
+        "evidence": "There is explicit demand for workshops that produce concrete next steps and stepplans (quotes: conv_2201k7z1..._14; conv_9501k7q7..._20). Simultaneously participants emphasize value of free conversations and hearing professionals' stories to discover options (quotes: conv_1301k7vy..._30; conv_8801k7py..._5). Co-occurrence shows c71 links to both structured advising (c95) and conversational learning (c34/c56), indicating students navigate between wanting actionable guidance and open exploration.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "tension_5",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Pressure to produce a professional portfolio (practical, job-oriented output) competes with students' wish to explore non-curricular creative skills or hobbies (crafts, artistic practices) that are personally fulfilling but not always aligned with portfolio-building priorities.",
+        "related_codes": [
+          "c28",
+          "c115",
+          "c29",
+          "c110",
+          "c163"
+        ],
+        "evidence": "Many students are actively preparing portfolios and want coaching and enhancement techniques (quotes: conv_0201k842..._11, _12, conv_3101k7py..._26; co-occurrence c25–c28 indicates link between job-application skills and portfolio building). Others explicitly want to try out crafts and non-curricular skill workshops (conv_3101k7py..._11 about jewelry; conv_3101k7py..._9 pottery). Some participants express frustration with portfolios (conv_3101k7py..._15–_17 'I hate creating portfolios'), showing tension between time/energy spent on career-facing deliverables and time spent on exploratory, personally meaningful skills.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "tension_1",
+        "tension_type": "opposing_values",
+        "pattern_description": "Students want Synergy Week to be a restful, social break (recharge, low-pressure fun) but also want it to deliver concrete career-building outcomes (portfolio help, interview skills, practical job preparation).",
+        "related_codes": [
+          "c191",
+          "c120",
+          "c137",
+          "c29",
+          "c115",
+          "c25"
+        ],
+        "evidence": "Participants explicitly describe Synergy Week as a chance to 'get a break' and recharge (conv_0201k84267hgemh92fpvf9h1rf1x_17, conv_0201k84267hgemh92fpvf9h1rf1x_18, conv_1301k7z4nxbfe0cvzvscqbbff3mx_49) while others request concrete career-oriented sessions like portfolio-making and interview workshops (conv_3101k7py2h9veekvh281hk1p90wb_19, conv_3101k7py2h9veekvh281hk1p90wb_26, conv_0201k84267hgemh92fpvf9h1rf1x_5, conv_9501k7q7wqghfyvay23y59ckjhmj_20). Co-occurrence links show both sets appear across participants but the desires pull planners toward either relaxing/social formats or focused professional skills formats, creating a trade-off in programming and time allocation.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_2",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Preference for unstructured, exploratory creative activities (hands-on crafts, creative leisure) versus desire for structured, measurable learning experiences (clear frameworks, follow-up steps, stepplans).",
+        "related_codes": [
+          "c88",
+          "c190",
+          "c112",
+          "c148",
+          "c42",
+          "c95"
+        ],
+        "evidence": "Some students describe wanting informal creative workshops outside the curriculum (jewelry, pottery, drawing) to 'switch off' and learn something enjoyable (conv_3101k7py2h9veekvh281hk1p90wb_11, conv_3101k7py2h9veekvh281hk1p90wb_9, conv_1301k7z4nxbfe0cvzvscqbbff3mx_7). Others request clearly structured sessions that yield actionable next steps or concrete outcomes and follow-up (conv_2201k7z1bpwxe6srp0s531greger_14, conv_9501k7q7wqghfyvay23y59ckjhmj_19, conv_1301k7vyhh3pfnzatx7v5dbv93pg_38). This shows competing program design strategies: loose exploration vs tightly scaffolded learning.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_3",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Desire for deep, small-group or one-on-one personalized coaching and critical feedback versus desire for broad, scalable formats (industry fairs, lectures, large networking events) that reach many students.",
+        "related_codes": [
+          "c125",
+          "c97",
+          "c171",
+          "c78",
+          "c70",
+          "c102"
+        ],
+        "evidence": "Several participants explicitly request small-group coaching or one-on-one feedback to improve projects and skill development (conv_8801k7py4t2bfj4rzqqv6ynp06d9_15, conv_0001k7hn2xgyfs4r0jhrbfcxexzv_26). Others emphasize the value of industry connections, broad networking events, and talks that reach many students (conv_1301k7z4nxbfe0cvzvscqbbff3mx_11, conv_8801k7py4t2bfj4rzqqv6ynp06d9_12). Resource and capacity constraints (workshops filling up) heighten this tension: students want depth but also equitable wide access.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_4",
+        "tension_type": "tension_point",
+        "pattern_description": "Hands-on, time-intensive maker/prototyping workshops versus the practical limits of scheduling, capacity, and students' tight timetables (desire for replicable skills at home vs workshops that require long commitments).",
+        "related_codes": [
+          "c112",
+          "c148",
+          "c121",
+          "c169"
+        ],
+        "evidence": "Students value tangible outcomes and hands-on prototyping (wanting to take home jewelry or make things and replicate at home: conv_3101k7py2h9veekvh281hk1p90wb_13, conv_3101k7py2h9veekvh281hk1p90wb_11) and also ask for skills they can practice independently (conv_3101k7py2h9veekvh281hk1p90wb_13). At the same time, limited workshop capacity and scheduling conflicts demotivate participation (reports of popular workshops filling up and deterring re-signup: conv_6901k7vn2m6wff78qdcc9m1w18eq_13, conv_8801k7py4t2bfj4rzqqv6ynp06d9_16) and others note tight personal schedules that make long commitments difficult (conv_3101k7py2h9veekvh281hk1p90wb_10).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_5",
+        "tension_type": "opposing_values",
+        "pattern_description": "Desire for supportive, fun group environments that lower pressure versus desire for critical, rigorous feedback and challenges that push improvement.",
+        "related_codes": [
+          "c127",
+          "c108",
+          "c171",
+          "c86",
+          "c130"
+        ],
+        "evidence": "Participants ask for a collaborative, encouraging atmosphere and mix of serious and fun (conv_6301k7v6j7gwfwf91kpavsp4c9xn_26; conv_2201k7z1bpwxe6srp0s531greger_17). At the same time some request blunt, critical reflection and tough feedback to genuinely improve work (requests to be 'very critical' or 'afkraken' in feedback: conv_1301k7vyhh3pfnzatx7v5dbv93pg_37; conv_0001k7hn2xgyfs4r0jhrbfcxexzv_21). This creates a tension between keeping activities low-pressure and creating spaces for candid critique that fosters growth.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_6",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Efficiency-focused, 'learn fast' approaches (quick practical techniques, clear next steps) versus exploratory, trial-and-error discovery approaches (trying many things to find fit).",
+        "related_codes": [
+          "c134",
+          "c95",
+          "c121",
+          "c110",
+          "c2"
+        ],
+        "evidence": "Some students emphasize efficient upskilling and actionable next steps—wanting clear handholds and fast, replicable techniques (conv_6301k7v6j7gwfwf91kpavsp4c9xn_2, conv_2201k7z1bpwxe6srp0s531greger_14, conv_1301k7vyhh3pfnzatx7v5dbv93pg_27). Others view Synergy Week as a safe space for exploratory discovery via trying different activities and learning through doing (trial-and-error, discovering potential skills: conv_8801k7py4t2bfj4rzqqv6ynp06d9_2, conv_1301k7vyhh3pfnzatx7v5dbv93pg_26). Program choices must balance fast, transferable lessons with room for broader experimentation.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_1",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Personalized, small-group or one-on-one hands-on coaching (deep, guided skill-building) versus scalable, broad-format delivery (lectures, downloadable materials) that can reach many students.",
+        "related_codes": [
+          "c125",
+          "c97",
+          "c42",
+          "c82"
+        ],
+        "evidence": "Participants explicitly ask for one-on-one or small-group coaching and ongoing follow-up (conv_8801k7py4t2bfj4rzqqv6ynp06d9_15), wanting concrete, guided practice and personal feedback, while others recommend lecture-style or PowerPoint resources that can be distributed broadly to reach students who cannot attend in person (conv_8301k85q3kgpehp91ajv8xtpex05_26, conv_8301k85q3kgpehp91ajv8xtpex05_28). Co-occurrence patterns show strong links between desires for structured activities and broad engagement (c42/c82), highlighting the trade-off between depth (personalized coaching) and scale (structured, repeatable formats).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_2",
+        "tension_type": "opposing_values",
+        "pattern_description": "Career-focused, structured workshops that produce concrete outputs (portfolios, step plans) versus fun, social, exploratory creative activities that are low-stakes and immediately enjoyable.",
+        "related_codes": [
+          "c42",
+          "c28",
+          "c129",
+          "c120",
+          "c108",
+          "c112"
+        ],
+        "evidence": "Several students request concrete career-oriented sessions (portfolio-making, career-step plans) with clear outcomes (conv_3101k7py2h9veekvh281hk1p90wb_19, conv_9501k7q7wqghfyvay23y59ckjhmj_20), while others emphasize wanting enjoyable social or creative workshops (jewelry, pottery) that produce a take-home artifact and social interaction (conv_3101k7py2h9veekvh281hk1p90wb_11, conv_3101k7py2h9veekvh281hk1p90wb_13) or request a mix of serious and fun activities (conv_2201k7z1bpwxe6srp0s531greger_17). This reveals a value conflict between optimizing for employability vs optimizing for enjoyment/experimentation.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_3",
+        "tension_type": "competing_strategies",
+        "pattern_description": "Quick, efficient '101' learning and replicable skills for home practice versus longer, iterative, scaffolded learning that requires repeated sessions and time commitment.",
+        "related_codes": [
+          "c134",
+          "c63",
+          "c121",
+          "c97"
+        ],
+        "evidence": "Some participants emphasize wanting to 'learn quickly' the basics and have skills they can replicate at home (conv_1301k7vyhh3pfnzatx7v5dbv93pg_27; conv_3101k7py2h9veekvh281hk1p90wb_13), and express interest in efficient learning strategies (c134, conv_6301k7v6j7gwfwf91kpavsp4c9xn_2). Others request multi-week, repeated workshops with follow-ups to truly build competence (conv_8801k7py4t2bfj4rzqqv6ynp06d9_15), revealing a trade-off between fast, transferable mini-sessions and deeper, time-intensive practice.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_4",
+        "tension_type": "tension_point",
+        "pattern_description": "Desire for personalized feedback and mentorship versus practical constraints of capacity, scheduling, and limited workshop availability that block access to those experiences.",
+        "related_codes": [
+          "c125",
+          "c97",
+          "c169",
+          "c122"
+        ],
+        "evidence": "Students want targeted personal feedback and small-group mentorship (conv_0001k7hn2xgyfs4r0jhrbfcxexzv_26; conv_8801k7py4t2bfj4rzqqv6ynp06d9_15) but report frustration when popular workshops fill up or when scheduling is overwhelming (conv_6901k7vn2m6wff78qdcc9m1w18eq_13; conv_8801k7py4t2bfj4rzqqv6ynp06d9_16), indicating the tension between the ideal format and resource constraints that limit implementation.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_5",
+        "tension_type": "opposing_values",
+        "pattern_description": "Preference for open, conversational, interactive interview/workshop formats that allow expression and discovery versus a need for clarity, structured questions, and clear next steps to make sessions actionable.",
+        "related_codes": [
+          "c174",
+          "c175",
+          "c176",
+          "c42"
+        ],
+        "evidence": "Participants value the opportunity to speak freely and engage in interactive formats (conv_1301k7z4nxbfe0cvzvscqbbff3mx_24; conv_6901k7vn2m6wff78qdcc9m1w18eq_18), yet they also ask for clearer questions and concrete follow-up steps to make workshops useful (conv_2201k7z1bpwxe6srp0s531greger_14; conv_1301k7vyhh3pfnzatx7v5dbv93pg_18-19). This produces a tension between open reflection and the desire for structured, actionable outcomes.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_6",
+        "tension_type": "tension_point",
+        "pattern_description": "Desire to learn leadership, teamwork methods and tools for managing multicultural teams versus the reality of friction and uncertainty when collaborating across cultures and skill levels.",
+        "related_codes": [
+          "c117",
+          "c194",
+          "c170",
+          "c184"
+        ],
+        "evidence": "Students request workshops on leadership and practical teamwork methods to practice (conv_3101k7py2h9veekvh281hk1p90wb_23-24; conv_3101k7py2h9veekvh281hk1p90wb_24), and specifically call out multicultural management and tools for team dynamics (conv_8301k85q3kgpehp91ajv8xtpex05_20; conv_8201k80ds1f6ed0sdsnw2q2t8t87_9, _21). At the same time, they describe tensions from differing work quality, cultural norms, and coordination challenges (conv_8201k80ds1f6ed0sdsnw2q2t8t87_21), showing a concrete gap between desired learning and lived team friction.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "tension_7",
+        "tension_type": "opposing_values",
+        "pattern_description": "Focus on building a professional, competitive portfolio and clarity about career fit versus pursuing personal exploration and discovering new interests through low-stakes activities.",
+        "related_codes": [
+          "c28",
+          "c14",
+          "c199",
+          "c4",
+          "c23",
+          "c120"
+        ],
+        "evidence": "Some participants prioritize portfolio development and career-aligned guidance (conv_3101k7py2h9veekvh281hk1p90wb_19, conv_9501k7q7wqghfyvay23y59ckjhmj_20; conv_0001k7hn2xgyfs4r0jhrbfcxexzv_11, _21-_22), whereas others emphasize exploration, self-discovery conversations and social/fun activities that help reveal interests (conv_0201k84267hgemh92fpvf9h1rf1x_8; conv_3101k7py2h9veekvh281hk1p90wb_11-13). This exposes a trade-off between time/attention spent on demonstrable career assets and on exploratory experiences that inform identity and preferences.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      }
+    ],
+    "driver": [
+      {
+        "pattern_id": "driver_1",
+        "pattern_description": "Preparing or curating a portfolio activates a drive to improve how one presents and communicates work; the artifact-creation experience foregrounds visible presentation gaps and pushes students to seek presentation skill development.",
+        "experience_codes": [
+          "c186"
+        ],
+        "motivation_codes": [
+          "c188"
+        ],
+        "mechanism": "Artifact-as-feedback: assembling a tangible showcase (portfolio/website) makes presentation performance visible and measurable, revealing gaps in soft‑skills (storytelling, confidence) and motivating practice.",
+        "context": "When discussing job applications, building a portfolio/website, selecting projects for roles, or preparing materials to communicate work to employers.",
+        "boundary_description": "Does not hold when portfolio work is purely academic (graded project with clear rubric) rather than aimed at external presentation, or when students already feel confident in presentation skills or have professional coaching.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_2",
+        "pattern_description": "Preparing for the transition to full‑time work reliably co-occurs with mixed feelings of excitement and anxiety about the future; the impending life‑phase change activates both practical planning needs and emotional response.",
+        "experience_codes": [
+          "c154"
+        ],
+        "motivation_codes": [
+          "c185"
+        ],
+        "mechanism": "Imminence trigger: awareness of an approaching role change (student→employee) raises salience of uncertainty and stakes, producing concurrent excitement (opportunity) and anxiety (unknowns) and motivating information‑seeking and preparatory actions.",
+        "context": "When participants talk about graduation, final year projects, moving out, choosing jobs or internships, and balancing personal life with professional ambitions.",
+        "boundary_description": "Link weakens for students who already have secured, long‑term employment or extensive internship experience that reduces uncertainty, or for those who treat the transition as low‑stakes.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_3",
+        "pattern_description": "Engaging in structured self‑reflection through courses prompts desires for clarity about career fit, values-opportunity alignment, and external insights or counseling; reflective prompts surface misalignments and unanswered practical questions.",
+        "experience_codes": [
+          "c2"
+        ],
+        "motivation_codes": [
+          "c14",
+          "c3",
+          "c4",
+          "c73"
+        ],
+        "mechanism": "Structured-reflection→gap recognition: course prompts (essays, discussion, personality questions) help articulate values and preferences but simultaneously reveal ambiguity about how those map to real roles, driving a need for concrete guidance, peer/professional examples, and counseling.",
+        "context": "During courses, ethics/discussion modules, workshops that ask 'why' questions, Synergy Week workshops that include value‑mapping or stepwise career planning.",
+        "boundary_description": "Does not hold when reflection is superficial or checkboxy (treated as administrative), or when students already have clear, experientially validated career fit (e.g., long internships, family business path).",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_4",
+        "pattern_description": "Feeling overwhelmed by the abundance of choices activates a desire for structured, scaffolded learning experiences that reduce choice paralysis and provide concrete next steps.",
+        "experience_codes": [
+          "c101"
+        ],
+        "motivation_codes": [
+          "c42"
+        ],
+        "mechanism": "Cognitive-load→structure-seeking: perceived overload from many options elicits a need for external structure (handbooks, stepwise workshops, one‑on‑one coaching) to reduce search costs and produce actionable plans.",
+        "context": "When students are exposed to many opportunities (job fairs, lists of skills, interdisciplinary options) or when asked where to start in career preparation.",
+        "boundary_description": "Link does not hold for students who prefer open exploration or serendipity, or when sufficient mentoring already reduces overload; also weak if students have strong decision heuristics.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_5",
+        "pattern_description": "Reflecting on personal strengths and weaknesses often leads students to seek creative, hands‑on or expressive activities as ways to explore identity and develop complementary skills.",
+        "experience_codes": [
+          "c177"
+        ],
+        "motivation_codes": [
+          "c190"
+        ],
+        "mechanism": "Gap→experimentation: identifying personal skill profiles (strengths/weaknesses) motivates low‑stakes creative experimentation (art, crafts, maker skills) as a route to self‑knowledge, alternative identity expressions, and skill diversification.",
+        "context": "When discussing personal development, missing creative outlets, or opportunities to try workshops (painting, pottery, prototyping) outside the formal curriculum.",
+        "boundary_description": "Does not hold for students whose reflection prioritizes strictly technical or career‑driven upskilling (who will instead pursue technical workshops), or for those uninterested in creative expression.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_6",
+        "pattern_description": "Reflecting on which personal skills to develop makes future uncertainty more salient and co‑occurs with feelings of uncertainty about the future; skill‑gap awareness triggers worries about adequacy for future roles.",
+        "experience_codes": [
+          "c152"
+        ],
+        "motivation_codes": [
+          "c27"
+        ],
+        "mechanism": "Skill‑gap amplification: conscious mapping of skills-to-develop highlights areas of insufficiency relative to unknown future demands, producing uncertainty and motivating targeted learning or reassurance.",
+        "context": "When students near graduation, consider which non‑curricular skills to prioritize, or discuss what employers expect versus current competence.",
+        "boundary_description": "Link is weaker for students with concrete work experience, mentorship that clarifies needed skills, or when skills gaps are perceived as easily bridgeable with short workshops.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_7",
+        "pattern_description": "Engaging in conversations for self‑discovery (peers, mentors) reliably activates motivations to clarify value‑opportunity fit, to value self‑reflection, and elicits emotional reactions about the future; dialogue surfaces contrasts that help students evaluate fit.",
+        "experience_codes": [
+          "c23"
+        ],
+        "motivation_codes": [
+          "c3",
+          "c126",
+          "c185"
+        ],
+        "mechanism": "Perspective‑contrast: conversational exchange exposes diverse paths and reactions, highlights personal reactions (like/dislike), and prompts comparative sense‑making that translates into value alignment efforts and emotional responses about future choices.",
+        "context": "When students participate in informal chats, peer discussions, panels, or guided workshops that include reflective conversation components.",
+        "boundary_description": "Does not hold when conversations are generic, one‑way (lectures without interaction), or when participants are unable/unwilling to engage introspectively; also weaker for students who discount peers' experiences as non‑transferable.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_8",
+        "pattern_description": "Free conversations with professionals (networking, fairs) tend to stimulate both excitement/anxiety about the future and a valuation of self‑reflection; professionals' narratives act as vicarious experiments prompting identity and planning work.",
+        "experience_codes": [
+          "c56"
+        ],
+        "motivation_codes": [
+          "c185",
+          "c126"
+        ],
+        "mechanism": "Vicarious exposure: hearing professionals' concrete stories reduces abstractness of future roles but also reveals tradeoffs, producing emotional ambivalence and prompting reflective comparison to one's own values and skills.",
+        "context": "At career fairs, industry panels, alumni talks, or informal meet‑and‑greet sessions where students can ask questions and hear lived trajectories.",
+        "boundary_description": "Link fails when professionals' backgrounds are not relatable, when interaction is superficial, or when students lack opportunity to follow up with concrete steps to reduce anxiety.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_9",
+        "pattern_description": "Exploring new, non‑curricular, hands‑on skills (workshops, crafts, maker tools) co‑occurs with a desire to learn replicable skills that can be practiced at home; hands‑on learning triggers a preference for transferable, low‑barrier skillsets.",
+        "experience_codes": [
+          "c110"
+        ],
+        "motivation_codes": [
+          "c121"
+        ],
+        "mechanism": "Transferability demand: practical workshops reveal enjoyment and mastery potential but also the desire for sustainability; students want skills that can be reproduced independently (starter kits, simple techniques) so learning persists beyond the event.",
+        "context": "In craft or prototyping workshops, Synergy Week activities where students produce tangible takeaways (pottery, jewelry, basic prototyping), and when discussing continuing practice post-workshop.",
+        "boundary_description": "Does not hold when the skill requires specialized equipment inaccessible at home (e.g., large CNC machines) or when the student's goal is only a one‑time recreational experience rather than skill retention.",
+        "question_id": "q1",
+        "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?"
+      },
+      {
+        "pattern_id": "driver_1",
+        "pattern_description": "Students struggling with creating or selecting portfolio materials experience frustration or active portfolio-building and are driven to seek targeted guidance, concrete techniques and replicable at-home skills to make their work marketable.",
+        "experience_codes": [
+          "c114",
+          "c28"
+        ],
+        "motivation_codes": [
+          "c115",
+          "c121",
+          "c29",
+          "c3",
+          "c185"
+        ],
+        "mechanism": "Practical sense-making: a tangible problem (portfolio creation, curation) exposes a gap between current artifacts and employer-facing presentation standards; that gap activates needs for concrete procedural support (workshops, coaching), repeatable skills to practice independently, and clarification of how portfolios map to career opportunities.",
+        "context": "Emerges when discussing Synergy Week activities, portfolio workshops, CV/portfolio clinics, and moments when students reflect on what to submit for internships/graduation projects; appears in conversations about career preparation, workshop design and when students recount past portfolio efforts.",
+        "boundary_description": "Link weakens when students already have recent industry experience or mentorship (e.g., completed internships, one-on-one coaching), when they have clear portfolio templates or time to self-teach, or when students prioritize other goals (e.g., research/PhD) over portfolio presentation.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_2",
+        "pattern_description": "Recognized gaps in 3D modeling or tool-specific skills drive students to request hands-on, supported workshops and confidence-building techniques.",
+        "experience_codes": [
+          "c96",
+          "c163",
+          "c110"
+        ],
+        "motivation_codes": [
+          "c97",
+          "c93",
+          "c121"
+        ],
+        "mechanism": "Competence remediation: explicit recognition of a technical skill deficit triggers a motivation for embodied, scaffolded learning (small-group workshops, follow-up tasks) that builds both procedural ability and self-assurance — the experience surfaces an instrumental need (to be able to reproduce skills) and an emotional need (confidence).",
+        "context": "Appears when students talk about tools (Solidworks, Blender), lab/maker-space access, prototyping gaps and desired workshop formats (small groups, follow-ups), often in discussions about Synergy Week offerings or gaps in the curriculum.",
+        "boundary_description": "Does not hold when students already self-teach effectively via online resources and have replicable home workflows, when institutional labs provide regular instruction, or when the skill is peripheral to a student's intended career path (e.g., academic vs. industry focus).",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_3",
+        "pattern_description": "Seeking practical job-application skills (interviewing, employer expectations) reliably co-occurs with a desire for clarity about values/opportunities, reassurance about career choices, clear next steps, and feedback.",
+        "experience_codes": [
+          "c25"
+        ],
+        "motivation_codes": [
+          "c3",
+          "c40",
+          "c61",
+          "c171",
+          "c70"
+        ],
+        "mechanism": "Procedural-to-meaning mapping: uncertainty about application mechanics highlights existential and strategic questions (what fits me, is this the right path), so procedural learning (mock interviews, employer expectations) becomes a lever to translate values/skills into actionable career choices; receiving feedback reduces ambiguity and provides validation.",
+        "context": "Occurs in conversations about preparatory workshops, mock interviews, career fairs, and when students discuss wanting concrete advice about how to approach internships, stages, and job applications—often raised alongside requests for one-on-one coaching or hands-on simulations.",
+        "boundary_description": "Link weakens for students with recent job-hunting experience or who have mentors/employers providing direct feedback, and when students are certain of their career direction (e.g., committed to PhD or entrepreneurship) such that interview technique is not the primary concern.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_4",
+        "pattern_description": "Low perceived value from prior participation (not taking part in activities, feeling their input is limited) is tied to motivations for career counseling, industry connections, and structured opportunities that provide legitimacy and concrete next steps.",
+        "experience_codes": [
+          "c89"
+        ],
+        "motivation_codes": [
+          "c73",
+          "c70",
+          "c39",
+          "c81"
+        ],
+        "mechanism": "Legitimation and access drive: when students feel their participation yields little value (or they haven't participated), they seek institutional or network-level scaffolds (career counseling, networking events, validated programs like Synergy Week) to gain access, social proof and actionable pathways that make engagement feel worthwhile.",
+        "context": "Raised when discussing Synergy Week attendance, trade/industry fairs, past non-participation reflections and the desire to convert time-off weeks into meaningful career activity; appears alongside talk of reconnecting with alumni and industry representatives.",
+        "boundary_description": "Does not hold when students already feel their extracurriculars provided clear benefit (e.g., demonstrable contacts, successful internships), or when students intentionally choose non-participation for personal exploration rather than lack of perceived value.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_5",
+        "pattern_description": "Reflection-oriented experiences (self-reflection in courses or conversations for self-discovery) co-occur with motivations to clarify career fit, understand value sets in relation to opportunities, and to learn from others' journeys.",
+        "experience_codes": [
+          "c2",
+          "c23"
+        ],
+        "motivation_codes": [
+          "c14",
+          "c3",
+          "c4",
+          "c73",
+          "c185"
+        ],
+        "mechanism": "Sense-making via social calibration: structured reflection surfaces values, preferences and doubts; once those internal signals appear, students seek external data points (others' experiences, counseling, role models) to validate or disconfirm emergent self-concepts and to turn reflection into actionable career direction.",
+        "context": "Occurs in course assignments, panel discussions, Synergy Week reflection activities and informal peer/professor conversations — especially when prompts ask students to map values to potential roles or when reflecting near graduation.",
+        "boundary_description": "Link is weaker when students are already certain of career path through experience, or when reflective activities are shallow (checkbox exercises) and fail to generate felt insight; also reduced when students lack access to external perspectives or counseling.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_6",
+        "pattern_description": "Preparation for the transition to full-time work activates mixed emotions (excitement and anxiety) and a motivation to secure clearer steps and supports for the imminent life-stage change.",
+        "experience_codes": [
+          "c154"
+        ],
+        "motivation_codes": [
+          "c185",
+          "c95"
+        ],
+        "mechanism": "Life-stage salience: awareness of an impending structural life change (leaving study for work) surfaces both opportunity-oriented and threat-oriented affect; that ambivalence drives a need for practical scaffolding (clear next steps, career counseling) to reduce uncertainty and to plan transitions.",
+        "context": "Appears when students discuss final-year status, graduation timing, concerns about losing time for personal projects, and when asked about future planning or Synergy Week as a transition resource.",
+        "boundary_description": "Link does not hold for students already employed full-time or with confirmed post-graduation placements, nor for students who intentionally prefer open-ended transitions (e.g., gap years, entrepreneurship) and therefore are less anxious about fixed next steps.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_7",
+        "pattern_description": "Identifying gaps in collaborative skills (working across disciplines, team dynamics) correlates with motivations to feel prepared for future challenges and to want concrete, outcome-oriented group training.",
+        "experience_codes": [
+          "c157"
+        ],
+        "motivation_codes": [
+          "c35",
+          "c162",
+          "c194"
+        ],
+        "mechanism": "Capability alignment: noticing collaborative skill deficits reframes future work readiness as contingent on team-management and cross-disciplinary competencies; students therefore seek concrete deliverables (handbooks, structured workshops, team-management tools) to operationalize readiness.",
+        "context": "Raised in discussions about multidisciplinary projects, dream teams, team friction, and requests for modules or manuals explaining team roles, as well as in calls for hands-on exercises that produce tangible outcomes.",
+        "boundary_description": "Link is weaker when students have extensive teamwork experience (e.g., part-time jobs, prior industry projects), or when team work is not central to their intended career, or when institutional support already offers effective team-training.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_8",
+        "pattern_description": "Feeling overwhelmed by choices activates a motivation for structured learning experiences, clear modules and practical next steps to reduce decision fatigue.",
+        "experience_codes": [
+          "c101"
+        ],
+        "motivation_codes": [
+          "c42",
+          "c95"
+        ],
+        "mechanism": "Decision-simplification: choice overload produces cognitive paralysis; students respond by valuing structured, modular interventions (stepplans, handbooks, staged workshops) that reduce complexity and provide concrete actions.",
+        "context": "Appears when students talk about the breadth of options after graduation (jobs, PhD, research, startups), when discussing Synergy Week design (desire for modules/handbook) and at career fairs where many opportunities present simultaneously.",
+        "boundary_description": "Does not apply when students prefer exploration without structure (valuing open-ended discovery), or when strong mentorship/peer guidance already reduces perceived choice overload.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_9",
+        "pattern_description": "Seeking guidance on job market expectations is linked to motivations for clarity on career path, valuing a social work environment, connecting with professors and getting time for reflection.",
+        "experience_codes": [
+          "c36"
+        ],
+        "motivation_codes": [
+          "c22",
+          "c24",
+          "c71",
+          "c80",
+          "c87"
+        ],
+        "mechanism": "Contextual information need: lack of clarity about employer expectations or regional job trends drives informational and relational needs — students want both factual market intel and social signals (professors, alumni) to evaluate fit and workplace culture.",
+        "context": "Occurs in conversations about job trends, country-specific opportunities, career fairs, professor/alumni interactions and when planning Synergy Week activities that introduce companies or run company tours.",
+        "boundary_description": "Weakens when students already possess targeted market intelligence (e.g., through internships, country-specific mentors) or when they are pursuing paths where market signals are less relevant (e.g., highly academic PhD tracks).",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_1",
+        "pattern_description": "Preparing a portfolio functions as an active identity-building and presentation practice that directly activates a desire to improve presentation skills. The act of curating work (portfolio, website, LinkedIn) surfaces concerns about how one is perceived and highlights gaps in soft-skill performance (confidence, storytelling, presenting), so portfolio work becomes both a motivator and a vehicle for practicing presentation.",
+        "experience_codes": [
+          "c186"
+        ],
+        "motivation_codes": [
+          "c188"
+        ],
+        "mechanism": "Portfolio preparation operates as an externalization mechanism: assembling artifacts forces learners to evaluate how they present themselves, which reveals perceived deficits in presentation and triggers motivation to work on presentation skills. The portfolio both exposes presentation gaps and provides material for deliberate practice and feedback.",
+        "context": "Appears when participants discuss tangible career artifacts and visibility (portfolio, website, LinkedIn, internships, client-facing situations) and when talking about demonstrating competence to clients or employers and measuring soft skills versus technical skills.",
+        "boundary_description": "This link weakens or does not hold when portfolios are treated as purely archival (not shown publicly), when the graduate role is highly technical and presentation is deprioritized, when students lack interest in self-promotion, or when the portfolio is incomplete/ignored so it does not provoke reflection about presentation.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_2",
+        "pattern_description": "Seeking practical job-application skills (CV, interviews, simulated hiring situations) reliably activates a value for receiving targeted, iterative feedback. The experience of wanting concrete application skills reveals that students see feedback as the primary learning mechanism to translate abstract advice into usable behavior in job contexts.",
+        "experience_codes": [
+          "c25"
+        ],
+        "motivation_codes": [
+          "c171"
+        ],
+        "mechanism": "Simulated practice + critique mechanism: hands-on job-application exercises (mock interviews, small-group coaching) create opportunities to receive concrete feedback that reduces anxiety and builds transferable competence. The experience makes the need for corrective, individualized feedback salient.",
+        "context": "Occurs when participants discuss career preparation formats (workshops, mock interviews, small-group coaching, CV/portfolio workshops, one-on-one coaching) and when they express anxiety about interviewing or uncertainty about employer expectations.",
+        "boundary_description": "This linkage fails when participants prefer self-directed learning, when only high-level information is provided (no practice), when institutional capacity prevents iterative feedback (large one-off sessions), or when participants already possess interview experience and feel feedback is redundant.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_3",
+        "pattern_description": "Seeking efficient learning strategies co-occurs with wanting tools for team management because managing time and learning efficiently is experienced as necessary to perform within multicultural, multi-project team environments. The search for efficiency is driven by the need to coordinate, communicate, and maintain stability across team interactions.",
+        "experience_codes": [
+          "c134"
+        ],
+        "motivation_codes": [
+          "c194"
+        ],
+        "mechanism": "Resource-allocation and coordination mechanism: when students face heavy workload and diverse teams, the pressure to allocate time efficiently reveals a motivation to obtain team-management tools (time-management, multicultural communication, dispute-resolution). Efficient individual learning is pursued as a means to fulfill collaborative responsibilities and to influence team outcomes.",
+        "context": "Emerges in discussions of group projects, multicultural cohorts, multi-project workloads, time management and multitasking challenges, and when students describe tensions from differing work quality or cultural expectations within teams.",
+        "boundary_description": "The link does not hold when work is primarily solitary, when team roles are minimal or highly structured (so individual efficiency is less relevant), when students already have strong team-management skills, or when immediate task requirements preclude reflective adoption of new learning strategies.",
+        "question_id": "q2",
+        "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?"
+      },
+      {
+        "pattern_id": "driver_1",
+        "pattern_description": "Preparing or actively building a portfolio reliably activates a desire to improve presentation skills; the act of assembling work foregrounds how work will be received and presented to employers or clients.",
+        "experience_codes": [
+          "c186",
+          "c28"
+        ],
+        "motivation_codes": [
+          "c188"
+        ],
+        "mechanism": "Practicing artifacts-as-presentation mechanism — creating a portfolio makes presentation constraints visible, which drives motivation to develop communication and confidence skills to present that work effectively.",
+        "context": "Appears when participants discuss assembling portfolios, creating websites/LinkedIn, choosing projects to showcase, and preparing materials for applications or client-facing situations (portfolio work, website creation, graduation/job prep).",
+        "boundary_description": "Does NOT hold when portfolios are created solely for archival/academic grading (no external presentation context), when students already have strong presentation confidence, or when portfolio tasks are delegated to others (e.g., professional designers).",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_2",
+        "pattern_description": "Preparing for the transition to full-time work co-occurs with mixed excitement and anxiety about the future; practical preparation triggers anticipatory emotions about role, identity and life changes.",
+        "experience_codes": [
+          "c154"
+        ],
+        "motivation_codes": [
+          "c185"
+        ],
+        "mechanism": "Life-transition salience mechanism — concrete steps toward employment (applications, internships, graduation tasks) make the impending role-shift salient, producing both enthusiasm for opportunities and anxiety about unknowns.",
+        "context": "Emerged when participants are near graduation, discussing next steps, internships, the difference between student life and full-time work, relocation, and balancing personal life with professional ambition.",
+        "boundary_description": "Does NOT hold for students far from graduation, those already in stable full-time roles, or participants with confirmed job offers reducing uncertainty; also weaker when transition is gradual or part-time work already provides continuity.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_3",
+        "pattern_description": "Identifying gaps in 3D modeling or tool-specific skills reliably activates a desire for hands-on, scaffolded workshops with instructor support and follow-up practice.",
+        "experience_codes": [
+          "c96",
+          "c163"
+        ],
+        "motivation_codes": [
+          "c97"
+        ],
+        "mechanism": "Skills-gap remediation mechanism — recognition of a technical deficit motivates learners to seek practical, supported learning formats (small-group workshops, step-by-step exercises) that allow immediate practice and troubleshooting.",
+        "context": "Occurs when students mention Solidworks, Blender, PEMD machines, CNC/3D-printing tools, prototyping equipment, or when they note insufficient curriculum coverage and desire practical instruction or demonstrations.",
+        "boundary_description": "Does NOT hold for students whose paths do not require 3D skills (e.g., theoretical/research tracks), for learners who prefer self-directed video tutorials, or when workshops are unavailable/oversubscribed such that hands-on access is impossible.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_4",
+        "pattern_description": "Seeking practical job application skills (CVs, interviews) co-occurs with a strong valuing of feedback and iterative practice; students expect critique and rehearsal to reduce anxiety and improve performance.",
+        "experience_codes": [
+          "c25"
+        ],
+        "motivation_codes": [
+          "c171"
+        ],
+        "mechanism": "Iterative practice with feedback mechanism — preparing for interviews or applications reveals uncertainty about employer expectations, so students seek opportunities to test and refine their approach through mock interviews and targeted feedback.",
+        "context": "Arises in discussions of interview preparation, CV/portfolio workshops, role-play interview exercises, and desire for workshops that simulate real application scenarios with review afterward.",
+        "boundary_description": "Does NOT hold for students with extensive interview experience or recent internships who feel competent, for purely informational sessions (no practice component), or for students who prefer private self-study over external critique.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_5",
+        "pattern_description": "Seeking guidance on job market expectations co-occurs with wanting clarity on career path and fit; informational gaps about employer needs propel exploration of roles and industries to find a suitable direction.",
+        "experience_codes": [
+          "c36"
+        ],
+        "motivation_codes": [
+          "c22"
+        ],
+        "mechanism": "Information-to-fit sense-making mechanism — lacking accurate, concrete information about job roles and employer expectations triggers a value-driven search for clarity so students can align personal vision with suitable career options.",
+        "context": "Appears when students ask about job trends, company types, country-specific opportunities, industry days, or request career counseling and introductions to different kinds of employers.",
+        "boundary_description": "Does NOT hold for students with clear career goals backed by mentors or prior work experience, for those pursuing narrowly defined academic tracks (PhD), or when curated employer information is already provided and trusted.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_6",
+        "pattern_description": "Frustration with portfolio creation reliably activates a desire for structured guidance, coaching, and concrete techniques to improve portfolio quality and selection of work.",
+        "experience_codes": [
+          "c114"
+        ],
+        "motivation_codes": [
+          "c115",
+          "c29"
+        ],
+        "mechanism": "Overwhelm-to-structured-support mechanism — the cognitive load and uncertainty of selecting and presenting work motivates students to want external coaching, templates, and concrete enhancement techniques that reduce decision friction.",
+        "context": "Evident when participants describe not knowing where to start, difficulty selecting projects, wanting workshop activities like 'Create Your Portfolio', one-on-one coaching, or concrete takeaways (tips & tricks) to improve applications.",
+        "boundary_description": "Does NOT hold when students already have clear curatorial strategies, access to mentoring that solves selection problems, or when portfolio work is trivialized (e.g., only slide assembly) and does not involve strategic choices.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_7",
+        "pattern_description": "Frustration with portfolio creation also activates a desire for skills that can be replicated at home—students want simple, repeatable workflows and take-home exercises to continue development independently.",
+        "experience_codes": [
+          "c114",
+          "c110"
+        ],
+        "motivation_codes": [
+          "c121"
+        ],
+        "mechanism": "Sustainability-through-replicability mechanism — when formal instruction is limited or overwhelming, learners seek low-barrier, repeatable practices (starter kits, discrete assignments) that allow ongoing skill consolidation outside structured settings.",
+        "context": "Occurs in conversations about take-home assignments, small-group workshops with follow-up tasks, craft or prototyping skills (pottery, jewelry) and desire for starter packs or home-practicable exercises.",
+        "boundary_description": "Does NOT hold for skills that inherently require specialized lab equipment or supervision (large CNC setups), nor when the barrier is conceptual (career strategy) rather than procedural, where replication at home offers little value.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_8",
+        "pattern_description": "Experiencing limited workshop availability co-occurs with a stronger desire for practical, hands-on skills and for opportunities to learn from industry professionals; scarcity highlights unmet demand for applied learning and external exposure.",
+        "experience_codes": [
+          "c169"
+        ],
+        "motivation_codes": [
+          "c129",
+          "c156"
+        ],
+        "mechanism": "Scarcity-amplification mechanism — when access to practical workshops or industry events is constrained, the perceived value of practical skills and practitioner-led learning increases, driving calls for larger/greater offerings and more industry involvement.",
+        "context": "Mentioned in relation to Synergy Week and other intensive event programming when popular workshops fill quickly, and when students ask for industry tours, case afternoons, or professionals to present real problems.",
+        "boundary_description": "Does NOT hold when workshop capacity is sufficient, when high-quality online alternatives exist, or for students who prioritize theory/academic credentials over hands-on experience.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_9",
+        "pattern_description": "Identifying gaps in 3D modeling skills co-occurs with a desire for techniques that build self-assurance; lack of technical fluency undermines confidence in presentations and client interactions.",
+        "experience_codes": [
+          "c96"
+        ],
+        "motivation_codes": [
+          "c93"
+        ],
+        "mechanism": "Competence-to-confidence mechanism — awareness of technical insufficiency triggers motivation not only for technical training but also for strategies that boost professional self-assurance (decision heuristics, presentation framing) so students can represent their work credibly.",
+        "context": "Arises when students discuss client-facing scenarios, measuring soft skills vs. hard skills, and wanting mental or procedural techniques to feel firmer when presenting or defending design decisions.",
+        "boundary_description": "Does NOT hold for students whose confidence is rooted in other strengths (e.g., communication or business skills), or when confidence issues stem from personality factors unrelated to technical competence.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_10",
+        "pattern_description": "Exploring new skills outside the curriculum co-occurs with wanting to be able to practice and replicate those skills at home and over time; extracurricular exploration motivates practical, low-barrier continuation options.",
+        "experience_codes": [
+          "c110"
+        ],
+        "motivation_codes": [
+          "c121"
+        ],
+        "mechanism": "Extracurricular-discovery to sustained-practice mechanism — encountering new hands-on activities prompts learners to seek ways to maintain and refine the skill independently through simple repeatable exercises or kits.",
+        "context": "Occurs when discussing learning pottery, jewelry, drawing, or other craft/skill-based sessions not covered by coursework and when participants express enjoyment and desire for continued practice.",
+        "boundary_description": "Does NOT hold for exploratory activities intended as one-off experiences (purely recreational), or for advanced techniques that require institutional equipment and cannot be replicated at home.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_11",
+        "pattern_description": "Seeking efficient learning strategies co-occurs with looking for tools and techniques to manage team dynamics and collaborative efficiency; personal learning efficiency concerns extend to group work processes.",
+        "experience_codes": [
+          "c134"
+        ],
+        "motivation_codes": [
+          "c194"
+        ],
+        "mechanism": "Efficiency-transfer mechanism — prioritizing efficient individual learning leads students to value structured tools, time management and conflict-resolution techniques that scale to team settings and improve collaborative productivity.",
+        "context": "Appears in conversations about time management, multicultural teamwork, how to handle uneven contributions in groups, and desire for workflows that make team collaboration smoother.",
+        "boundary_description": "Does NOT hold for purely individual projects where team tools are irrelevant, or where team dynamics are stable and well-managed; also weaker when institutional team facilitation is already provided.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_12",
+        "pattern_description": "Seeking practical job application skills co-occurs with motivations to both enhance portfolios and secure industry connections; job-readiness actions drive a dual focus on tangible assets and networks.",
+        "experience_codes": [
+          "c25"
+        ],
+        "motivation_codes": [
+          "c29",
+          "c70"
+        ],
+        "mechanism": "Job-readiness bundling mechanism — preparing applications surfaces two parallel needs: concrete artifacts (strong portfolio/CV) and access to people/opportunities (networking, industry contacts); students pursue both to improve hiring outcomes.",
+        "context": "Evident around career fairs, CV/portfolio workshops, mock interviews and events where students can meet employers or alumni and learn what employers expect.",
+        "boundary_description": "Does NOT hold for students targeting academic careers (where publication record matters more than networking at fairs), or for those who already have strong industry contacts and see less incremental value in general networking events.",
+        "question_id": "q3",
+        "question_text": "What specific skills related to their professional future would students like to learn?"
+      },
+      {
+        "pattern_id": "driver_1",
+        "pattern_description": "Technical skill gaps (especially in 3D modeling) reliably trigger a preference for practical, instructor-supported workshops where students can practice and get guided feedback.",
+        "experience_codes": [
+          "c96"
+        ],
+        "motivation_codes": [
+          "c97",
+          "c93"
+        ],
+        "mechanism": "Perceived competence gap → actionable learning need: students seek hands-on, scaffolded practice (small-group or coach-led workshops) to close skill gaps and build self-assurance.",
+        "context": "When students mention missing training in Solidworks/Blender, prototyping or PEMD machine use and discuss wanting to improve employable technical skills.",
+        "boundary_description": "Does not hold when students already have sufficient proficiency, prefer self-directed video learning, or when scheduling/capacity prevents attending multi-session coaching; also weaker for purely theoretical skills.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_2",
+        "pattern_description": "Exploring skills outside the curriculum leads students to prefer interactive, replicable, and fun workshop formats rather than passive lectures.",
+        "experience_codes": [
+          "c110"
+        ],
+        "motivation_codes": [
+          "c118",
+          "c121",
+          "c108"
+        ],
+        "mechanism": "Curiosity-driven exploration → preference for experiential formats: hands-on workshops and short skill labs that provide concrete takeaways and activities students can repeat at home.",
+        "context": "When participants talk about trying pottery, jewelry-making, or quick tool-introduction sessions during Synergy Week to recharge or experiment beyond coursework.",
+        "boundary_description": "Link weakens when students seek in-depth accredited courses, when time/scheduling is constrained, or when the skill requires long-term supervised training that can't be replicated at home.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_3",
+        "pattern_description": "Social enjoyment activates needs for mental breaks, creativity and informal peer-based learning; social formats make skill activities more appealing.",
+        "experience_codes": [
+          "c33"
+        ],
+        "motivation_codes": [
+          "c111",
+          "c29",
+          "c80",
+          "c190"
+        ],
+        "mechanism": "Social-affiliative drive → social/creative formats reduce cognitive load and increase intrinsic motivation: students prefer craft-like, collaborative workshops that provide respite and opportunities to improve portfolios through peer input.",
+        "context": "When discussing craft workshops, casual meetups, or activities explicitly described as social relaxations (music events, making tangible takeaways with peers).",
+        "boundary_description": "Does not apply for students with social anxiety (especially in formal/corporate-style settings), those who prefer solitary learning, or when activities are overly competitive or tightly scheduled.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_4",
+        "pattern_description": "Portfolio preparation activity surfaces needs for presentation skills and also functions as a non-academic, career-oriented break.",
+        "experience_codes": [
+          "c186"
+        ],
+        "motivation_codes": [
+          "c188",
+          "c191",
+          "c115"
+        ],
+        "mechanism": "Career artifact work → meta-skill and well-being needs: making a portfolio reveals the need for stronger presentation, storytelling and coaching, and can simultaneously satisfy desire for purposeful, non-classroom activity.",
+        "context": "When students discuss wanting concrete help making websites/LinkedIn, selecting projects, and getting feedback on how to present work to employers.",
+        "boundary_description": "Link weakens if students already have polished portfolios, are uninterested in external presentation (e.g., academic-only focus), or when workshops lack personalized feedback or follow-up.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_5",
+        "pattern_description": "Seeking practical job-application experience (interviews, CVs) co-occurs with a strong desire for actionable feedback, career clarity and industry connections.",
+        "experience_codes": [
+          "c25"
+        ],
+        "motivation_codes": [
+          "c171",
+          "c14",
+          "c70",
+          "c29"
+        ],
+        "mechanism": "Preparation-through-practice → feedback & network needs: practicing interviews and application tasks exposes weak points and motivates learners to seek formative feedback, clearer career fit, and direct recruiter/professional contact.",
+        "context": "In discussions about mock interviews, live role-plays, CV/portfolio clinics and workshops that simulate real application scenarios.",
+        "boundary_description": "Less relevant when students are already confident in job applications, prefer asynchronous resources (recordings/guides), or when events are purely informational without interactive/practice elements.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_6",
+        "pattern_description": "Uncertainty about job market expectations prompts students to seek clarity about career fit, social/organizational fit, and mentoring from professors or alumni.",
+        "experience_codes": [
+          "c36"
+        ],
+        "motivation_codes": [
+          "c22",
+          "c24",
+          "c71",
+          "c127"
+        ],
+        "mechanism": "Environmental uncertainty → sense-making through social information: lack of market clarity motivates students to solicit lived experiences (professors, alumni, industry panels) to infer which career paths match personal values and preferred work environments.",
+        "context": "When students ask about employer expectations, company types, sector trends, or desire panels/tours/meet-and-greets with practitioners.",
+        "boundary_description": "Doesn't hold when students already have clear career plans or strong one-on-one mentorship, when panels are too generic, or when participants distrust sponsor-presented company narratives.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_7",
+        "pattern_description": "Desire for efficient learning and time management is linked to interest in tools and methods for team management and coordination.",
+        "experience_codes": [
+          "c134"
+        ],
+        "motivation_codes": [
+          "c194"
+        ],
+        "mechanism": "Optimization motive → procedural/tool needs: wanting to learn faster and use time effectively leads students to value concrete methods, templates and leadership/teamwork tools that streamline collaboration across multicultural teams and multi-project workloads.",
+        "context": "When students discuss needing better time allocation, managing multicultural teams, or handling multiple concurrent projects and collaborations.",
+        "boundary_description": "Weak when students work solo, when issues are primarily motivational rather than procedural, or when tool-focused sessions lack concrete practice or follow-up implementation support.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_8",
+        "pattern_description": "Frustration with limited workshop availability highlights that constrained capacity undermines students’ ability to acquire practical skills.",
+        "experience_codes": [
+          "c169"
+        ],
+        "motivation_codes": [
+          "c129"
+        ],
+        "mechanism": "Access barrier → thwarted competence acquisition: when popular practical workshops fill up, students' desire for hands-on, career-relevant skills is frustrated, reducing engagement in future offerings.",
+        "context": "Reflections on past Synergy Weeks where high-demand sessions quickly reached capacity and students felt demotivated to sign up again.",
+        "boundary_description": "Not an issue if supply meets demand (sufficient slots or repeat offerings), if alternative resources exist, or when students prioritize other non-capacity-constrained activities.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_9",
+        "pattern_description": "Experiencing social anxiety in corporate settings drives a need for peer learning and low-stakes feedback opportunities to build conversational and networking confidence.",
+        "experience_codes": [
+          "c76"
+        ],
+        "motivation_codes": [
+          "c86",
+          "c34"
+        ],
+        "mechanism": "Anxiety → scaffolded social exposure: discomfort in formal professional contexts motivates students to seek informal, peer-based practice and constructive feedback so they can rehearse conversational skills in supportive settings.",
+        "context": "When students describe difficulty approaching companies or interacting in professional lunches/networking and suggest benefits of informal meetups, low-pressure industry events, or peer role-plays.",
+        "boundary_description": "Effect weakened if students avoid social settings altogether, prefer one-on-one counseling rather than peer groups, or when events are too formal/intimidating (e.g., high-stakes recruiting booths).",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      },
+      {
+        "pattern_id": "driver_10",
+        "pattern_description": "Exploring interest in specific design tools often surfaces the need to translate tool proficiency into portfolio-ready work and can also serve as a restorative, hands-on activity.",
+        "experience_codes": [
+          "c163"
+        ],
+        "motivation_codes": [
+          "c115",
+          "c191"
+        ],
+        "mechanism": "Skill-to-artifact mapping → career presentation & well-being needs: experimenting with Solidworks/Blender reveals that students want guidance on turning tool work into coherent portfolio pieces and value the activity as a refreshing non-academic pursuit.",
+        "context": "When discussing learning specific design software or rendering tools and linking outputs to portfolio presentation or wanting a break from routine study.",
+        "boundary_description": "Link may not hold if tool exploration is purely recreational without career intent, if students lack time to convert outputs into portfolio pieces, or if workshops provide no coaching on presentation.",
+        "question_id": "q4",
+        "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?"
+      }
+    ]
+  },
+  "patterns_by_question": [
+    {
+      "question_id": "q1",
+      "question_text": "What does 'personal compass' or 'learning about yourself as a person' mean to students, and what experiences around this would they value?",
+      "pattern_counts": {
+        "conditional": 10,
+        "tension": 9,
+        "driver": 9
+      }
+    },
+    {
+      "question_id": "q2",
+      "question_text": "What do students associate with 'professional future' and what have they already done or learned in this area?",
+      "pattern_counts": {
+        "conditional": 15,
+        "tension": 13,
+        "driver": 12
+      }
+    },
+    {
+      "question_id": "q3",
+      "question_text": "What specific skills related to their professional future would students like to learn?",
+      "pattern_counts": {
+        "conditional": 5,
+        "tension": 5,
+        "driver": 12
+      }
+    },
+    {
+      "question_id": "q4",
+      "question_text": "What activities or formats would students genuinely enjoy participating in during Synergy Week?",
+      "pattern_counts": {
+        "conditional": 11,
+        "tension": 13,
+        "driver": 10
+      }
+    }
+  ]
+}

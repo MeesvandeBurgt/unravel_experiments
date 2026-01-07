@@ -1,0 +1,72 @@
+.quoteCard {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+  flex: 1;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.quoteCard:hover {
+  border-color: #f59e0b;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transform: translateY(-1px);
+}
+
+.quoteHeader {
+  margin-bottom: 0.5rem;
+}
+
+.quoteKindLabel {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  padding: 0.25rem 0.5rem;
+  border-radius: 4px;
+  display: inline-block;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.quoteText {
+  font-size: 0.8125rem;
+  line-height: 1.5;
+  color: #374151;
+  margin: 0 0 0.5rem;
+  position: relative;
+}
+
+.fadeOverlay {
+  position: absolute;
+  bottom: 2.5rem;
+  left: 0;
+  right: 0;
+  height: 2rem;
+  background: linear-gradient(to bottom, transparent, #ffffff);
+  pointer-events: none;
+}
+
+.codeTag {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #f3f4f6;
+  font-size: 0.75rem;
+}
+
+.codeName {
+  font-weight: 500;
+  color: #374151;
+}
+
+.codeType {
+  color: #6b7280;
+  font-size: 0.6875rem;
+}
+
